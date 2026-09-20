@@ -1,0 +1,214 @@
+Bloomberg interest-rate data — quick reference
+
+1. ICVS <GO> / Curves Toolkit / BCurve
+--------------------------------------
+
+Use ICVS <GO> to inspect Bloomberg interest-rate curves and their construction.
+In Excel, BCurve downloads the curve data.
+
+Basic syntax:
+=BCurve("CURVE_ID")
+
+Useful first version:
+=BCurve("CURVE_ID","View=Extended","CurveDetails=True","Output=Bid,Mid,Ask")
+
+What it does:
+- Retrieves the current cross-section of a Bloomberg curve
+- Shows maturities and underlying instruments
+- Can show ticker, instrument type, description, bid/ask/mid
+- Can retrieve a historical curve snapshot
+
+Useful parameters:
+View=Extended
+  Shows term, instrument type, ticker, description, rates.
+
+CurveDetails=True
+  Shows curve name, currency, type/subtype.
+
+Output=Mid
+or
+Output=Bid,Mid,Ask
+
+CurveDate=YYYYMMDD
+
+Example:
+=BCurve("CURVE_ID","CurveDate=20250102","View=Extended","Output=Mid")
+
+For now ignore:
+PCS
+PCSDeposit
+PCSFRA
+BCurveStrip
+BView
+BCurveInt
+BCurveFwd
+
+
+2. BDP — one current observation
+--------------------------------
+
+Use BDP when you want a current/reference value for one security.
+
+Basic syntax:
+=BDP("SECURITY","FIELD")
+
+Example:
+=BDP("USSWAP5 Curncy","PX_LAST")
+
+Conceptually:
+Give me the latest value of the 5Y USD swap rate.
+
+Useful fields may include:
+PX_LAST
+PX_BID
+PX_ASK
+NAME
+
+Difference:
+BDP = one current/static observation.
+
+
+3. BDH — historical time series
+-------------------------------
+
+Use BDH when you want the history of one security/field.
+
+Basic syntax:
+=BDH("SECURITY","FIELD","START_DATE","END_DATE")
+
+Example:
+=BDH("USSWAP5 Curncy","PX_LAST","01/01/2024","08/31/2026")
+
+Conceptually:
+Give me the daily historical 5Y swap rate between those dates.
+
+A historical Bloomberg zero-rate ticker can be queried similarly:
+=BDH("ZERO_RATE_TICKER","PX_LAST","01/01/2024","08/31/2026")
+
+Quick distinction:
+BDP    -> current value
+BDH    -> historical series
+BCurve -> whole curve cross-section
+
+
+4. Bloomberg help shortcuts
+----------------------------
+
+DAPI <GO>
+Bloomberg Desktop API / Excel formula help.
+
+Use it when you need:
+- BDP
+- BDH
+- BCurve
+- fields
+- syntax
+- Excel examples
+
+Good workflow:
+DAPI <GO>
+-> search BCurve / BDH / BDP
+
+
+ICVS <GO>
+Interest-rate / Swap Curve Builder.
+
+Use it to inspect:
+- available EUR curves
+- curve ID/profile
+- constituents
+- stripping setup
+- interpolation
+- discounting
+- curve construction
+
+
+HELP
+Contextual help for current Bloomberg screen.
+
+HELP HELP
+Bloomberg Help Desk.
+
+
+5. Bloomberg curve discovery — quick flow
+-----------------------------------------
+
+1. CRVF <GO>
+
+Search for:
+- EUR OIS
+- €STR
+- EUR swap
+- EURIBOR
+- Finland government
+- Germany government
+
+Record:
+- Curve ID
+- Curve Name
+- Currency
+- Curve Type
+- Curve Profile if available
+
+
+2. Select interesting curve(s)
+
+
+3. GC <GO>
+Open the curve graph.
+
+
+4. Click Table
+
+Inspect:
+- Values and Members
+- Members
+- Constituents
+
+Goal:
+Identify maturities, underlying securities and Bloomberg tickers.
+
+
+5. If deeper curve mechanics are needed:
+ICVS <GO>
+
+
+6. Excel diagnostic:
+=BCurve("CURVE_ID","View=Extended","CurveDetails=True","Output=Bid,Mid,Ask")
+
+
+7. Historical test:
+=BCurve("CURVE_ID","CurveDate=20250102","View=Extended","Output=Mid")
+
+
+8. If the curve exposes individual zero-rate tickers, test one with:
+=BDH("ZERO_RATE_TICKER","PX_LAST","01/01/2024","08/31/2026")
+
+
+6. Tomorrow's minimum mission
+-----------------------------
+
+CRVF <GO>
+-> find EUR OIS / €STR / EUR swap curves
+
+GC <GO>
+-> Table
+-> inspect Members / Constituents
+
+ICVS <GO>
+-> verify curve construction if needed
+
+Excel:
+=BCurve(...)
+
+Then:
+- identify whether constant-maturity zero-rate tickers exist
+- test one using BDH
+
+
+Key distinction:
+CRVF finds the curve.
+ICVS explains/builds the curve.
+BCurve pulls the curve into Excel.
+BDP gets one current security value.
+BDH gets one security's historical series.

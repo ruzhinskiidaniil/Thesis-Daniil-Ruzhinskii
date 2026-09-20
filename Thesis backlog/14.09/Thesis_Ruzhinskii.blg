@@ -1,0 +1,46 @@
+This is BibTeX, Version 0.99d (TeX Live 2025)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: Thesis_Ruzhinskii.aux
+The style file: chicago.bst
+Database file #1: References_Ruzhinskii.bib
+You've used 5 entries,
+            2861 wiz_defined-function locations,
+            647 strings with 5793 characters,
+and the built_in function-call counts, 3683 in all, are:
+= -- 325
+> -- 247
+< -- 1
++ -- 77
+- -- 89
+* -- 315
+:= -- 660
+add.period$ -- 17
+call.type$ -- 5
+change.case$ -- 34
+chr.to.int$ -- 5
+cite$ -- 5
+duplicate$ -- 103
+empty$ -- 231
+format.name$ -- 105
+if$ -- 693
+int.to.chr$ -- 1
+int.to.str$ -- 0
+missing$ -- 6
+newline$ -- 28
+num.names$ -- 52
+pop$ -- 26
+preamble$ -- 1
+purify$ -- 65
+quote$ -- 0
+skip$ -- 115
+stack$ -- 0
+substring$ -- 223
+swap$ -- 37
+text.length$ -- 1
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 90
+warning$ -- 0
+while$ -- 56
+width$ -- 0
+write$ -- 70

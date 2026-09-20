@@ -1,0 +1,53 @@
+This is BibTeX, Version 0.99d (TeX Live 2025)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: Thesis_Ruzhinskii.aux
+The style file: chicago.bst
+Database file #1: References_Ruzhinskii.bib
+Warning--no number and no volume in ang:longstaff:2013
+Warning--page numbers missing in ang:longstaff:2013
+Warning--no number and no volume in moench:soofi:siavash:2022
+Warning--page numbers missing in moench:soofi:siavash:2022
+Warning--no number and no volume in vayanos:vila:2021
+Warning--page numbers missing in vayanos:vila:2021
+You've used 15 entries,
+            2861 wiz_defined-function locations,
+            698 strings with 7110 characters,
+and the built_in function-call counts, 10362 in all, are:
+= -- 886
+> -- 737
+< -- 1
++ -- 222
+- -- 260
+* -- 911
+:= -- 1893
+add.period$ -- 48
+call.type$ -- 15
+change.case$ -- 104
+chr.to.int$ -- 15
+cite$ -- 21
+duplicate$ -- 280
+empty$ -- 635
+format.name$ -- 304
+if$ -- 1917
+int.to.chr$ -- 1
+int.to.str$ -- 0
+missing$ -- 17
+newline$ -- 78
+num.names$ -- 154
+pop$ -- 76
+preamble$ -- 1
+purify$ -- 196
+quote$ -- 0
+skip$ -- 306
+stack$ -- 0
+substring$ -- 550
+swap$ -- 91
+text.length$ -- 1
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 280
+warning$ -- 6
+while$ -- 155
+width$ -- 0
+write$ -- 201
+(There were 6 warnings)

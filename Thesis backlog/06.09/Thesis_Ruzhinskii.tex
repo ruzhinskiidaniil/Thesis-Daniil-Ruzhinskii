@@ -1,0 +1,300 @@
+% created by Agnieszka Jach, Helsinki, 2020
+
+\documentclass[11pt,leqno]{book}
+
+\usepackage{amsmath,amssymb,amsfonts} % Typical maths resource packages
+\usepackage{graphicx}                 % Packages to allow inclusion of graphics
+\usepackage{color}                    % For creating coloured text and background
+\usepackage{array}%for flexible tables
+\usepackage{natbib}%referencing styles
+
+\pagestyle{plain}%to suppress page headings
+
+\setlength{\textwidth}{6.5in} \setlength{\textheight}{9in}
+\setlength{\evensidemargin}{12pt} \setlength{\oddsidemargin}{0in}
+\setlength{\topmargin}{0in}
+\renewcommand{\baselinestretch}{1.5}%spacing
+\setlength{\headheight}{0in} \setlength{\headsep}{0in}
+
+
+\begin{document}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%title page
+\begin{titlepage}
+
+\begin{flushright}
+\includegraphics[width=0.2\textwidth]{hanken_logo_rgb.jpg}
+\end{flushright}
+
+\centering
+
+\vspace*{1in}
+
+{\LARGE Title}
+
+\vspace*{1in}
+
+{\Large Name of the author}
+
+\vspace*{3.5in}
+
+Department of ... 
+
+Hanken School of Economics
+
+Helsinki/Vasa
+
+2020
+\end{titlepage}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%page i, English abstract
+\begin{table}[h]
+\noindent
+{\Large HANKEN SCHOOL OF ECONOMICS}\\
+\vspace{0.5cm}
+
+\begin{tabular}{ | p{9cm} | p{4.55cm}| } 
+\hline
+{\bf Department of ... } & {\bf Type of work: Thesis}\\
+\hline
+{\bf Author: ...} & {\bf Date: ...}\\
+\end{tabular}
+%%%
+\begin{tabular}{ | p{14cm}| } 
+\hline
+{\bf Title: Text Text Text Text Text Text Text Text Text}\\
+\hline
+{\bf Abstract:} \\
+Text Text Text Text Text Text Text Text Text  
+
+ 
+\\
+\hline
+{\bf Keywords: word1, word2, word3}\\
+\hline
+\end{tabular}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%page ii, Swedish abstract
+\begin{table}[h]
+\noindent
+{\Large SVENSKA HANDELSH\"{O}GSKOLAN}\\
+\vspace{0.5cm}
+
+\begin{tabular}{ | p{9cm} | p{4.55cm}| } 
+\hline
+{\bf Institution: ...} & {\bf Arbetets art: ...}\\
+\hline
+{\bf F\"{o}rfattare och studerandenummer: ...} & {\bf Datum: ...}\\
+\end{tabular}
+%%%
+\begin{tabular}{ | p{14cm}| } 
+\hline
+{\bf Avhandlingens rubrik: Text Text Text Text Text Text Text Text Text}\\
+\hline
+{\bf Sammandrag::} \\
+Text Text Text Text Text Text Text Text Text  
+
+\\
+\hline
+{\bf Nyckelord: ord1, ord2, ord3}\\
+\hline
+\end{tabular}
+\end{table}
+
+\pagenumbering{roman}%Roman numerals before Chapter 1
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%Contents (including bibliography and appendices)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%, list of tables, list of figures
+\tableofcontents
+\listoftables
+\listoffigures
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Introduction}\label{ch:intro}
+\pagenumbering{arabic}%Arabic numerals from Chapter 1 onwards
+%\setcounter{page}{1}%re-set the page counter
+
+The modern literature includes the terms such as credtt risk premium and bond risk premium jointly quite frequently. The VIX volatility index is as well considered as the one driving the risk appetite of the investors' sentiment. However, there is a little literature including the credit risk as the valid factor determining the yield curves. 
+
+The yield curve is the direct product of comprising the available bonds on the market into the consolidated object of the yields. While the empirical research corroborates the single object of the corporate/government bond premiums, why not to directly examine how the credit risk activity as such would determine the market-wide composition of the yields derived from the available instruments? The proposed approach would present the evidence if investor risk appetite factors (such as credit risk/VIX) should be taken into account for the yield curve modelling which finds its practical use on the trading floors of the banks, hedge funds and other organizations participating in derivatives markets.
+
+In addition, the yield curve modelling finds its application in the government sector and economic outlooks, for example ECB uses the extensions of the Nelson-Siegel, which lacks the fundamental financial theory rationale. 
+
+
+
+\section{Purpose}
+
+Text Text Text Text Text Text Text Text Text  
+
+
+
+\section{Contribution}
+
+Text Text Text Text Text Text Text Text Text  
+
+
+\section{Limitations}
+
+Text Text Text Text Text Text Text Text Text  
+
+
+\paragraph{Structure} The thesis is organized as follows. In Chapter \ref{ch:theory} ...
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Theory and prior research}\label{ch:theory}
+
+\section{Bond Prices and Interest Rates}
+
+The pricing theory of fixed-income securities can be introduced through the zero-coupon bond. Let \(P(t,T)\) denote the price at time \(t\) of a 
+zero-coupon bond that pays one unit of currency at maturity \(T\). Thus,  \(P(t,T)\) represents the present value at time \(t\) of receiving one unit 
+at time \(T\). For positive interest rates, the value of this future payment is lower than one today because of the time value of money. Consequently, 
+the zero-coupon bond price can itself be interpreted as a discount factor  between \(t\) and \(T\).
+
+Let  \(\tau = T-t\) denote the time remaining until maturity. If \(y(t,T)\) denotes the continuously compounded zero-coupon yield over the interval \([t,T]\), the price of the zero-coupon bond can be written as
+
+\begin{equation}
+P(t,T) = \exp[-y(t,T)(T-t)\right] = \exp[-y(t,T)\tau]
+\label{e:bondprice} 
+\end{equation}
+
+The exponential representation follows naturally from the discrete compounding. If interest is compounded \(m\) times per year, the 
+discount factor can be written as
+
+\begin{equation}
+P(t,T) = (1+\frac{y_m}{m})^{-m(T-t)},
+\end{equation}
+
+where \(y_m\) denotes the corresponding annual interest rate. As the compounding frequency increases without bound,
+
+\begin{equation}
+\lim_{m\rightarrow\infty} (1+\frac{y_m}{m})^{-m(T-t)} = \exp[-y(t,T)(T-t)],
+\end{equation}
+
+which gives the continuously compounded representation in 
+Equation~(\ref{e:bondprice}).
+
+The continuously compounded zero-coupon yield can therefore be recovered directly from the observed zero-coupon bond price. Taking logarithms of 
+Equation~(\ref{e:bondprice}) gives
+
+\begin{equation}
+y(t,T) = -\frac{\ln P(t,T)}{T-t}
+= -\frac{\ln P(t,T)}{\tau}.
+\label{e:zeroyield} \end{equation}
+%
+\section{Prior research}
+
+AFNS/ affine term structure models model the yields as combination of expected future short rates + term premium (via P \neq Q \text{market price of risk})
+
+Treasury excess returns regressions - taking the long-term treasury and computing the realized excess returns in comparison to rolling over the 1-year T-bill for X years (depending on the maturity). Then computing this excess return and regressing it on the vector of predictors. if the expectation of this excess return is non-zero, then investors require the compensation for the term premium.
+
+Corporate bond spread = Corp yield minus comparable Treasury yield. There are studies that measure if the corporate credit risk is a valid predictor for the corporate bond spread (as corporate bond spread includes among other things expected default loss, credit risk premium, liquidity, term premium etc). The leftover unexplained variation in the corporate bond spreads is the Excess Bond premium. Empirically it is said to include the investors' willingness to bear the credit risk, credit market sentiment. 
+
+After isolating for the treasury term premium one may run the explanatory regression with the desired vector of the predictors. 
+
+"the EBP captures well the investor sentiment in the corporate bond market, as well as in other markets for risky assets, in the run-up to the financial crisis." %(https://www.nber.org/reporter/2018number4/role-financial-factors-economic-fluctuations?utm_source=chatgpt.com&page=1&perPage=50)%
+
+How to isolate tern risk premium and credit risk premium via the AFNS/affine term structure model?
+
+
+
+State the failure of Expectation hypothesis. 
+
+The modern yield curve modelling practices require both plausible fit of the model on empirical data as well as integration of the financial pricing mechanics \citep{rebonato:2016}. The empirical literature suggests that while the pure statistical models are well-fitted to the real data, there is an inevitable aspect of making sensical conclusions applicable to the financial investment world \citep{rebonato:2016, diebold:rudebusch:2013}. The proposed joint collaboration between the statistics and no-arbitrage pricing theory yields the plausible practical results. For example, macro-variable enhanced model bridged together with the traditional latent factor vector was able to explain up to 85\% of the yield curve movements \citep{ang:piazzesi:2003}. 
+
+
+\citet{pan:singleton:2008} conducted the study of the CDS spread term structure and found economical risk premium in composition of the CDS spreads. Among other findings in the paper, the researchers constructed the credit risk premium measure and run the simple OLS regression using the regressors VIX, spread between 10-year return on U.S. BB-rated industrial corporate bonds and the 6-month U.S. Treasury bill rate and option implied volatility measure. Notably, the VIX correlated with the derived measure of credit risk premium frequently spanning different time periods and the sample countries. The authors suggested that the investors' sentiment towards the credit event was associated (among other things) with the anticipated risk on the distress on the financial markets. Given the findings stated above, there is a motivation of using VIX as the potential predictor of the yield term structure, as it empirically embeds the credit risk component. On the other hand, the CDS contracts themselves include the credit risk premium.
+
+\citet{costain:nuno:thomas:2025} contribute to the current literature by extending the workhorse model by Vayanos and Villa (2021) by allowing the credit default compensation for the risk-averse investors. In addition to the term premium compensation for the duration exposure on the market, they mark that some European states are not completely default free and hence the some European sovereign debt holding must be compensated with the credit risk premium. In addition, they show that the sovereign spread between the states can be decomposed into expected default loss and credit risk premium. They interpret the German and Italian duration risk (term premium) being roughly the same due to Germany's debt being almost default free and due to both countries sharing same monetary policy regulations. This allows to infer the default probabilities from the yield curve. One of the most interesting for my research findings is that the first and second moments of the derived sovereign spreads are related to the credit risk premium while it is 3 times larger than the expected default loss. For the future research, that would be interesting to see the similar decomposition between Finland-Sweden controlling for the differences between EUR-SEK currencies (macro policy, inflation, liquidity, monetary regimes etc)
+
+
+\[
+\text{Pan–Singleton: sovereign CDS}
+\rightarrow
+\text{default expectations + credit risk premium}
+\]\[
+\text{Gilchrist–Zakrajšek: corporate bonds}
+\rightarrow
+\text{expected default component + EBP}
+\]\[
+\text{Costain et al.: sovereign yields}
+\rightarrow
+\text{expected default loss + sovereign credit risk premium}.
+\]
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Methodology}\label{ch:method}
+
+Text Text Text Text Text Text Text Text Text  
+ 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Results and discussion}\label{ch:results}
+
+Text Text Text Text Text Text Text Text Text  
+
+When we want to say something about a table we can say in Table \ref{t:ds} we observe 
+increased volatility in March. 
+
+\begin{table}
+\centering
+{\tiny
+\begin{tabular}{|cc |rr|rr|rr|rr|}
+\hline
+& &\multicolumn{2}{c}{Median} & \multicolumn{2}{c}{Interquartile range}
+&\multicolumn{2}{c}{Minimum} & \multicolumn{2}{c|}{Maximum}\\
+variable & 1-min interval & February & March & February & March
+& February & March & February & March\\
+\hline
+$\sqrt{\mbox{RV5}}$ & $-$ &$    1.3355$&$     4.8250$&$     0.4058$&$     1.2893$&$    0.8768$&$    3.4839$&$      2.4304$&$      8.8343$\\
+return & 09:30-09:31h &$ -$&$ -$&$ -$&$ -$&$ -$&$ -$&$ -$&$ -$\\
+return & 13:00-13:01h &$   -0.0076$&$    -0.0498$&$     0.0418$&$     0.1649$&$   -0.0850$&$   -0.4389$&$      0.0898$&$      0.2599$\\
+return & 15:59-16:00h &$    0.0153$&$    -0.0578$&$     0.0489$&$     0.3102$&$   -0.0963$&$   -0.6897$&$      0.1044$&$      0.6550$\\
+spread & 09:30-09:31h &$    0.1472$&$     0.2507$&$     0.1937$&$     0.3897$&$    0.0260$&$    0.0466$&$      0.7991$&$      1.7613$\\
+spread & 13:00-13:01h &$    0.0301$&$     0.0712$&$     0.0339$&$     0.0918$&$    0.0118$&$    0.0143$&$      0.1577$&$      0.3903$\\
+spread & 15:59-16:00h &$    0.0205$&$     0.0523$&$     0.0207$&$     0.0691$&$    0.0107$&$    0.0126$&$      0.1000$&$      0.2500$\\
+size & 09:30-09:31h &$ 3242$&$  5324$&$  8314$&$ 13826$&$   84$&$  277$&$ 168103$&$ 142362$\\
+size & 13:00-13:01h &$  992$&$  2251$&$  1878$&$  4369$&$  118$&$  290$&$  14474$&$  25453$\\
+size & 15:59-16:00h &$ 7429$&$ 16241$&$ 12765$&$ 30118$&$ 1216$&$ 4257$&$ 113989$&$ 309806$\\
+duration & 09:30-09:31h &$    1.5762$&$     0.9251$&$     2.1839$&$     1.2042$&$    0.0825$&$    0.0746$&$     17.5771$&$      7.5269$\\
+duration & 13:00-13:01h &$    6.3868$&$     2.1742$&$     7.1597$&$     2.2740$&$    0.7040$&$    0.2660$&$     48.1859$&$     11.3278$\\
+duration & 15:59-16:00h &$    1.2218$&$     0.4051$&$     0.9093$&$     0.3455$&$    0.1490$&$    0.0417$&$      8.7897$&$      1.3556$\\
+\hline
+\end{tabular}
+}%end of tiny
+\caption{Cross-sectional summary statistics (per trading day 
+or per selected 1-min clock-time interval of a trading day) 
+temporally averaged, month-wise; square root of 5-min RV and simple return are in \%, 
+bid-ask spread in USD, the number of shares traded rounded to a whole number, 
+inter-trade duration in seconds.}
+\label{t:ds}
+\end{table}
+
+Text Text Text Text Text Text Text Text Text  
+
+When we want to say something about a figure we say in Figure \ref{f:logo} we observe 
+increased volatility in March. 
+
+\begin{figure}
+\begin{center}
+\includegraphics[scale=0.5]{hanken_logo_rgb.jpg}
+\caption{Hanken's logo as an example of a figure.}\label{f:logo}
+\end{center}
+\end{figure}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Conclusions}\label{ch:concl}
+
+Text Text Text Text Text Text Text Text Text  
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%bibliography
+\bibliographystyle{chicago}
+\addcontentsline{toc}{chapter}{Bibliography}
+\bibliography{References_Ruzhinskii}%see myreferences.bib
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\addcontentsline{toc}{chapter}{Appendix}
+\chapter*{Appendix: Additional descriptive statistics}%with an * to suppress numbering
+
+Text Text Text Text Text Text Text Text Text  
+
+\end{document}

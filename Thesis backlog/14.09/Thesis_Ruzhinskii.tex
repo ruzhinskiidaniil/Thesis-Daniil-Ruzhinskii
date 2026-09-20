@@ -1,0 +1,529 @@
+% created by Agnieszka Jach, Helsinki, 2020
+
+\documentclass[11pt,leqno]{book}
+
+\usepackage{amsmath,amssymb,amsfonts} % Typical maths resource packages
+\usepackage{graphicx}                 % Packages to allow inclusion of graphics
+\usepackage{color}                    % For creating coloured text and background
+\usepackage{array}%for flexible tables
+\usepackage{natbib}%referencing styles
+
+\pagestyle{plain}%to suppress page headings
+
+\setlength{\textwidth}{6.5in} \setlength{\textheight}{9in}
+\setlength{\evensidemargin}{12pt} \setlength{\oddsidemargin}{0in}
+\setlength{\topmargin}{0in}
+\renewcommand{\baselinestretch}{1.5}%spacing
+\setlength{\headheight}{0in} \setlength{\headsep}{0in}
+
+
+\begin{document}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%title page
+\begin{titlepage}
+
+\begin{flushright}
+\includegraphics[width=0.2\textwidth]{hanken_logo_rgb.jpg}
+\end{flushright}
+
+\centering
+
+\vspace*{1in}
+
+{\LARGE Title}
+
+\vspace*{1in}
+
+{\Large Name of the author}
+
+\vspace*{3.5in}
+
+Department of ... 
+
+Hanken School of Economics
+
+Helsinki/Vasa
+
+2020
+\end{titlepage}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%page i, English abstract
+\begin{table}[h]
+\noindent
+{\Large HANKEN SCHOOL OF ECONOMICS}\\
+\vspace{0.5cm}
+
+\begin{tabular}{ | p{9cm} | p{4.55cm}| } 
+\hline
+{\bf Department of ... } & {\bf Type of work: Thesis}\\
+\hline
+{\bf Author: ...} & {\bf Date: ...}\\
+\end{tabular}
+%%%
+\begin{tabular}{ | p{14cm}| } 
+\hline
+{\bf Title: Text Text Text Text Text Text Text Text Text}\\
+\hline
+{\bf Abstract:} \\
+Text Text Text Text Text Text Text Text Text  
+
+ 
+\\
+\hline
+{\bf Keywords: word1, word2, word3}\\
+\hline
+\end{tabular}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%page ii, Swedish abstract
+\begin{table}[h]
+\noindent
+{\Large SVENSKA HANDELSH\"{O}GSKOLAN}\\
+\vspace{0.5cm}
+
+\begin{tabular}{ | p{9cm} | p{4.55cm}| } 
+\hline
+{\bf Institution: ...} & {\bf Arbetets art: ...}\\
+\hline
+{\bf F\"{o}rfattare och studerandenummer: ...} & {\bf Datum: ...}\\
+\end{tabular}
+%%%
+\begin{tabular}{ | p{14cm}| } 
+\hline
+{\bf Avhandlingens rubrik: Text Text Text Text Text Text Text Text Text}\\
+\hline
+{\bf Sammandrag::} \\
+Text Text Text Text Text Text Text Text Text  
+
+\\
+\hline
+{\bf Nyckelord: ord1, ord2, ord3}\\
+\hline
+\end{tabular}
+\end{table}
+
+\pagenumbering{roman}%Roman numerals before Chapter 1
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%Contents (including bibliography and appendices)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%, list of tables, list of figures
+\tableofcontents
+\listoftables
+\listoffigures
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Introduction}\label{ch:intro}
+\pagenumbering{arabic}%Arabic numerals from Chapter 1 onwards
+%\setcounter{page}{1}%re-set the page counter
+
+
+The topic of the yield curve modelling is particularly important for the fixed income investment and interest rate derivatives trading. The price of the plain vanilla bond is based on the discounting of the future cash flows which is normally determined by the gross rate of return the asset earns or the yield to maturity. If one has that yield at their disposal, it is possible to construct the fair price of the asset. However, there is a secondary challenge rooting from the same nature of the bond price. As it is in mathematical connection with the cash flows the bond earns during its duration, the price of this cash flows will directly depend on the market yield, which is not constant. 
+
+For this purpose, the yield curve modelling and forecasting methods are broadly used in both academic research and in industry to both identify the valid forces associated with the yield curve which would allow the financial institutions to price cash flows reliably resulting in the robust performance on the financial markets. To name some of the statistical methods: bootstrapping or interpolation come first to one's mind. To name some of the most notable, Nelson Siegel, Svensson or Libor Market Model are widely used by practitioners, for example NS model extension is benchmarked by the ECB. All of them aim to derive fit the current yield curve data and make the future forecast as accurate as possible. 
+
+There are numerous extensions of the Nelson-Siegel model, as it proved to be the parsimonious, simple and transparent model which fits the entire yield curve using just three latent factors. The rationale behind is that the term structure is interdependent, meaning the certain maturities co-move together which essentially means that there is no need to model every single maturity separately. This significantly reduces the computational burden and preserves the simplicity of the model. The forecasting version of the model which was introduced by Francis and Diebold in 2006 (Dynamic Nelson Siegel) which aims to produce the yield curve forecast based on the historical time series of the yields and derived latent variables.
+
+On the other hand, there is another method motivated by the financial rationale. While statistical models are famous for its good fit in terms of empirical performance, they do not fit into the financial pricing theory, which breaks the assumptions of the fair pricing of cash flows the instruments generate, resulting in price not consistent with the reality. To be precise, the no-arbitrage conditions are not taken into consideration, which imposes the reliability concern on the pricing of fixed income derivatives in particular. 
+
+Instead, another class of models exist which is called affine term structure models (Duffie & Kan 1996), which puts at the forefront the financial pricing consistency rather statistical fit. However, as one may expect, the empirical fit has not proved to be outstanding or at par with the statistical models. Hence, there was a need to take the best features of both worlds and yet preserve the goodness of fit and financial pricing fundamentals.
+
+Another meaningful question in the yield curve modelling is to decompose and identify the certain risks which investors require the compensation for, while holding the bond of the particular maturity. What are the reasons why investors require the compensation for the certain maturities? The latent factors (ie the yield curve itself) is proven to be the valid vector of the factors explaining the variation in its movements. However, this explains only the future expectation of the rates and misses the point of the additional bond risk premium which is embedded on top on the future expectations. The expectation hypothesis has been disproved empirically, which motivates for the inclusion of premiums in the composition of the yield curve.
+
+Some attempts to include the macro variables have been done to explain the yield curve. For example, Ang & Piazzesi model the short rate with the vector of both latent variables and the macro variables which combines the necessary financial pricing aspect with the working explanatory vector of the latent factors. Notably, they proved that the resulting model was able to explain up to 85\% of the yield curve movements. This brings to the statement by G. Duffee (2002, p. 405): "Although forecasting future yields is important in its own right, a model that is consistent with finance theory and produces accurate forecasts can make a deeper contribution to finance". Hence there are multiple attempts to define the risk premia factors the investors demand while investing into fixed income.
+
+Credit risk s known as contributing factor for the bond yields, as the credit ratings are the major contributors to the compensation for holding a bond. In addition, the overview of the market distress might serve as valid financial market force pushing investors to require higher compensation for bearing the lending risks. I propose the suggestion if the general fear factor on the markets measured by the conventional fear gauge of the VIX volatility index and the vector of the credit risk variables are able to improve the fit of the model. The motivation for including the VIX is the following: historically it was benchmarked as the macroeconomy expectation which traders expect to happen in the future. Moreover, the higher volatility on the market may often suggest the higher distress which may recurse into the higher risk compensation demanded by the investors. Similarly, credit risk variables directly reflect the uncertainty around the counterparty being able to repay its obligations. Alternatively, the variables like the CDS index or the overall CDS market activity may be derived to reflect the demand on the credit risk hedging, which would determine overall instability on the credit markets. The higher the uncertainty - higher the compensation for bearing the risks.  
+
+
+\section{Purpose}
+
+Text Text Text Text Text Text Text Text Text  
+
+To define between
+
+1. Modelling the yield curve 
+2. Decomposing the yield curve into future short rates + term premium + credit premiums and all other premiums
+	- term premium estimation is by itself the own empirical sub-field
+	- liquidity premium
+	- credit risk premium
+	- preferred habitat
+	- cross-market models
+	- forecasting methodology
+3. Modelling bond returns 
+4. Modelling excess bond returns 
+
+
+\section{Contribution}
+
+Text Text Text Text Text Text Text Text Text  
+
+
+\section{Limitations}
+
+Text Text Text Text Text Text Text Text Text  
+
+
+\paragraph{Structure} The thesis is organized as follows. In Chapter \ref{ch:theory} ...
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Theory and prior research}\label{ch:theory}
+
+\section{Bond Prices and Interest Rates}
+
+The pricing theory of fixed-income securities can be introduced through the zero-coupon bond. Let \(P(t,T)\) denote the price at time \(t\) of a 
+zero-coupon bond that pays one unit of currency at maturity \(T\). Thus,  \(P(t,T)\) represents the present value at time \(t\) of receiving one unit 
+at time \(T\). For positive interest rates, the value of this future payment is lower than one today because of the time value of money. Consequently, 
+the zero-coupon bond price can itself be interpreted as a discount factor  between \(t\) and \(T\).
+
+Let  \(\tau = T-t\) denote the time remaining until maturity. If \(y(t,T)\) denotes the continuously compounded zero-coupon yield over the interval \([t,T]\), the price of the zero-coupon bond can be written as
+
+\begin{equation}
+P(t,T) = \exp[-y(t,T)(T-t)\right] = \exp[-y(t,T)\tau]
+\label{e:bondprice} 
+\end{equation}
+
+The exponential representation follows naturally from the discrete compounding. If interest is compounded \(m\) times per year, the 
+discount factor can be written as
+
+\begin{equation}
+P(t,T) = (1+\frac{y_m}{m})^{-m(T-t)},
+\end{equation}
+
+where \(y_m\) denotes the corresponding annual interest rate. As the compounding frequency increases without bound,
+
+\begin{equation}
+\lim_{m\rightarrow\infty} (1+\frac{y_m}{m})^{-m(T-t)} = \exp[-y(t,T)(T-t)],
+\end{equation}
+
+which gives the continuously compounded representation in 
+Equation~(\ref{e:bondprice}).
+
+The continuously compounded zero-coupon yield can therefore be recovered directly from the observed zero-coupon bond price. Taking logarithms of 
+Equation~(\ref{e:bondprice}) gives
+
+\begin{equation}
+y(t,T) = -\frac{\ln P(t,T)}{T-t}
+= -\frac{\ln P(t,T)}{\tau}.
+\label{e:zeroyield} \end{equation}
+%
+
+
+\section{Yield curve theory}
+
+Expected short rates + Term Premium + Other premiums
+
+Term premium: macro factors + risk (study more into the risk side)
+
+Macro factors;
+- monetary policy 
+- Supply/ demand (QE & QT)
+- Inflation 
+
+When uncertainty rises, the investors rush to treasuries, the yields then fall, the long term will fall 
+\section{Prior research}
+
+
+
+
+The simple expectation hypothesis states that term premium is effectively 0 and the longer end maturity yields are effectively the expectation of the future short yields. if the longer end maturity trades at higher yield, it does not necessarily mean the more efficient investment. This means that on average the sum of the future short yields over the n periods would be equal to the yield of the corresponding long end bond. However, the biggest uncertainty is the future expectation of the short yields. 
+
+<State the failure of Expectation hypothesis.>
+
+The investment into the long-end bond exposes the investor to the significant illiquidity risk and "locked-in" investment strategy where the price of the bond will directly depend on the future curve movements. The uncertainty about future expectations naturally requires the compensation for bearing such risk. Hence the term premium exists. However, what if such term premium is not constant over time? 
+
+Given the term premium is not constant, it naturally drives the question of how to model the dynamics of term premium OR reliably extract such component from the available term structure. However, in order to model the premium for holding risky bonds, one needs to extract it first. 
+
+There are several literature approaches on extracting the term premium (and other premiums) from the yield curves:
+
+- Regressing the excess bond return to the vector of economically reasoned factors. Taking the long-term treasury and computing the realized excess returns in comparison to rolling over the 1-year T-bill for X years (depending on the maturity). Then computing this excess return and regressing it on the vector of predictors. if the expectation of this excess return is non-zero, then investors require the compensation for the term premium.
+
+- AFNS/ affine term structure models model the yields as combination of expected future short rates + term premium (via P \neq Q \text{market price of risk})
+
+- Corporate bond spread = Corp yield minus comparable Treasury yield. There are studies that measure if the corporate credit risk is a valid predictor for the corporate bond spread (as corporate bond spread includes among other things expected default loss, credit risk premium, liquidity, term premium etc). The leftover unexplained variation in the corporate bond spreads is the Excess Bond premium. Empirically it is said to include the investors' willingness to bear the credit risk, credit market sentiment. "the EBP captures well the investor sentiment in the corporate bond market, as well as in other markets for risky assets, in the run-up to the financial crisis." %(https://www.nber.org/reporter/2018number4/role-financial-factors-economic-fluctuations?utm_source=chatgpt.com&page=1&perPage=50)%
+
+After isolating for the treasury term premium one may run the explanatory regression with the desired vector of the predictors. How to isolate tern risk premium and credit risk premium via the AFNS/affine term structure model?
+
+
+Rationale for including VIX and Credit risk factors 
+
+The modern literature includes the terms such as credit risk premium and bond risk premium jointly quite frequently. The VIX volatility index is as well considered as the one driving the risk appetite of the investors' sentiment. 
+
+The yield curve is the direct product of comprising the available bonds on the market into the consolidated object of the yields. While the empirical research corroborates the single object of the corporate/government bond premiums, why not to directly examine how the credit risk activity as such would determine the market-wide composition of the yields derived from the available instruments? The proposed approach would present the evidence if investor risk appetite factors (such as credit risk/VIX) should be taken into account for the yield curve modelling which finds its practical use on the trading floors of the banks, hedge funds and other organizations participating in derivatives markets.
+
+In addition, the yield curve modelling finds its application in the government sector and economic outlooks, for example ECB uses the extensions of the Nelson-Siegel, which lacks the fundamental financial theory rationale. 
+
+The modern yield curve modelling practices require both plausible fit of the model on empirical data as well as integration of the financial pricing mechanics \citep{rebonato:2016}. The empirical literature suggests that while the pure statistical models are well-fitted to the real data, there is an inevitable aspect of making sensical conclusions applicable to the financial investment world \citep{rebonato:2016, diebold:rudebusch:2013}. The proposed joint collaboration between the statistics and no-arbitrage pricing theory yields the plausible practical results. For example, macro-variable enhanced model bridged together with the traditional latent factor vector was able to explain up to 85\% of the yield curve movements \citep{ang:piazzesi:2003}. 
+
+\citet{pan:singleton:2008} conducted the study of the CDS spread term structure and found economical risk premium in composition of the CDS spreads. Among other findings in the paper, the researchers constructed the credit risk premium measure and run the simple OLS regression using the regressors VIX, spread between 10-year return on U.S. BB-rated industrial corporate bonds and the 6-month U.S. Treasury bill rate and option implied volatility measure. Notably, the VIX correlated with the derived measure of credit risk premium frequently spanning different time periods and the sample countries. The authors suggested that the investors' sentiment towards the credit event was associated (among other things) with the anticipated risk on the distress on the financial markets. Given the findings stated above, there is a motivation of using VIX as the potential predictor of the yield term structure, as it empirically embeds the credit risk component. On the other hand, the CDS contracts themselves include the credit risk premium.
+
+\citet{costain:nuno:thomas:2025} contribute to the current literature by extending the workhorse model by Vayanos and Villa (2021) by allowing the credit default compensation for the preferred-habitat risk-averse investors. In addition to the term premium compensation for the duration exposure on the market, they mark that some European states are not completely default free and hence the some European sovereign debt holding must be compensated with the credit risk premium. In addition, they show that the sovereign spread between the states can be decomposed into expected default loss and credit risk premium. They interpret the German and Italian duration risk (term premium) being roughly the same due to Germany's debt being almost default free and due to both countries sharing same monetary policy regulations. This allows to infer the default probabilities from the yield curve. One of the most interesting findings is that the credit risk premium is attained to roughly 3/4 of the Germany-Italy spread. For the future research, that would be interesting to see the similar decomposition between Finland-Sweden controlling for the differences between EUR-SEK currencies (macro policy, inflation, liquidity, monetary regimes etc) OR compare the Germany-Finland decomposition.
+
+\section {AI review}
+Review of the thesis draft: key gaps and corrections
+
+1. Clarify the distinction between term premium, bond risk premium, and expected excess return
+- These concepts are related but not identical.
+- Expected excess return is the expected return from holding a longer-duration bond over the short risk-free rate.
+- The term premium is the compensation embedded in yields for bearing duration / interest-rate risk.
+- “Bond risk premium” is often used more broadly for time-varying expected excess bond returns.
+
+2. State the empirical failure of the Expectations Hypothesis more precisely
+- The failure is not simply that future short rates are uncertain.
+- The stronger empirical finding is that forward rates and yield spreads do not only forecast future short rates; they also predict future excess bond returns.
+- This means expected excess returns are time-varying, which contradicts the pure Expectations Hypothesis.
+
+3. Replace “illiquidity risk” as the main argument for long-bond compensation
+- Long sovereign bonds can be highly liquid.
+- The primary risk is interest-rate / duration risk: their prices are very sensitive to changes in future rates.
+- Liquidity risk may be an additional component, but it should not be the main justification for the term premium.
+
+4. Avoid describing the long-bond strategy as “locked-in”
+- Long bonds can generally be sold before maturity.
+- The relevant issue is that the resale price is uncertain because interest rates may change.
+- Better language: the investor is exposed to mark-to-market duration risk over the holding period.
+
+5. Introduce the yield decomposition explicitly
+A clean decomposition is:
+
+y_t^(n) = (1/n) * sum_{j=0}^{n-1} E_t[r_{t+j}] + TP_t^(n)
+
+This gives the core interpretation:
+
+Observed yield = expected future short rates + term premium
+
+This decomposition should anchor the entire discussion.
+
+6. Correct the description of the empirical excess-return regression
+- A standard object is the one-period excess holding return:
+
+rx_{t+1}^(n) = hpr_{t+1}^(n) - y_t^(1)
+
+- The empirical question is whether E_t[rx_{t+1}^(n)] is predictable using yield-curve factors, forward rates, macro variables, credit variables, etc.
+- It is not necessary to describe the strategy as holding a long Treasury for X years and comparing it with rolling over one-year T-bills for the whole maturity horizon.
+
+7. Distinguish ex-post realized excess return from ex-ante premium
+- A realized excess return is not itself the term premium.
+- It is a noisy realization.
+- The term premium is an expected compensation, conceptually related to conditional expected excess returns.
+
+8. Expand the AFNS / affine-model explanation
+- Under the physical measure P, the state variables evolve according to their actual expected dynamics.
+- Under the risk-neutral measure Q, bond prices are generated using risk-adjusted dynamics.
+- The difference between P and Q dynamics is governed by the market price of risk.
+- That wedge produces the term premium.
+- Writing only “P != Q” is directionally correct but too compressed for the motivation section.
+
+9. Separate estimating the premium from explaining the premium
+These are two distinct stages:
+
+Stage 1:
+Estimate TP_t^(n)
+
+Stage 2:
+Explain TP_t^(n) using VIX, credit factors, macro variables, etc.
+
+The current text mixes these stages.
+
+10. Build a stronger bridge from corporate credit conditions to government yields
+If the dependent variable is a government yield curve or sovereign term premium, the economic mechanism should be explicit:
+
+credit-market stress
+-> risk appetite / intermediary balance sheets / flight-to-quality
+-> government bond demand
+-> term premium / yield-curve movements
+
+Without this mechanism, the credit-risk section appears disconnected from the sovereign-yield question.
+
+11. Refine the description of the Excess Bond Premium
+- The Excess Bond Premium is not simply arbitrary “leftover unexplained variation” in corporate spreads.
+- In the Gilchrist-Zakrajsek framework, one first models the component of corporate bond spreads attributable to expected default risk and observable issuer / bond characteristics.
+- The residual component is then interpreted as an excess bond premium associated with investors’ required compensation and credit-market sentiment.
+
+12. Separate credit risk from credit risk appetite
+- A widening CDS index can reflect higher expected default losses, greater risk aversion, lower intermediary risk-bearing capacity, liquidity stress, or several of these at once.
+- Therefore, movements in CDS or credit spreads should not automatically be labelled entirely as “credit risk premium.”
+
+13. Strengthen the VIX rationale
+Instead of calling VIX only a sentiment variable, use a clearer economic mechanism:
+
+VIX
+-> aggregate uncertainty / risk aversion
+-> demand for safe assets and changes in risk-bearing capacity
+-> bond risk premia and yield-curve dynamics
+
+Then test whether VIX adds explanatory content after controlling for conventional yield-curve and macro factors.
+
+14. Define a benchmark model
+If the research question is whether VIX and credit factors should be incorporated into yield-curve modelling, there must be a comparison benchmark.
+
+Examples:
+
+DNS / AFNS / macro-AFNS
+
+versus
+
+DNS / AFNS + VIX + credit factor
+
+The contribution is then measured in terms of fit, forecasting, or explanatory power.
+
+15. Decide what the dependent variable actually is
+The current draft moves among several possible targets:
+
+- yield levels y_t^(n)
+- DNS factors L_t, S_t, C_t
+- term premia TP_t^(n)
+- excess returns rx_{t+1}^(n)
+
+These are different research questions and require different empirical designs.
+
+Potential thesis directions hidden inside the draft
+
+A. Predict bond excess returns
+Use yield-curve variables, VIX, and credit predictors to forecast future government-bond excess returns.
+
+B. Estimate sovereign term premia
+Use an affine / AFNS model to decompose yields into expected short rates and term premia, then explain the term-premium variation using VIX and credit-market factors.
+
+C. Augment a yield-curve model
+Add VIX and credit-risk / risk-appetite variables to a DNS / AFNS framework and test whether they improve yield-curve fit or forecasting.
+
+Suggested storyline
+
+Expectations Hypothesis
+-> empirical rejection
+-> time-varying expected excess returns
+-> term premium
+-> need to estimate the term premium
+-> affine / AFNS decomposition
+-> what drives the estimated premium?
+-> VIX + credit conditions
+
+This storyline is cleaner because each step motivates the next one and keeps the financial question ahead of the technical machinery.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Methodology}\label{ch:method}
+
+
+\subsection{Methodology Draft}
+
+\subsubsection{Data}
+
+\begin{itemize}
+    \item Yield curve data:
+    \begin{itemize}
+        \item government curve,
+        \item corporate curve,
+        \item OIS curve,
+        \item interbank curve (EURIBOR).
+    \end{itemize}
+
+    \item Candidate explanatory variable block (main: some credit risk premium factor, i.e. aggregate price of credit risk):
+    \begin{itemize}
+        \item CDS index hedging activity.
+        
+        \item Expected default risk via the Merton distance-to-default model.
+        
+        \item Excess Bond Premium (isolated credit risk residual in bond premium attributed to economy-wide shifts in bearing credit risk). In that case, the idea of the research would be to first extract the premium on top of the future short-rate expectations and regress it on the EBP. Then, the topic would roam into the extraction of term, credit, and other premiums and defining the factors determining them.
+        
+        \item VIX / VOX volatility index (not a credit risk measure, but instead measures uncertainty and fear in the market).
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Empirical Framework}
+
+No-arbitrage-pricing-consistent composition:
+
+\begin{enumerate}
+    \item Latent factor + additional observed factor vector dynamics 
+    $\rightarrow$ short-rate dynamics 
+    $\rightarrow$ risk-neutral expectation of bond price 
+    $\rightarrow$ market price of risk reverse-engineering to the $\mathbb{P}$-measure using the SDF (pricing kernel) 
+    $\rightarrow$ yield curve.
+    
+    \begin{itemize}
+        \item CIR-like dynamics of the explanatory latent + observed factor dynamics. Reason: the CIR type with the square root of the random variable in the diffusion itself may allow for negative values in the random variable, which will directly impact the distribution and recursively impact the short-rate distribution. Wanted to study how the different specifications of the $X_t$ (transition equation of the explanatory factors) may impact the distribution. Referred to the example of Bachelier dynamics of the short rate in comparison to the conventional GBM, which causes the volatility smile and does not allow for negative rates due to its log-normality.
+        
+        \item Choose a market-data-consistent covariance matrix of the residuals and the latent variable matrix.
+        
+        \item Benchmark similar research with reasonable dynamics of the market price of risk, which impacts the dynamics of the pricing kernel.
+        
+        \item Short-rate specification, as well as bond-price and yield-pricing formulas, should remain affine.
+    \end{itemize}
+    
+    \item Arbitrage-Free Nelson--Siegel type model. Ang \& Piazzesi as an empirical framework example. Costain et al. as the example of what can be done as well (shifting the scope towards another direction).
+    
+    \item AFNS / DNS as reference models to compare the performance.
+    
+    \item Further research potential: continue digging into the interest-rate derivatives field, as affine term structure models directly link to empirical asset pricing.
+\end{enumerate}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Results and discussion}\label{ch:results}
+
+Text Text Text Text Text Text Text Text Text  
+
+When we want to say something about a table we can say in Table \ref{t:ds} we observe 
+increased volatility in March. 
+
+\begin{table}
+\centering
+{\tiny
+\begin{tabular}{|cc |rr|rr|rr|rr|}
+\hline
+& &\multicolumn{2}{c}{Median} & \multicolumn{2}{c}{Interquartile range}
+&\multicolumn{2}{c}{Minimum} & \multicolumn{2}{c|}{Maximum}\\
+variable & 1-min interval & February & March & February & March
+& February & March & February & March\\
+\hline
+$\sqrt{\mbox{RV5}}$ & $-$ &$    1.3355$&$     4.8250$&$     0.4058$&$     1.2893$&$    0.8768$&$    3.4839$&$      2.4304$&$      8.8343$\\
+return & 09:30-09:31h &$ -$&$ -$&$ -$&$ -$&$ -$&$ -$&$ -$&$ -$\\
+return & 13:00-13:01h &$   -0.0076$&$    -0.0498$&$     0.0418$&$     0.1649$&$   -0.0850$&$   -0.4389$&$      0.0898$&$      0.2599$\\
+return & 15:59-16:00h &$    0.0153$&$    -0.0578$&$     0.0489$&$     0.3102$&$   -0.0963$&$   -0.6897$&$      0.1044$&$      0.6550$\\
+spread & 09:30-09:31h &$    0.1472$&$     0.2507$&$     0.1937$&$     0.3897$&$    0.0260$&$    0.0466$&$      0.7991$&$      1.7613$\\
+spread & 13:00-13:01h &$    0.0301$&$     0.0712$&$     0.0339$&$     0.0918$&$    0.0118$&$    0.0143$&$      0.1577$&$      0.3903$\\
+spread & 15:59-16:00h &$    0.0205$&$     0.0523$&$     0.0207$&$     0.0691$&$    0.0107$&$    0.0126$&$      0.1000$&$      0.2500$\\
+size & 09:30-09:31h &$ 3242$&$  5324$&$  8314$&$ 13826$&$   84$&$  277$&$ 168103$&$ 142362$\\
+size & 13:00-13:01h &$  992$&$  2251$&$  1878$&$  4369$&$  118$&$  290$&$  14474$&$  25453$\\
+size & 15:59-16:00h &$ 7429$&$ 16241$&$ 12765$&$ 30118$&$ 1216$&$ 4257$&$ 113989$&$ 309806$\\
+duration & 09:30-09:31h &$    1.5762$&$     0.9251$&$     2.1839$&$     1.2042$&$    0.0825$&$    0.0746$&$     17.5771$&$      7.5269$\\
+duration & 13:00-13:01h &$    6.3868$&$     2.1742$&$     7.1597$&$     2.2740$&$    0.7040$&$    0.2660$&$     48.1859$&$     11.3278$\\
+duration & 15:59-16:00h &$    1.2218$&$     0.4051$&$     0.9093$&$     0.3455$&$    0.1490$&$    0.0417$&$      8.7897$&$      1.3556$\\
+\hline
+\end{tabular}
+}%end of tiny
+\caption{Cross-sectional summary statistics (per trading day 
+or per selected 1-min clock-time interval of a trading day) 
+temporally averaged, month-wise; square root of 5-min RV and simple return are in \%, 
+bid-ask spread in USD, the number of shares traded rounded to a whole number, 
+inter-trade duration in seconds.}
+\label{t:ds}
+\end{table}
+
+Text Text Text Text Text Text Text Text Text  
+
+When we want to say something about a figure we say in Figure \ref{f:logo} we observe 
+increased volatility in March. 
+
+\begin{figure}
+\begin{center}
+\includegraphics[scale=0.5]{hanken_logo_rgb.jpg}
+\caption{Hanken's logo as an example of a figure.}\label{f:logo}
+\end{center}
+\end{figure}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Conclusions}\label{ch:concl}
+
+Text Text Text Text Text Text Text Text Text  
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%bibliography
+\bibliographystyle{chicago}
+\addcontentsline{toc}{chapter}{Bibliography}
+\bibliography{References_Ruzhinskii}%see myreferences.bib
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\addcontentsline{toc}{chapter}{Appendix}
+\chapter*{Appendix: Additional descriptive statistics}%with an * to suppress numbering
+
+Text Text Text Text Text Text Text Text Text  
+
+\end{document}

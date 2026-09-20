@@ -1,0 +1,201 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 This txt is supposed to show the transparency with using AI in this thesis writing. \
+I use it at the very root to educate me about the complex topics of yield curve modelling and bond risk Premia, explain the empirical research papers and structure them together into the comprehensive map of what is happening.\
+\
+The aim is to learn about the topic itself and identify the gaps in the literature. \
+\
+Below is the executive summary of the literature read which is supposed to serve as introduction and storyline motivation for the empirical research.\
+\
+\
+Intro:\
+\
+\
+A model that is both consistent with the finance theory and able to produce viable forecasting is able to meaningfully contribute toe the finance research - G.Duffee 2002\
+\
+The simple expectation hypothesis states that term premium is effectively 0 and the longer end maturity yields are effectively the expectation of the future short yields. if the longer end maturity trades at higher yield, it does not necessarily mean the more efficient investment. This means that on average the sum of the future short yields over the n periods would be equal to the yield of the corresponding long end bond. However, the biggest uncertainty is the future expectation of the short yields. \
+\
+<State the failure of Expectation hypothesis.>\
+\
+The investment into the long-end bond exposes the investor to the significant illiquidity risk and "locked-in" investment strategy where the price of the bond will directly depend on the future curve movements. The uncertainty about future expectations naturally requires the compensation for bearing such risk. Hence the term premium exists. However, what if such term premium is not constant over time? \
+\
+Given the term premium is not constant, it naturally drives the question of how to model the dynamics of term premium OR reliably extract such component from the available term structure. However, in order to model the premium for holding risky bonds, one needs to extract it first. \
+\
+There are several literature approaches on extracting the term premium (and other premiums) from the yield curves:\
+\
+- Regressing the excess bond return to the vector of economically reasoned factors. Taking the long-term treasury and computing the realized excess returns in comparison to rolling over the 1-year T-bill for X years (depending on the maturity). Then computing this excess return and regressing it on the vector of predictors. if the expectation of this excess return is non-zero, then investors require the compensation for the term premium.\
+\
+- AFNS/ affine term structure models model the yields as combination of expected future short rates + term premium (via P \\neq Q \\text\{market price of risk\})\
+\
+- Corporate bond spread = Corp yield minus comparable Treasury yield. There are studies that measure if the corporate credit risk is a valid predictor for the corporate bond spread (as corporate bond spread includes among other things expected default loss, credit risk premium, liquidity, term premium etc). The leftover unexplained variation in the corporate bond spreads is the Excess Bond premium. Empirically it is said to include the investors' willingness to bear the credit risk, credit market sentiment. "the EBP captures well the investor sentiment in the corporate bond market, as well as in other markets for risky assets, in the run-up to the financial crisis." %(https://www.nber.org/reporter/2018number4/role-financial-factors-economic-fluctuations?utm_source=chatgpt.com&page=1&perPage=50)%\
+\
+After isolating for the treasury term premium one may run the explanatory regression with the desired vector of the predictors. How to isolate tern risk premium and credit risk premium via the AFNS/affine term structure model?\
+\
+\
+Rationale for including VIX and Credit risk factors \
+\
+The modern literature includes the terms such as credit risk premium and bond risk premium jointly quite frequently. The VIX volatility index is as well considered as the one driving the risk appetite of the investors' sentiment. \
+\
+The yield curve is the direct product of comprising the available bonds on the market into the consolidated object of the yields. While the empirical research corroborates the single object of the corporate/government bond premiums, why not to directly examine how the credit risk activity as such would determine the market-wide composition of the yields derived from the available instruments? The proposed approach would present the evidence if investor risk appetite factors (such as credit risk/VIX) should be taken into account for the yield curve modelling which finds its practical use on the trading floors of the banks, hedge funds and other organizations participating in derivatives markets.\
+\
+In addition, the yield curve modelling finds its application in the government sector and economic outlooks, for example ECB uses the extensions of the Nelson-Siegel, which lacks the fundamental financial theory rationale. \
+\
+\
+The modern yield curve modelling practices require both plausible fit of the model on empirical data as well as integration of the financial pricing mechanics \\citep\{rebonato:2016\}. The empirical literature suggests that while the pure statistical models are well-fitted to the real data, there is an inevitable aspect of making sensical conclusions applicable to the financial investment world \\citep\{rebonato:2016, diebold:rudebusch:2013\}. The proposed joint collaboration between the statistics and no-arbitrage pricing theory yields the plausible practical results. For example, macro-variable enhanced model bridged together with the traditional latent factor vector was able to explain up to 85\\% of the yield curve movements \\citep\{ang:piazzesi:2003\}. \
+\
+\\citet\{pan:singleton:2008\} conducted the study of the CDS spread term structure and found economical risk premium in composition of the CDS spreads. Among other findings in the paper, the researchers constructed the credit risk premium measure and run the simple OLS regression using the regressors VIX, spread between 10-year return on U.S. BB-rated industrial corporate bonds and the 6-month U.S. Treasury bill rate and option implied volatility measure. Notably, the VIX correlated with the derived measure of credit risk premium frequently spanning different time periods and the sample countries. The authors suggested that the investors' sentiment towards the credit event was associated (among other things) with the anticipated risk on the distress on the financial markets. Given the findings stated above, there is a motivation of using VIX as the potential predictor of the yield term structure, as it empirically embeds the credit risk component. On the other hand, the CDS contracts themselves include the credit risk premium.\
+\
+\\citet\{costain:nuno:thomas:2025\} contribute to the current literature by extending the workhorse model by Vayanos and Villa (2021) by allowing the credit default compensation for the preferred-habitat risk-averse investors. In addition to the term premium compensation for the duration exposure on the market, they mark that some European states are not completely default free and hence the some European sovereign debt holding must be compensated with the credit risk premium. In addition, they show that the sovereign spread between the states can be decomposed into expected default loss and credit risk premium. They interpret the German and Italian duration risk (term premium) being roughly the same due to Germany's debt being almost default free and due to both countries sharing same monetary policy regulations. This allows to infer the default probabilities from the yield curve. One of the most interesting findings is that the credit risk premium is attained to roughly 3/4 of the Germany-Italy spread. For the future research, that would be interesting to see the similar decomposition between Finland-Sweden controlling for the differences between EUR-SEK currencies (macro policy, inflation, liquidity, monetary regimes etc) OR compare the Germany-Finland decomposition.\
+\
+\
+\
+AI Review:\
+\
+\
+\\section \{AI review\}\
+Review of the thesis draft: key gaps and corrections\
+\
+1. Clarify the distinction between term premium, bond risk premium, and expected excess return\
+- These concepts are related but not identical.\
+- Expected excess return is the expected return from holding a longer-duration bond over the short risk-free rate.\
+- The term premium is the compensation embedded in yields for bearing duration / interest-rate risk.\
+- \'93Bond risk premium\'94 is often used more broadly for time-varying expected excess bond returns.\
+\
+2. State the empirical failure of the Expectations Hypothesis more precisely\
+- The failure is not simply that future short rates are uncertain.\
+- The stronger empirical finding is that forward rates and yield spreads do not only forecast future short rates; they also predict future excess bond returns.\
+- This means expected excess returns are time-varying, which contradicts the pure Expectations Hypothesis.\
+\
+3. Replace \'93illiquidity risk\'94 as the main argument for long-bond compensation\
+- Long sovereign bonds can be highly liquid.\
+- The primary risk is interest-rate / duration risk: their prices are very sensitive to changes in future rates.\
+- Liquidity risk may be an additional component, but it should not be the main justification for the term premium.\
+\
+4. Avoid describing the long-bond strategy as \'93locked-in\'94\
+- Long bonds can generally be sold before maturity.\
+- The relevant issue is that the resale price is uncertain because interest rates may change.\
+- Better language: the investor is exposed to mark-to-market duration risk over the holding period.\
+\
+5. Introduce the yield decomposition explicitly\
+A clean decomposition is:\
+\
+y_t^(n) = (1/n) * sum_\{j=0\}^\{n-1\} E_t[r_\{t+j\}] + TP_t^(n)\
+\
+This gives the core interpretation:\
+\
+Observed yield = expected future short rates + term premium\
+\
+This decomposition should anchor the entire discussion.\
+\
+6. Correct the description of the empirical excess-return regression\
+- A standard object is the one-period excess holding return:\
+\
+rx_\{t+1\}^(n) = hpr_\{t+1\}^(n) - y_t^(1)\
+\
+- The empirical question is whether E_t[rx_\{t+1\}^(n)] is predictable using yield-curve factors, forward rates, macro variables, credit variables, etc.\
+- It is not necessary to describe the strategy as holding a long Treasury for X years and comparing it with rolling over one-year T-bills for the whole maturity horizon.\
+\
+7. Distinguish ex-post realized excess return from ex-ante premium\
+- A realized excess return is not itself the term premium.\
+- It is a noisy realization.\
+- The term premium is an expected compensation, conceptually related to conditional expected excess returns.\
+\
+8. Expand the AFNS / affine-model explanation\
+- Under the physical measure P, the state variables evolve according to their actual expected dynamics.\
+- Under the risk-neutral measure Q, bond prices are generated using risk-adjusted dynamics.\
+- The difference between P and Q dynamics is governed by the market price of risk.\
+- That wedge produces the term premium.\
+- Writing only \'93P != Q\'94 is directionally correct but too compressed for the motivation section.\
+\
+9. Separate estimating the premium from explaining the premium\
+These are two distinct stages:\
+\
+Stage 1:\
+Estimate TP_t^(n)\
+\
+Stage 2:\
+Explain TP_t^(n) using VIX, credit factors, macro variables, etc.\
+\
+The current text mixes these stages.\
+\
+10. Build a stronger bridge from corporate credit conditions to government yields\
+If the dependent variable is a government yield curve or sovereign term premium, the economic mechanism should be explicit:\
+\
+credit-market stress\
+-> risk appetite / intermediary balance sheets / flight-to-quality\
+-> government bond demand\
+-> term premium / yield-curve movements\
+\
+Without this mechanism, the credit-risk section appears disconnected from the sovereign-yield question.\
+\
+11. Refine the description of the Excess Bond Premium\
+- The Excess Bond Premium is not simply arbitrary \'93leftover unexplained variation\'94 in corporate spreads.\
+- In the Gilchrist-Zakrajsek framework, one first models the component of corporate bond spreads attributable to expected default risk and observable issuer / bond characteristics.\
+- The residual component is then interpreted as an excess bond premium associated with investors\'92 required compensation and credit-market sentiment.\
+\
+12. Separate credit risk from credit risk appetite\
+- A widening CDS index can reflect higher expected default losses, greater risk aversion, lower intermediary risk-bearing capacity, liquidity stress, or several of these at once.\
+- Therefore, movements in CDS or credit spreads should not automatically be labelled entirely as \'93credit risk premium.\'94\
+\
+13. Strengthen the VIX rationale\
+Instead of calling VIX only a sentiment variable, use a clearer economic mechanism:\
+\
+VIX\
+-> aggregate uncertainty / risk aversion\
+-> demand for safe assets and changes in risk-bearing capacity\
+-> bond risk premia and yield-curve dynamics\
+\
+Then test whether VIX adds explanatory content after controlling for conventional yield-curve and macro factors.\
+\
+14. Define a benchmark model\
+If the research question is whether VIX and credit factors should be incorporated into yield-curve modelling, there must be a comparison benchmark.\
+\
+Examples:\
+\
+DNS / AFNS / macro-AFNS\
+\
+versus\
+\
+DNS / AFNS + VIX + credit factor\
+\
+The contribution is then measured in terms of fit, forecasting, or explanatory power.\
+\
+15. Decide what the dependent variable actually is\
+The current draft moves among several possible targets:\
+\
+- yield levels y_t^(n)\
+- DNS factors L_t, S_t, C_t\
+- term premia TP_t^(n)\
+- excess returns rx_\{t+1\}^(n)\
+\
+These are different research questions and require different empirical designs.\
+\
+Potential thesis directions hidden inside the draft\
+\
+A. Predict bond excess returns\
+Use yield-curve variables, VIX, and credit predictors to forecast future government-bond excess returns.\
+\
+B. Estimate sovereign term premia\
+Use an affine / AFNS model to decompose yields into expected short rates and term premia, then explain the term-premium variation using VIX and credit-market factors.\
+\
+C. Augment a yield-curve model\
+Add VIX and credit-risk / risk-appetite variables to a DNS / AFNS framework and test whether they improve yield-curve fit or forecasting.\
+\
+Suggested storyline\
+\
+Expectations Hypothesis\
+-> empirical rejection\
+-> time-varying expected excess returns\
+-> term premium\
+-> need to estimate the term premium\
+-> affine / AFNS decomposition\
+-> what drives the estimated premium?\
+-> VIX + credit conditions\
+\
+This storyline is cleaner because each step motivates the next one and keeps the financial question ahead of the technical machinery.\
+}

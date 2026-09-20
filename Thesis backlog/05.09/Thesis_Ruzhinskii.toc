@@ -1,0 +1,11 @@
+\contentsline {chapter}{\numberline {1}Introduction}{1}{}%
+\contentsline {section}{\numberline {1.1}Purpose}{1}{}%
+\contentsline {section}{\numberline {1.2}Contribution}{1}{}%
+\contentsline {section}{\numberline {1.3}Limitations}{2}{}%
+\contentsline {paragraph}{Structure}{2}{}%
+\contentsline {chapter}{\numberline {2}Theory and prior research}{3}{}%
+\contentsline {chapter}{\numberline {3}Methodology}{5}{}%
+\contentsline {chapter}{\numberline {4}Results and discussion}{7}{}%
+\contentsline {chapter}{\numberline {5}Conclusions}{9}{}%
+\contentsline {chapter}{Bibliography}{9}{}%
+\contentsline {chapter}{Appendix}{11}{}%

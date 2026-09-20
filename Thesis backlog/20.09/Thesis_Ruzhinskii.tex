@@ -1,0 +1,351 @@
+% created by Agnieszka Jach, Helsinki, 2020
+
+\documentclass[11pt,leqno]{book}
+
+\usepackage{amsmath,amssymb,amsfonts} % Typical maths resource packages
+\usepackage{graphicx}                 % Packages to allow inclusion of graphics
+\usepackage{color}                    % For creating coloured text and background
+\usepackage{array}%for flexible tables
+\usepackage{natbib}%referencing styles
+
+\pagestyle{plain}%to suppress page headings
+
+\setlength{\textwidth}{6.5in} \setlength{\textheight}{9in}
+\setlength{\evensidemargin}{12pt} \setlength{\oddsidemargin}{0in}
+\setlength{\topmargin}{0in}
+\renewcommand{\baselinestretch}{1.5}%spacing
+\setlength{\headheight}{0in} \setlength{\headsep}{0in}
+
+
+\begin{document}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%title page
+\begin{titlepage}
+
+\begin{flushright}
+\includegraphics[width=0.2\textwidth]{hanken_logo_rgb.jpg}
+\end{flushright}
+
+\centering
+
+\vspace*{1in}
+
+{\LARGE Do the credit risk and market uncertainty help to explain and model the sovereign yield curve?}
+
+\vspace*{1in}
+
+{\Large Daniil Ruzhiskii}
+
+\vspace*{3.5in}
+
+Department of Finance
+
+Hanken School of Economics
+
+Helsinki
+
+2026
+\end{titlepage}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%page i, English abstract
+\begin{table}[h]
+\noindent
+{\Large HANKEN SCHOOL OF ECONOMICS}\\
+\vspace{0.5cm}
+
+\begin{tabular}{ | p{9cm} | p{4.55cm}| } 
+\hline
+{\bf Department of ... } & {\bf Type of work: Thesis}\\
+\hline
+{\bf Author: ...} & {\bf Date: ...}\\
+\end{tabular}
+%%%
+\begin{tabular}{ | p{14cm}| } 
+\hline
+{\bf Title: Text Text Text Text Text Text Text Text Text}\\
+\hline
+{\bf Abstract:} \\
+Text Text Text Text Text Text Text Text Text  
+
+ 
+\\
+\hline
+{\bf Keywords: word1, word2, word3}\\
+\hline
+\end{tabular}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%page ii, Swedish abstract
+\begin{table}[h]
+\noindent
+{\Large SVENSKA HANDELSH\"{O}GSKOLAN}\\
+\vspace{0.5cm}
+
+\begin{tabular}{ | p{9cm} | p{4.55cm}| } 
+\hline
+{\bf Institution: ...} & {\bf Arbetets art: ...}\\
+\hline
+{\bf F\"{o}rfattare och studerandenummer: ...} & {\bf Datum: ...}\\
+\end{tabular}
+%%%
+\begin{tabular}{ | p{14cm}| } 
+\hline
+{\bf Avhandlingens rubrik: Text Text Text Text Text Text Text Text Text}\\
+\hline
+{\bf Sammandrag::} \\
+Text Text Text Text Text Text Text Text Text  
+
+\\
+\hline
+{\bf Nyckelord: ord1, ord2, ord3}\\
+\hline
+\end{tabular}
+\end{table}
+
+\pagenumbering{roman}%Roman numerals before Chapter 1
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%Contents (including bibliography and appendices)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%, list of tables, list of figures
+\tableofcontents
+\listoftables
+\listoffigures
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Introduction}\label{ch:intro}
+\pagenumbering{arabic}%Arabic numerals from Chapter 1 onwards
+%\setcounter{page}{1}%re-set the page counter
+
+The topic of the yield curve modelling is particularly important for the fixed income investment and interest rate derivatives trading. The price of the plain vanilla bond is based on the discounting of the future cash flows which is normally determined by the gross rate of return the asset earns or the yield to maturity. If one has that yield at their disposal, it is possible to construct the fair price of the asset. However, there is a secondary challenge rooting from the same nature of the bond price. As it is in mathematical connection with the cash flows the bond earns during its duration, the price of this cash flows will directly depend on the market yield, which is not constant. 
+
+For this purpose, the yield curve modelling and forecasting methods are broadly used in both academic research and in industry to identify the valid forces associated with the yield curve which would allow the financial institutions to price cash flows reliably resulting in the robust performance on the financial markets. To name some of the statistical methods: bootstrapping or interpolation come first to one's mind. To name some of the most notable models, Nelson Siegel or Svensson extension are widely used by practitioners, for example NS model extension is benchmarked by the ECB. All of them aim to derive fit the current yield curve data and make the future forecast as accurate as possible. 
+
+There are numerous extensions of the Nelson-Siegel model, as it proved to be the parsimonious, simple and transparent model which fits the entire yield curve using just three latent factors. The rationale behind is that the term structure is interdependent, meaning the certain maturities co-move together which essentially means that there is no need to model every single maturity separately. This significantly reduces the computational burden and preserves the simplicity of the model. The forecasting version of the model which was introduced by Francis and Diebold in 2006 (Dynamic Nelson Siegel) which aims to produce the yield curve forecast based on the historical time series of the yields and derived latent variables.
+
+On the other hand, there is another method motivated by the financial rationale. While statistical models are famous for its good fit in terms of empirical performance, they do not fit into the financial pricing theory, which breaks the assumptions of the fair pricing of cash flows the instruments generate, resulting in price not consistent with the reality. To be precise, the no-arbitrage conditions are not taken into consideration, which imposes the reliability concern on the pricing of fixed income derivatives in particular. 
+
+Instead, another class of models exist which is called affine term structure models (Duffie \& Kan 1996), which puts at the forefront the financial pricing consistency rather statistical fit. However, as one may expect, the empirical fit has not proved to be outstanding or at par with the statistical models. Hence, there was a need to take the best features of both worlds and yet preserve the goodness of fit and financial pricing fundamentals.
+
+Another meaningful question in the yield curve modelling is to decompose and identify the certain risks which investors require the compensation for, while holding the bond of the particular maturity. What are the reasons why investors require the compensation for the certain maturities? The latent factors (ie the yield curve itself) is proven to be the valid vector of the factors explaining the variation in its movements. However, this explains only the future expectation of the rates and misses the point of the additional bond risk premium which is embedded on top on the future expectations. The expectation hypothesis has been disproved empirically, which motivates for the inclusion of premiums in the composition of the yield curve.
+
+The modern yield curve modelling practices require both plausible fit of the model on empirical data as well as integration of the financial pricing mechanics \citep{rebonato:2016}. The empirical literature suggests that while the pure statistical models are well-fitted to the real data, there is an inevitable aspect of making sensical conclusions applicable to the financial investment world \citep{rebonato:2016, diebold:rudebusch:2013}. In addition, \citet[p.~405]{duffee:2002} mentions: "Although forecasting future yields is important in its own right, a model that is consistent with finance theory and produces accurate forecasts can make a deeper contribution to finance". The proposed joint collaboration between the statistics and no-arbitrage pricing theory yields the plausible practical results. For example, \citet{ang:piazzesi:2003} model the short rate with the vector of both latent variables and the macro variables which combines the necessary financial pricing aspect with the working explanatory vector of the latent factors. Notably, they proved that the resulting model was able to explain up to 85\% of the yield curve movements. The macro-finance term structure models are proved to be the industry standard, however, quite minor deviation outside the topic is noticed in the empirical world.
+
+In contrast to macro drivers, treasuries are market traded securities, hence, market forces may as well contribute to their pricing. One may ponder, which exactly forces are embedded in the pricing of treasuries? Is there a premium for bearing a risk? The Expectation theory states that the yield curve is mostly by the expectation of the future short yields, meaning the longer end maturity yields are effectively their expectation. However, \citep[chap.~19.2,]{cochrane:2005} mentions that risk premium is included into the composition of the yield curve. The investment into the long-end bond exposes the investor to the uncertainty about the future yields which directly will impact the price of bond. The uncertainty about future expectations naturally requires the compensation for bearing such risk. Hence the term premium exists. However, what if such term premium is not constant over time? Given the term premium is not constant, it naturally drives the question of how to model the dynamics of term premium OR reliably extract such component from the available term structure. However, in order to model the premium for holding risky bonds, one needs to extract it first. Surprisingly, there is not much empirical evidence which corroborates the financial market drivers contributing to formulation of the yield curve.
+
+Credit risk is the fundamental component of the yield premium decomposition as the investors bear the default risk of the counterparty. There is an uncertainty if the firm/state will be able to repay its obligations in the future, hence investors require risk premium which is embedded in the yields. In addition, the overall market distress reflects the uncertainty perception of the investors caused by the market wide turbulences. The no-arbitrage pricing postulates the investors being risk averse and hence for any uncertainty one is expected to require the additional risk premium. I propose the suggestion if the general fear factor on the markets measured by the conventional fear gauge of the VIX volatility index and the vector of the credit risk variables are able to improve the fit of the model. The motivation for including the VIX is the following: historically it was benchmarked as the macroeconomy expectation which traders expect to happen in the future. Moreover, the higher volatility on the market may often suggest the higher distress which may recurse into the higher risk compensation demanded by the investors. Similarly, credit risk variables directly reflect the uncertainty around the counterparty being able to repay its obligations. Alternatively, the variables like the CDS index or the overall CDS market activity may be derived to reflect the demand on the credit risk hedging, which would determine overall instability on the credit markets. The higher the uncertainty - higher the compensation for bearing the risks.  
+
+
+\section{Purpose}
+
+Text Text Text Text Text Text Text Text Text  
+
+\section{Contribution}
+
+In the light of scarce empirical literature on yield curve modelling with aid of credit risk and market uncertainty proxies, the research contributes the evidence on the explanatory and forecasting power of the affine term structure model including the conventional latent state variables as well as the aforementioned financial factors. 
+
+In addition, the sovereign credit risk decompositionIt was found to be associated with the global macro conditions  \citept{longstaff:pan:pedersen:singleton:2011}.  \textbf{Placeholder: Write the rationale that traditionally sovereigns were considered as safe heaven investment during instability}. Given the latest turbulences in the world economics, the sovereign markets might not be as risk-free as they used to be. Hence there is a proposition if the credit risk and market distress measures are able to explain the sovereign yield curve as well as the macro-finance affine term structure models.
+
+\section{Limitations}
+
+Text Text Text Text Text Text Text Text Text  
+
+
+\paragraph{Structure} The thesis is organized as follows. In Chapter \ref{ch:theory} ...
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Theory and prior research}\label{ch:theory}
+
+\section{Bond Prices and Interest Rates}
+
+\textbf{Plan: Show that once one knows the yields, they can get the bond price and vice versa. This opens the bond pricing channel if one can model the yield curve reliably. }
+
+
+The pricing theory of fixed-income securities can be introduced through the zero-coupon bond. Let \(P(t,T)\) denote the price at time \(t\) of a 
+zero-coupon bond that pays one unit of currency at maturity \(T\). Thus,  \(P(t,T)\) represents the present value at time \(t\) of receiving one unit 
+at time \(T\). For positive interest rates, the value of this future payment is lower than one today because of the time value of money. Consequently, 
+the zero-coupon bond price can itself be interpreted as a discount factor  between \(t\) and \(T\).
+
+Let  \(\tau = T-t\) denote the time remaining until maturity. If \(y(t,T)\) denotes the continuously compounded zero-coupon yield over the interval \([t,T]\), the price of the zero-coupon bond can be written as
+
+\begin{equation}
+P(t,T) = \exp[-y(t,T)(T-t)\right] = \exp[-y(t,T)\tau]
+\label{e:bondprice} 
+\end{equation}
+
+The exponential representation follows naturally from the discrete compounding. If interest is compounded \(m\) times per year, the 
+discount factor can be written as
+
+\begin{equation}
+P(t,T) = (1+\frac{y_m}{m})^{-m(T-t)},
+\end{equation}
+
+where \(y_m\) denotes the corresponding annual interest rate. As the compounding frequency increases without bound,
+
+\begin{equation}
+\lim_{m\rightarrow\infty} (1+\frac{y_m}{m})^{-m(T-t)} = \exp[-y(t,T)(T-t)],
+\end{equation}
+
+which gives the continuously compounded representation in 
+Equation~(\ref{e:bondprice}).
+
+The continuously compounded zero-coupon yield can therefore be recovered directly from the observed zero-coupon bond price. Taking logarithms of 
+Equation~(\ref{e:bondprice}) gives
+
+\begin{equation}
+y(t,T) = -\frac{\ln P(t,T)}{T-t}
+= -\frac{\ln P(t,T)}{\tau}.
+\label{e:zeroyield} \end{equation}
+%
+
+\section{Expectation hypothesis and premiums}
+
+\textbf{Plan: Expectation hypothesis and its failure. What other premiums investors demand? The yields are not just the expectations of the future short rates}
+
+The first two principal components (called level and slope) are known to predict the yield curve well, but what about the determinants of the longer maturities? Cochrane and Piazzesi 2005 show that the forwards rates account for the high share of the bond returns forecast. 
+
+\section{Affine Term structure models}
+
+\textbf{Plan:  As soon as one have an understanding of the premiums embedded into the term structure, one may have the educated guesses on the factors which may proxy these premiums which would positively reflect on the explanatory power and forecasting fit of the model. 
+However, there is not only the economical rationale which is important. What if the model makes sense theoretically but has no practical application?}
+
+\begin{itemize}
+	\item State overall framework, notable fundamental papers, lay foundation for the methodology
+	\item Term premium explanation via the Affine term structure models, but bad empirical fit
+ \end{itemize}
+ 
+ 
+ 
+ \subsection{Statistical models - Nelson Siegel, DNS - then Transition towards AFNS}
+\textbf{Plan: State shortly about Nelson Siegel and DNS, the model has the good empirical fit but it does not make sense financially, it allows the arbitrage opportunities which violates the principles of the asset pricing.}
+
+\begin{itemize}
+	\item Connect AFNS that DNS was missing arbitrage free mechanics.
+	\item  Cite \citet{duffee:2011} that the latent factors cannot explain the whole of the yield curve. Motivate the existence of the Macro-finance models emergence. 
+\end{itemize}
+ 
+ 
+\section{Macro-affine term structure models}
+\textbf{Plan: Add into the blend macro rationale and examples of yield curve modelling papers}
+
+\begin{itemize}
+    \item Macro-finance term structure models explaining the term premium.
+    
+    \item Expected short rates + term premium + other premiums.
+    
+    \item Macro factors:
+    \begin{itemize}
+        \item Monetary policy.
+        \item Supply/demand effects (QE \& QT).
+        \item Inflation.
+    \end{itemize}
+    
+    \item Yes, but what other premiums are included? Bonds are still traded instruments, 
+    and investors make investment choices. What other premiums do investors require 
+    as compensation?
+\end{itemize}
+
+\section{Credit and market uncertainty}
+
+I briefly mentioned earlier that there are other premiums in addition to the term premium. For example, \citet{pan:singleton:2008} consider VIX volatility index as notable proxy of the credit risk perceived by the markets, and hence, for the investors' risk appetite towards credit exposure. They conducted the study of the CDS spread term structure and found economical risk premium in composition of the CDS spreads. Among other findings in the paper, the researchers constructed the credit risk premium measure and run the simple OLS regression using the regressors VIX, spread between 10-year return on U.S. BB-rated industrial corporate bonds and the 6-month U.S. Treasury bill rate and option implied volatility measure. Notably, the VIX correlated with the derived measure of credit risk premium frequently spanning different time periods and the sample countries. The authors suggested that the investors' sentiment towards the credit event was associated (among other things) with the anticipated risk on the distress on the financial markets. Similarly, \citet{longstaff:pan:pedersen:singleton:2011} constructed the principal components from CDS standardised sovereign spreads and found VIX index to be positively moderately (60\%) correlated with the subject matter. The regression on the constructed principal components was run, too. Several endogenous variables were considered, notably local economy measures such as local stock market and strength of the local currency. It is interesting that the study does not include the US as a sample country, which allowed the researchers to use US market health measures as the proxies of the global economy. They motivate the selection as most of the US economy turbulences have the contagion on the global economy too. Of course, other measures were included too. Results point out that the global macro conditions rather the country specific ones influence the credit risk premium component embedded into the sovereign CDS spreads. In addition, using the similar methodology as \citet{pan:singleton:2008}, \citet{longstaff:pan:pedersen:singleton:2011} conducted the sovereign credit risk premium decomposition and found global economic factors (stock market and volatility premium) to impact the credit premium component statistically significantly. Finally, I would like to note that the research underlines the scarcity of the empirical literature on the topic of the sovereign credit risk, which lays additional motivation to examine the credit risk measures as determinants of the sovereign curve. 
+
+Continuing about the market volatility empirical findings, the study by \citet{christensen:lopez:rudebusch:2016} aimed to examine the factors which determine the premium embedded into the inflation protection option in TIPS bonds. They found that the VIX risk gauge was its main source. Another study conveys the evidence about market volatility impacts on sovereign curve. The research by \citet{moench:soofi:siavash:2022}  takes the step forward alternative to the traditional path by deepening into modelling of second moment of the yields. On top of the conventional first and second principal components which explain well the major share of the yield curve, they add the yield news shock (which is orthogonal to the yields simultaneously and have the delayed impact on the yield curve). In turn, such shock is found to be correlated with VXO implied option volatility index which pushes the conclusion of world financial market volatility could be a major driver of the yield curve volatility. Shifting the focus towards the aggregate market health measures, such as conventional market indices or CDS aggregate indices. \citet{ang:longstaff:2013} model the systemic credit shock based on the sovereign CDS spreads and then run the regression on it. They found that the growth of the major stock indices was negatively associated with the systemic sovereign credit risk in both the US and Europe. On top of that, the aggregate CDS hedging activity index such as CDX for US or iTraxx for Europe were found to have positive relationship with the sovereign credit shock, Again recalling the VIX mentioned so many times, the same research found the negative correlation between VIX and US sovereign credit risk motivating it with the capital flows into the safe heaven assets, like US treasuries. This provides the direct evidence on the investors' behaviour in case of market wide distress, supporting the proposed rationale of the credit risk premium consideration. 
+
+If one talks about the world market instabilities, of course 2008 financial crisis comes first to one's mind. It was contagious to other countries and Europe state was not the exception. There are empirical sources describing the sovereign default risk rising in European states and how the EBC was mitigating the domino spillovers on the trust to euro sovereign debt \citet{buraschi:whelan:2016, krishnamurthy:nagel:vissingjorgensen:2018}. In particular the European sovereign bond crisis 2010-2013 urged the emergence of the empirical evidence on how much of the default risk compensation the investors were demanding for lending to the state. For example, study by \citep{krishnamurthy:nagel:vissingjorgensen:2018} was novel to apply the event study on the decomposed premiums of the european sovereign debt. They analysed how much effect the financial markets anticipated from EBC unconventional policy campaigns (SMP, OMP, LTRO). In other words, they analysed the market response which reflected in how much the yields moved during the two day window after announcement of the campaigns. The study identifies the major role of the default risk premium in yields decomposition while underlying the significant reduction of the stated premium after ECB policy announcements. While pursuing different economic rationale, \citet{costain:nuno:thomas:2025} also find the evidence of the credit risk premium role in the bond yields. They contribute to the current literature by extending the workhorse model proposed by \citet{vayanos:vila:2021} by allowing the credit default compensation channel for the preferred-habitat risk-averse investors in sovereign debt market. In addition to the term premium compensation for the duration exposure on the market, they mark that some European states are not completely default free and hence the some European sovereign debt holding must be compensated with the credit risk premium. To support this, also \citep{ang:longstaff:2013}. find the numerical evidence of how much the credit default risk has spiked in 2008-2009 and post well-known event in Europe states like Greece, Ireland, Italy, Portugal and Spain. Continuing, \citet{costain:nuno:thomas:2025}  elaborate the credit risk premium component compensation exactly on the example of Italian sovereign debt. They show that the sovereign spread between the states can be decomposed into expected default loss and credit risk premium. They interpret the German and Italian duration risk (term premium) being roughly the same due to Germany's debt being almost default free and due to both countries sharing same monetary policy regulations. This allows to infer the default probabilities from the yield curve. One of the most interesting findings is that the credit risk premium is attained to roughly 3/4 of the Germany-Italy spread, meaning, the investors, again, require the compensation for the sovereign "risk-free" debt which is directly embedded into the produced yield curve. 
+
+\subsection{European Sovereign bond crisis 2011-2013}
+
+Additional evidence on why the credit risk is a motivated guess variable for the determinant of the yield curve. 
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Methodology}\label{ch:method}
+
+Methodologically, the purpose of this study is to keep the empirical framework fairly simple and straightforward while being both financially and econometrically sensible. One of such candidates can be framework proposed by \citet{ang:piazzesi:2003}: diagonal restricted dyanmics of the latent variables, Gaussian dynamics of the short rate and the affine feature of the resulting bond pricing framework. Such modelling is replicable thanks to its wide-spread application in empirical literature. In addition, the conventional affine no-arbitrage term structure modelling allows the parameter tinkering in the covariance matrices of the transition and measurement equations, which allows to assert for the different market dynamics. Moreover, the benefit of the affine framework is that it allows the alternative selections of the short rate process, as long as it keeps the affine convention.  Also, refer to the paper by \citep{krishnamurthy:nagel:vissingjorgensen:2018}  on how they isolate Expectation hypothesis + term premia components of the bond yields by assuming them to be reflected in EONIA swap rates.
+
+One may question the novelty of the proposed study, while there already exists the study by \citep{krishnamurthy:nagel:vissingjorgensen:2018} . However, the core emphasis in the latter is to determine how well the default, redenomination and local segmentation risks explain the sovereign bond yield spreads (they take the difference between the bond yields and EONIA swap rates motivating to accomodate for expected future yields and term premium this way). This means that they pursue rather economical reasoning goal, directly stating the decomposition of the ECB mitigation policies impacts on the sovereign defaulltable bonds. In contrast, the current research aims to identify how well on average the default risk and the market volatility explain the yield curve to further be applied in practical applications, such as forecasting and modelling.
+
+Despite the two referred methodologies are quite similar, there are visible technical differences which reflect the purpose and financial intepretation of the two models. The commonly used approach in macro-finance term structure models is to represent the yield curve with level, slope and curvature via the latent state vector (dynamics modelled with transition equation) and extend it with the additional macro-variables as in \citet{ang:piazzesi:2003}. \textbf{Placeholder: Also check the papers that reference Ang Piazzesi 2003 to get the understanding of empirical models used in MTSM and how well the proposed model performs empirically}.
+
+In contrast, \citep{krishnamurthy:nagel:vissingjorgensen:2018} define a different path as they do not use principal components of the yield curve. Instead they identify the economically interpretable latent components of the sovereign curve, specifically sovereign default, redenomination and market segmentation risks translated into premiums. Then the transition equation defines the time-series dynamics of these latent components while their final identification in the yield curve is achieved via the measurement equation. They translate the factor loading matrix obtained from the transition equation with help of loading matrix which serves an identification purpose literally switching on and off the specific risk channels according to the economic rationale of the examined instruments. 
+
+
+
+\subsubsection{Data}
+
+\begin{itemize}
+ \item\citet{longstaff:pan:pedersen:singleton:2011}: sample countries include Brazil, Bulgaria, Chile, China, Columbia, Croatia, Korea, Malaysia, Mexico, Philippines, Poland, Russia, S. Africa, Thailand, Turkey
+ \item\citet{pan:singleton:2008}: sample countries include Mexico, Korea, Turkey
+ \item\citep{ang:longstaff:2013}: find the vulnerability of Greece, Portugal, Ireland, Italy, Spain and Belgium to the sovereign credit systemic risks. 
+\end{itemsize}
+
+The sovereign CDS spreads provide the direct measure of the state credit risk comparing to the sovereign spreads due to the variety of other macro factors determining the latter one, which may blur the credit risk component \citep{ang:longstaff:2013}. However, \citep{krishnamurthy:nagel:vissingjorgensen:2018}) argue that CDS is not the direct proxy of the default risk of the sovereign state, due to the several reasons. First, CDS might not even trigger in case the default like event occurs, such as debt restructuring or denomination. Second, the history of ECB mitigations during 2010-2013 crisis indicates that investors would be relieved in case the bank would guarantee the repurchase of the defaultable bond which would artificially lower the CDS rates while the real default risk situation would not change. However, these two reasons are purely economical while the goal of this current study is to measure the investors' perception on the sovereign credit risk and if such premium explains well the yield curve state. This is another argument supporting the difference of the proposed study to the already conducted empirical literature. 
+
+Several sources refer to the vulnerability of the sovereign debt market during post 2008-crisis period \citep{ang:longstaff:2013, buraschi:whelan:2016}. in fact, the Euro sovereign bond crisis was called to be the systemic shock happening across the euro state due to the shared vulnerability of the state as a unite mechanism\citep{ang:longstaff:2013}. Ang and Longstaff 2013 provide the detailed motivation why the US and Europe are considered economically similar and why the state-like economic composition may have the contagious effect in case of the systematic credit shock.
+
+
+Country empirical selection:
+\begin{itemize}
+    \item Yield curve data (government/sovereign curve :
+    \begin{itemize}
+        \item Italy
+         \item Spain
+         \item Portugal
+         \item Netherlands
+         \item Greece
+         \item Finland (recent decline in the sovereign credit ratings)
+         \end{itemize}
+
+    \item Candidate explanatory variable block (main: some credit risk premium factor, i.e. aggregate price of credit risk):
+    \begin{itemize}
+        \item CDS index activity (iTraxx different grades)
+        \item CDS spreads on sovereigns of the selected countries (bloomberg, \citep{longstaff:pan:pedersen:singleton:2011, ang:longstaff:2013})
+        \item VIX / VOX volatility index (not a credit risk measure, but instead measures uncertainty and fear in the market).
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Empirical Framework}
+
+No-arbitrage-pricing-consistent composition:
+
+\begin{enumerate}
+    \item Latent factor + additional observed factor vector dynamics 
+    $\rightarrow$ short-rate dynamics 
+    $\rightarrow$ risk-neutral expectation of bond price 
+    $\rightarrow$ market price of risk reverse-engineering to the $\mathbb{P}$-measure using the SDF (pricing kernel) 
+    $\rightarrow$ yield curve.
+    
+    \begin{itemize}
+        \item CIR-like dynamics of the explanatory latent + observed factor dynamics. Reason: the CIR type with the square root of the random variable in the diffusion itself may allow for negative values in the random variable, which will directly impact the distribution and recursively impact the short-rate distribution. Wanted to study how the different specifications of the $X_t$ (transition equation of the explanatory factors) may impact the distribution. Referred to the example of Bachelier dynamics of the short rate in comparison to the conventional GBM, which causes the volatility smile and does not allow for negative rates due to its log-normality.
+        
+        \item Choose a market-data-consistent covariance matrix of the residuals and the latent variable matrix.
+        
+        \item Benchmark similar research with reasonable dynamics of the market price of risk, which impacts the dynamics of the pricing kernel.
+        
+        \item Short-rate specification, as well as bond-price and yield-pricing formulas, should remain affine.
+    \end{itemize}
+    
+    \item AFNS / DNS as reference models to compare the performance (if time left).
+    
+    \item Further research potential: deepen into the decomposition of the credit risk and market instability channels models mean and variance of the yields. Application of the stochastic volatility and impulse response function to the shocks of credit \citet{moench:soofi:siavash:2022} \end{enumerate}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Results and discussion}\label{ch:results}
+
+Text Text Text Text Text Text Text Text Text  
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Conclusions}\label{ch:concl}
+
+Text Text Text Text Text Text Text Text Text  
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%bibliography
+\bibliographystyle{chicago}
+\addcontentsline{toc}{chapter}{Bibliography}
+\bibliography{References_Ruzhinskii}%see myreferences.bib
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\addcontentsline{toc}{chapter}{Appendix}
+\chapter*{Appendix: Additional descriptive statistics}%with an * to suppress numbering
+
+Text Text Text Text Text Text Text Text Text  
+
+\end{document}

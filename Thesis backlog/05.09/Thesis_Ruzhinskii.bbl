@@ -1,0 +1,31 @@
+\begin{thebibliography}{}
+
+\bibitem[\protect\citeauthoryear{Ang and Piazzesi}{Ang and
+  Piazzesi}{2003}]{ang:piazzesi:2003}
+Ang, A. and M.~Piazzesi (2003).
+\newblock A no-arbitrage vector autoregression of term structure dynamics with
+  macroeconomic and latent variables.
+\newblock {\em Journal of Monetary Economics\/}~{\em 50\/}(4), 745--787.
+
+\bibitem[\protect\citeauthoryear{Diebold and Rudebusch}{Diebold and
+  Rudebusch}{2013}]{diebold:rudebusch:2013}
+Diebold, F.~X. and G.~D. Rudebusch (2013).
+\newblock {\em Yield Curve Modeling and Forecasting: The Dynamic Nelson-Siegel
+  Approach}.
+\newblock The Econometric and Tinbergen Institutes Lectures. Princeton
+  University Press.
+
+\bibitem[\protect\citeauthoryear{Pan and Singleton}{Pan and
+  Singleton}{2008}]{pan:singleton:2008}
+Pan, J. and K.~J. Singleton (2008).
+\newblock Default and recovery implicit in the term structure of sovereign cds
+  spreads.
+\newblock {\em The Journal of Finance\/}~{\em 63\/}(5), 2345--2384.
+
+\bibitem[\protect\citeauthoryear{Rebonato}{Rebonato}{2016}]{rebonato:2016}
+Rebonato, R. (2016).
+\newblock Structural affine models for yield curve modeling.
+\newblock In P.~Veronesi (Ed.), {\em Handbook of Fixed-Income Securities}, pp.\
+   239--264. John Wiley \& Sons.
+
+\end{thebibliography}
