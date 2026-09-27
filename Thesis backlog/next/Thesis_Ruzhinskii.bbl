@@ -13,12 +13,38 @@ Ang, A. and M.~Piazzesi (2003).
   macroeconomic and latent variables.
 \newblock {\em Journal of Monetary Economics\/}~{\em 50\/}(4), 745--787.
 
+\bibitem[\protect\citeauthoryear{Bekaert and Hodrick}{Bekaert and
+  Hodrick}{2001}]{bekaert:hodrick:2001}
+Bekaert, G. and R.~J. Hodrick (2001).
+\newblock Expectations hypotheses tests.
+\newblock {\em The Journal of Finance\/}~{\em 56\/}(4), 1357--1394.
+
+\bibitem[\protect\citeauthoryear{Bekaert, Hodrick, and Marshall}{Bekaert
+  et~al.}{1997}]{bekaert:hodrick:marshall:1997}
+Bekaert, G., R.~J. Hodrick, and D.~A. Marshall (1997).
+\newblock On biases in tests of the expectations hypothesis of the term
+  structure of interest rates.
+\newblock {\em Journal of Financial Economics\/}~{\em 44\/}(3), 309--348.
+
 \bibitem[\protect\citeauthoryear{Buraschi and Whelan}{Buraschi and
   Whelan}{2016}]{buraschi:whelan:2016}
 Buraschi, A. and P.~Whelan (2016).
 \newblock Bond markets and unconventional monetary policy.
 \newblock In P.~Veronesi (Ed.), {\em Handbook of Fixed-Income Securities}. John
   Wiley \& Sons.
+
+\bibitem[\protect\citeauthoryear{Campbell and Shiller}{Campbell and
+  Shiller}{1991}]{campbell:shiller:1991}
+Campbell, J.~Y. and R.~J. Shiller (1991).
+\newblock Yield spreads and interest rate movements: A bird's eye view.
+\newblock {\em The Review of Economic Studies\/}~{\em 58\/}(3), 495--514.
+
+\bibitem[\protect\citeauthoryear{Christensen, Diebold, and
+  Rudebusch}{Christensen et~al.}{2011}]{christensen:diebold:rudebusch:2011}
+Christensen, J. H.~E., F.~X. Diebold, and G.~D. Rudebusch (2011).
+\newblock The affine arbitrage-free class of nelson--siegel term structure
+  models.
+\newblock {\em Journal of Econometrics\/}~{\em 164\/}(1), 4--20.
 
 \bibitem[\protect\citeauthoryear{Christensen, Lopez, and Rudebusch}{Christensen
   et~al.}{2016}]{christensen:lopez:rudebusch:2016}
@@ -38,6 +64,18 @@ Costain, J., G.~Nu{\~n}o, and C.~Thomas (2025).
   union.
 \newblock {\em The Journal of Finance\/}~{\em 80\/}(4), 2389--2434.
 
+\bibitem[\protect\citeauthoryear{Dai and Singleton}{Dai and
+  Singleton}{2000}]{dai:singleton:2000}
+Dai, Q. and K.~J. Singleton (2000).
+\newblock Specification analysis of affine term structure models.
+\newblock {\em The Journal of Finance\/}~{\em 55\/}(5), 1943--1978.
+
+\bibitem[\protect\citeauthoryear{Diebold and Li}{Diebold and
+  Li}{2006}]{diebold:li:2006}
+Diebold, F.~X. and C.~Li (2006).
+\newblock Forecasting the term structure of government bond yields.
+\newblock {\em Journal of Econometrics\/}~{\em 130\/}(2), 337--364.
+
 \bibitem[\protect\citeauthoryear{Diebold and Rudebusch}{Diebold and
   Rudebusch}{2013}]{diebold:rudebusch:2013}
 Diebold, F.~X. and G.~D. Rudebusch (2013).
@@ -51,10 +89,22 @@ Duffee, G.~R. (2002).
 \newblock Term premia and interest rate forecasts in affine models.
 \newblock {\em The Journal of Finance\/}~{\em 57\/}(1), 405--443.
 
-\bibitem[\protect\citeauthoryear{Duffee}{Duffee}{2011}]{duffee:2011}
+\bibitem[\protect\citeauthoryear{Duffee}{Duffee}{2011}]{Duffee:2011}
 Duffee, G.~R. (2011).
 \newblock Information in (and not in) the term structure.
 \newblock {\em The Review of Financial Studies\/}~{\em 24\/}(9), 2895--2934.
+
+\bibitem[\protect\citeauthoryear{Duffie and Kan}{Duffie and
+  Kan}{1996}]{duffie:kan:1996}
+Duffie, D. and R.~Kan (1996).
+\newblock A yield-factor model of interest rates.
+\newblock {\em Mathematical Finance\/}~{\em 6\/}(4), 379--406.
+
+\bibitem[\protect\citeauthoryear{Froot}{Froot}{1989}]{froot:1989}
+Froot, K.~A. (1989).
+\newblock New hope for the expectations hypothesis of the term structure of
+  interest rates.
+\newblock {\em The Journal of Finance\/}~{\em 44\/}(2), 283--305.
 
 \bibitem[\protect\citeauthoryear{Krishnamurthy, Nagel, and
   Vissing-Jorgensen}{Krishnamurthy
@@ -77,6 +127,12 @@ Moench, E. and S.~Soofi-Siavash (2022).
 \newblock What moves treasury yields?
 \newblock {\em Journal of Financial Economics\/}.
 
+\bibitem[\protect\citeauthoryear{Nelson and Siegel}{Nelson and
+  Siegel}{1987}]{nelson:siegel:1987}
+Nelson, C.~R. and A.~F. Siegel (1987).
+\newblock Parsimonious modeling of yield curves.
+\newblock {\em The Journal of Business\/}~{\em 60\/}(4), 473--489.
+
 \bibitem[\protect\citeauthoryear{Pan and Singleton}{Pan and
   Singleton}{2008}]{pan:singleton:2008}
 Pan, J. and K.~J. Singleton (2008).
@@ -89,6 +145,20 @@ Rebonato, R. (2016).
 \newblock Structural affine models for yield curve modeling.
 \newblock In P.~Veronesi (Ed.), {\em Handbook of Fixed-Income Securities}, pp.\
    239--264. John Wiley \& Sons.
+
+\bibitem[\protect\citeauthoryear{Sarno, Thornton, and Valente}{Sarno
+  et~al.}{2007}]{sarno:thornton:valente:2007}
+Sarno, L., D.~L. Thornton, and G.~Valente (2007).
+\newblock The empirical failure of the expectations hypothesis of the term
+  structure of bond yields.
+\newblock {\em Journal of Financial and Quantitative Analysis\/}~{\em 42\/}(1),
+  81--100.
+
+\bibitem[\protect\citeauthoryear{Svensson}{Svensson}{1994}]{svensson:1994}
+Svensson, L. E.~O. (1994, September).
+\newblock Estimating and interpreting forward interest rates: Sweden
+  1992--1994.
+\newblock NBER Working Paper 4871, National Bureau of Economic Research.
 
 \bibitem[\protect\citeauthoryear{Vayanos and Vila}{Vayanos and
   Vila}{2021}]{vayanos:vila:2021}

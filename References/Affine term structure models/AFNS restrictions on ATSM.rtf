@@ -1,0 +1,118 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 Times-Roman;\f1\froman\fcharset0 Times-Bold;\f2\fmodern\fcharset0 Courier;
+}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f0\fs24 \cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Yes \'97 the reason it appears in Section 3 rather than Section 2.2 is that the two sections are doing 
+\f1\b different jobs
+\f0\b0 .\
+Section 2.2 asks:\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 How can we construct an arbitrage-free model whose yield loadings look like Nelson\'96Siegel?\
+Section 3 asks:\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 Once we view AFNS as a member of the general three-factor affine class, exactly which parameter restrictions define that subclass?\
+So Section 2.2 is the 
+\f1\b construction
+\f0\b0 , while Section 3 is the 
+\f1\b formal identification of AFNS inside the broader affine model family
+\f0\b0 .\
+The canonical affine model they start from is\
+\pard\pardeftab720\partightenfactor0
+\cf0 \\[ r_t = \\delta_0^n + (\\delta_1^n)'Y_t, \\]\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 with\
+\pard\pardeftab720\partightenfactor0
+\cf0 \\[ dY_t = K_n^P(\\theta_n^P-Y_t)\\,dt + \\Sigma_n dW_t^P, \\]\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 and\
+\pard\pardeftab720\partightenfactor0
+\cf0 \\[ dY_t = K_n^Q(\\theta_n^Q-Y_t)\\,dt + \\Sigma_n dW_t^Q. \\]\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 This is much more general than AFNS.\
+The question in Section 3 is therefore:\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 Which restrictions on \\(\\delta_0,\\delta_1,K^Q,K^P,\\theta^P\\) make this generic affine model become an AFNS model?\
+The most important AFNS restrictions are on the 
+\f1\b risk-neutral dynamics
+\f0\b0 , because those are what determine bond pricing and the Nelson\'96Siegel maturity loadings.\
+For the correlated-factor AFNS model, the central restrictions are essentially:\
+\pard\pardeftab720\partightenfactor0
+\cf0 \\[ \\delta_0^n = 0, \\]\\[ \\kappa_\{11\}^\{n,Q\}=0, \\]\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 and\
+\pard\pardeftab720\partightenfactor0
+\cf0 \\[ \\kappa_\{22\}^\{n,Q\} = \\kappa_\{33\}^\{n,Q\}. \\]\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 These restrictions have very specific meanings.\
+The first,\
+\pard\pardeftab720\partightenfactor0
+\cf0 \\[ \\delta_0^n=0, \\]\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 means there is no independent constant in the instantaneous short-rate equation.\
+The second,\
+\pard\pardeftab720\partightenfactor0
+\cf0 \\[ \\kappa_\{11\}^\{Q\}=0, \\]\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 means the first factor has zero mean reversion under \\(Q\\). This is what allows it to behave like the 
+\f1\b level factor
+\f0\b0 : its loading does not decay with maturity.\
+The third,\
+\pard\pardeftab720\partightenfactor0
+\cf0 \\[ \\kappa_\{22\}^\{Q\} = \\kappa_\{33\}^\{Q\}, \\]\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 forces the second and third factors to share the same decay parameter, essentially the same \\(\\lambda\\). This is what generates the familiar Nelson\'96Siegel slope and curvature loadings:\
+\pard\pardeftab720\partightenfactor0
+\cf0 \\[ \\frac\{1-e^\{-\\lambda\\tau\}\}\{\\lambda\\tau\} \\]\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 and\
+\pard\pardeftab720\partightenfactor0
+\cf0 \\[ \\frac\{1-e^\{-\\lambda\\tau\}\}\{\\lambda\\tau\} - e^\{-\\lambda\\tau\}. \\]\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 So the beautiful point is:\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 Nelson\'96Siegel shape is translated into restrictions on the risk-neutral mean-reversion matrix.\
+That is the core of Section 3.\
+For the 
+\f1\b independent-factor AFNS
+\f0\b0 , they impose additional restrictions so that the factors do not dynamically interact. In particular, \\(K^P\\) is diagonal, and the structure under \\(Q\\) is also more restricted. That is why Table 1 shows many more restrictions for the independent-factor version than for the correlated-factor version.\
+The correlated-factor AFNS is much less restricted because \\(K^P\\) and \\(\\theta^P\\) are basically left flexible.\
+This is important for forecasting.\
+The \\(Q\\)-dynamics need to be tightly structured to preserve Nelson\'96Siegel pricing.\
+But the \\(P\\)-dynamics can remain flexible because they govern the actual time-series behaviour of the factors.\
+So there is a deliberate asymmetry:\
+\pard\pardeftab720\partightenfactor0
+\cf0 \\[ \\boxed\{ Q\\text\{-dynamics: strongly restricted for pricing\} \} \\]\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 while\
+\pard\pardeftab720\partightenfactor0
+\cf0 \\[ \\boxed\{ P\\text\{-dynamics: relatively flexible for forecasting\} \} \\]\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 That is why AFNS can preserve the Nelson\'96Siegel cross-sectional shape without forcing the real-world dynamics to be equally rigid.\
+The distinction between Sections 2.2 and 3 can therefore be summarized like this:\
+\pard\pardeftab720\partightenfactor0
+\cf0 \\[ \\boxed\{ \\text\{Section 2.2: derive an affine model that reproduces NS loadings\} \} \\]\\[ \\boxed\{ \\text\{Section 3: characterize the exact restrictions that make a generic ATSM an AFNS model\} \} \\]\
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 Or even more compactly:\
+\pard\pardeftab720\partightenfactor0
+
+\f2\fs26 \cf0 General affine model\
+        \uc0\u8595 \
+impose AFNS restrictions on Q-dynamics\
+        \uc0\u8595 \
+Nelson\'96Siegel factor loadings\
+        \uc0\u8595 \
+retain flexible P-dynamics\
+        \uc0\u8595 \
+arbitrage-free NS model\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f0\fs24 \cf0 This is why Section 3 is not repetitive. Section 2.2 shows that the construction works; Section 3 tells you 
+\f1\b where AFNS sits inside the canonical affine model class and how restrictive it really is
+\f0\b0 .\
+}

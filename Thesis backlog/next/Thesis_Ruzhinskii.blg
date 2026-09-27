@@ -3,51 +3,63 @@ Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: Thesis_Ruzhinskii.aux
 The style file: chicago.bst
 Database file #1: References_Ruzhinskii.bib
+Repeated entry---line 209 of file References_Ruzhinskii.bib
+ : @book{diebold:rudebusch:2013
+ :                             ,
+I'm skipping whatever remains of this entry
+Repeated entry---line 273 of file References_Ruzhinskii.bib
+ : @article{duffee:2002
+ :                     ,
+I'm skipping whatever remains of this entry
+Repeated entry---line 295 of file References_Ruzhinskii.bib
+ : @article{duffee:2011
+ :                     ,
+I'm skipping whatever remains of this entry
 Warning--no number and no volume in ang:longstaff:2013
 Warning--page numbers missing in ang:longstaff:2013
 Warning--no number and no volume in moench:soofi:siavash:2022
 Warning--page numbers missing in moench:soofi:siavash:2022
 Warning--no number and no volume in vayanos:vila:2021
 Warning--page numbers missing in vayanos:vila:2021
-You've used 15 entries,
+You've used 26 entries,
             2861 wiz_defined-function locations,
-            698 strings with 7110 characters,
-and the built_in function-call counts, 10362 in all, are:
-= -- 886
-> -- 737
-< -- 1
-+ -- 222
-- -- 260
-* -- 911
-:= -- 1893
-add.period$ -- 48
-call.type$ -- 15
-change.case$ -- 104
-chr.to.int$ -- 15
-cite$ -- 21
-duplicate$ -- 280
-empty$ -- 635
-format.name$ -- 304
-if$ -- 1917
+            769 strings with 8792 characters,
+and the built_in function-call counts, 18174 in all, are:
+= -- 1577
+> -- 1284
+< -- 2
++ -- 390
+- -- 454
+* -- 1633
+:= -- 3292
+add.period$ -- 81
+call.type$ -- 26
+change.case$ -- 182
+chr.to.int$ -- 26
+cite$ -- 32
+duplicate$ -- 477
+empty$ -- 1107
+format.name$ -- 534
+if$ -- 3358
 int.to.chr$ -- 1
 int.to.str$ -- 0
-missing$ -- 17
-newline$ -- 78
-num.names$ -- 154
-pop$ -- 76
+missing$ -- 27
+newline$ -- 133
+num.names$ -- 264
+pop$ -- 122
 preamble$ -- 1
-purify$ -- 196
+purify$ -- 340
 quote$ -- 0
-skip$ -- 306
+skip$ -- 523
 stack$ -- 0
-substring$ -- 550
-swap$ -- 91
-text.length$ -- 1
+substring$ -- 1026
+swap$ -- 156
+text.length$ -- 2
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 280
+type$ -- 500
 warning$ -- 6
-while$ -- 155
+while$ -- 273
 width$ -- 0
-write$ -- 201
-(There were 6 warnings)
+write$ -- 345
+(There were 3 error messages)
