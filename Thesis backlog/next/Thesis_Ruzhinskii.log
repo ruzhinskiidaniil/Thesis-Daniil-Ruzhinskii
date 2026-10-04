@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.4.18)  27 SEP 2026 18:54
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.4.18)  4 OCT 2026 19:38
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -161,42 +161,96 @@ LaTeX Info: Redefining \cite on input line 694.
 \CommentStream=\write3
 
 Excluding comment 'comment')
+(/usr/local/texlive/2025/texmf-dist/tex/latex/tools/longtable.sty
+Package: longtable 2024-10-27 v4.22 Multi-page Table package (DPC)
+\LTleft=\skip58
+\LTright=\skip59
+\LTpre=\skip60
+\LTpost=\skip61
+\LTchunksize=\count284
+\LTcapwidth=\dimen155
+\LT@head=\box56
+\LT@firsthead=\box57
+\LT@foot=\box58
+\LT@lastfoot=\box59
+\LT@gbox=\box60
+\LT@cols=\count285
+\LT@rows=\count286
+\c@LT@tables=\count287
+\c@LT@chunks=\count288
+\LT@p@ftn=\toks24
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/booktabs/booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen156
+\lightrulewidth=\dimen157
+\cmidrulewidth=\dimen158
+\belowrulesep=\dimen159
+\belowbottomsep=\dimen160
+\aboverulesep=\dimen161
+\abovetopsep=\dimen162
+\cmidrulesep=\dimen163
+\cmidrulekern=\dimen164
+\defaultaddspace=\dimen165
+\@cmidla=\count289
+\@cmidlb=\count290
+\@aboverulesep=\dimen166
+\@belowrulesep=\dimen167
+\@thisruleclass=\count291
+\@lastruleclass=\count292
+\@thisrulewidth=\dimen168
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/pdflscape/pdflscape.sty
+Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.st
+y
+Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PD
+F (HO)
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
+))
 (/usr/local/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count284
-\l__pdf_internal_box=\box56
+\l__color_backend_stack_int=\count293
+\l__pdf_internal_box=\box61
 )
 (./Thesis_Ruzhinskii.aux)
 \openout1 = `Thesis_Ruzhinskii.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 40.
+LaTeX Font Info:    ... okay on input line 40.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 40.
+LaTeX Font Info:    ... okay on input line 40.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 40.
+LaTeX Font Info:    ... okay on input line 40.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 40.
+LaTeX Font Info:    ... okay on input line 40.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 40.
+LaTeX Font Info:    ... okay on input line 40.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 40.
+LaTeX Font Info:    ... okay on input line 40.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 40.
+LaTeX Font Info:    ... okay on input line 40.
 
 (/usr/local/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count285
-\scratchdimen=\dimen155
-\scratchbox=\box57
-\nofMPsegments=\count286
-\nofMParguments=\count287
-\everyMPshowfont=\toks24
-\MPscratchCnt=\count288
-\MPscratchDim=\dimen156
-\MPnumerator=\count289
-\makeMPintoPDFobject=\count290
-\everyMPtoPDFconversion=\toks25
+\scratchcounter=\count294
+\scratchdimen=\dimen169
+\scratchbox=\box62
+\nofMPsegments=\count295
+\nofMParguments=\count296
+\everyMPshowfont=\toks25
+\MPscratchCnt=\count297
+\MPscratchDim=\dimen170
+\MPnumerator=\count298
+\makeMPintoPDFobject=\count299
+\everyMPtoPDFconversion=\toks26
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
@@ -206,44 +260,36 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
-
-LaTeX Warning: File `hanken_logo_rgb.jpg' not found on input line 26.
-
-
-./Thesis_Ruzhinskii.tex:26: Package pdftex.def Error: File `hanken_logo_rgb.jpg
-' not found: using draft setting.
-
-See the pdftex.def package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.26 ...[width=0.2\textwidth]{hanken_logo_rgb.jpg}
-                                                  
-? 
+<hanken_logo_rgb.jpg, id=1, 519.9425pt x 519.9425pt>
+File: hanken_logo_rgb.jpg Graphic file (type jpg)
+<use hanken_logo_rgb.jpg>
+Package pdftex.def Info: hanken_logo_rgb.jpg  used on input line 45.
+(pdftex.def)             Requested size: 93.94955pt x 93.94263pt.
 
 
 [1
 
 
-{/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
-LaTeX Font Info:    Trying to load font information for U+msa on input line 56.
+{/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map} <./hanke
+n_logo_rgb.jpg>]
+LaTeX Font Info:    Trying to load font information for U+msa on input line 75.
 
 
 (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 56.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 75.
 
 
 (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-Underfull \hbox (badness 10000) in paragraph at lines 56--76
+Underfull \hbox (badness 10000) in paragraph at lines 75--95
 [][]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 84--103
+Underfull \hbox (badness 10000) in paragraph at lines 103--122
 [][]
  []
 
@@ -293,16 +339,11 @@ Underfull \vbox (badness 5077) has occurred while \output is active []
 
 
 [1]
-
-Package natbib Warning: Citation `Duffie:Kan:1996' on page 2 undefined on input
- line 137.
+Underfull \vbox (badness 1281) has occurred while \output is active []
 
 
 
 [2]
-Underfull \vbox (badness 4328) has occurred while \output is active []
-
-
 
 [3] Excluding 'comment' comment.
 
@@ -314,27 +355,9 @@ Underfull \vbox (badness 4328) has occurred while \output is active []
 
 ]
 Chapter 2.
-./Thesis_Ruzhinskii.tex:192: Extra \right.
-l.192 P(t,T) = \exp[-y(t,T)(T-t)\right]
-                                        = \exp[-y(t,T)\tau]
-? 
 
 
 [7]
-./Thesis_Ruzhinskii.tex:218: Missing $ inserted.
-<inserted text> 
-                $
-l.218 ...orresponding accumulation factor is  \exp
-                                                  \left[y(t,T)(T-t)\right]. ...
-
-? 
-./Thesis_Ruzhinskii.tex:219: Missing $ inserted.
-<inserted text> 
-                $
-l.219 
-      
-? 
-
 
 [8] Excluding 'comment' comment.
 
@@ -344,7 +367,7 @@ l.219
 
 [11]
 
-[12] Excluding 'comment' comment.
+[12] Excluding 'comment' comment. Excluding 'comment' comment.
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
@@ -363,30 +386,30 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[17] Excluding 'comment' comment.
+[17] Excluding 'comment' comment. Excluding 'comment' comment.
+Excluding 'comment' comment.
 
-[18] Excluding 'comment' comment. Excluding 'comment' comment.
+[18] Excluding 'comment' comment.
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
 
 [19]
-Underfull \vbox (badness 4328) has occurred while \output is active []
+
+[20]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[20] Excluding 'comment' comment.
+[21] Excluding 'comment' comment.
 
-[21]
-
-[22
-
-]
+[22]
 Chapter 3.
 
-Package natbib Warning: Citation `duffee:2011' on page 23 undefined on input li
-ne 424.
 
+[23
 
-
-[23]
+]
 Underfull \vbox (badness 1281) has occurred while \output is active []
 
 
@@ -394,99 +417,253 @@ Underfull \vbox (badness 1281) has occurred while \output is active []
 [24] Excluding 'comment' comment.
 
 [25]
-Overfull \hbox (10.28253pt too wide) in paragraph at lines 457--486
- [][] 
+
+[26]
+
+[27]
+
+[28]
+Overfull \hbox (0.39308pt too wide) in paragraph at lines 549--550
+[]\OT1/cmr/m/n/10.95 The market-wide risk vari-ables pro-vide sub-stan-tially b
+et-ter tem-po-ral cov-er-age than the sovereign
  []
 
 
 
-[26]
+[29]
 
-[27{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.en
-c}] Excluding 'comment' comment.
+[30]
 
-[28]
-Chapter 4.
+[31]
+
+[32]
+
+[33]
+
+[34]
+
+[35]
+
+[36] Excluding 'comment' comment. Excluding 'comment' comment.
+
+[37] Excluding 'comment' comment. Excluding 'comment' comment.
 Excluding 'comment' comment.
 
-[29
+[38]
+Chapter 4.
 
-]
+LaTeX Warning: Reference `fig:yield-surface-finland' on page 39 undefined on in
+put line 1090.
 
-[30
+
+LaTeX Warning: Reference `fig:yield-surface-italy' on page 39 undefined on inpu
+t line 1090.
+
+
+
+[39
+
+] [40
+
+] [41] [42]
+
+[43] [44
+
+] [45] [46] [47] Excluding 'comment' comment.
+
+[48{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.en
+c}]
+
+[49]
+
+[50]
+
+[51]
+
+[52
 
 ]
 Chapter 5.
 (./Thesis_Ruzhinskii.bbl
 
-[31]
+[53]
 
-[32
-
-]
-
-[33]
-
-[34])
-
-[35]
-
-[36
+[54
 
 ]
 
-Package natbib Warning: There were undefined citations.
+[55]
+
+[56])
+
+[57]
+
+[58
+
+]
+<../../Results/Plots/Zero_coupon_curves_latest_date.png, id=240, 859.2903pt x 4
+98.1812pt>
+File: ../../Results/Plots/Zero_coupon_curves_latest_date.png Graphic file (type
+ png)
+<use ../../Results/Plots/Zero_coupon_curves_latest_date.png>
+Package pdftex.def Info: ../../Results/Plots/Zero_coupon_curves_latest_date.png
+  used on input line 1596.
+(pdftex.def)             Requested size: 469.75278pt x 272.34335pt.
 
 
-./Thesis_Ruzhinskii.tex:565: LaTeX Error: \begin{enumerate} on input line 501 e
-nded by \end{document}.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.565 \end{document}
-                    
-? 
+[59 <../../Results/Plots/Zero_coupon_curves_latest_date.png>]
+Excluding 'comment' comment.
+<../../Results/Plots/VIX_daily.png, id=246, 1003.8303pt x 425.9112pt>
+File: ../../Results/Plots/VIX_daily.png Graphic file (type png)
+<use ../../Results/Plots/VIX_daily.png>
+Package pdftex.def Info: ../../Results/Plots/VIX_daily.png  used on input line 
+1636.
+(pdftex.def)             Requested size: 469.7478pt x 199.30743pt.
 
 
-[37] (./Thesis_Ruzhinskii.aux)
+[60
+
+
+ <../../Results/Plots/VIX_daily.png>]
+<../../Results/Plots/VSTOXX_daily.png, id=251, 1004.0712pt x 425.1885pt>
+File: ../../Results/Plots/VSTOXX_daily.png Graphic file (type png)
+<use ../../Results/Plots/VSTOXX_daily.png>
+Package pdftex.def Info: ../../Results/Plots/VSTOXX_daily.png  used on input li
+ne 1645.
+(pdftex.def)             Requested size: 469.7533pt x 198.92383pt.
+
+
+[61
+
+ <../../Results/Plots/VSTOXX_daily.png>]
+<../../Results/Plots/Yield distributions/Yield_distributions_Finland.png, id=25
+6, 1050.0831pt x 1136.0844pt>
+File: ../../Results/Plots/Yield distributions/Yield_distributions_Finland.png G
+raphic file (type png)
+<use ../../Results/Plots/Yield distributions/Yield_distributions_Finland.png>
+Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
+tions_Finland.png  used on input line 1658.
+(pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
+
+
+[62
+
+]
+
+[63 <../../Results/Plots/Yield distributions/Yield_distributions_Finland.png>]
+<../../Results/Plots/Yield distributions/Yield_distributions_Germany.png, id=26
+5, 1050.0831pt x 1136.0844pt>
+File: ../../Results/Plots/Yield distributions/Yield_distributions_Germany.png G
+raphic file (type png)
+<use ../../Results/Plots/Yield distributions/Yield_distributions_Germany.png>
+Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
+tions_Germany.png  used on input line 1667.
+(pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
+
+
+[64 <../../Results/Plots/Yield distributions/Yield_distributions_Germany.png>]
+<../../Results/Plots/Yield distributions/Yield_distributions_Ireland.png, id=27
+0, 1050.0831pt x 1136.0844pt>
+File: ../../Results/Plots/Yield distributions/Yield_distributions_Ireland.png G
+raphic file (type png)
+<use ../../Results/Plots/Yield distributions/Yield_distributions_Ireland.png>
+Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
+tions_Ireland.png  used on input line 1676.
+(pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
+
+
+[65 <../../Results/Plots/Yield distributions/Yield_distributions_Ireland.png>]
+<../../Results/Plots/Yield distributions/Yield_distributions_Italy.png, id=275,
+ 1050.0831pt x 1136.0844pt>
+File: ../../Results/Plots/Yield distributions/Yield_distributions_Italy.png Gra
+phic file (type png)
+<use ../../Results/Plots/Yield distributions/Yield_distributions_Italy.png>
+Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
+tions_Italy.png  used on input line 1685.
+(pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
+
+
+[66 <../../Results/Plots/Yield distributions/Yield_distributions_Italy.png>]
+<../../Results/Plots/Yield distributions/Yield_distributions_Netherlands.png, i
+d=280, 1050.0831pt x 1136.0844pt>
+File: ../../Results/Plots/Yield distributions/Yield_distributions_Netherlands.p
+ng Graphic file (type png)
+<use ../../Results/Plots/Yield distributions/Yield_distributions_Netherlands.pn
+g>
+Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
+tions_Netherlands.png  used on input line 1694.
+(pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
+
+
+[67 <../../Results/Plots/Yield distributions/Yield_distributions_Netherlands.pn
+g>]
+<../../Results/Plots/Yield distributions/Yield_distributions_Portugal.png, id=2
+85, 1050.0831pt x 1136.0844pt>
+File: ../../Results/Plots/Yield distributions/Yield_distributions_Portugal.png 
+Graphic file (type png)
+<use ../../Results/Plots/Yield distributions/Yield_distributions_Portugal.png>
+Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
+tions_Portugal.png  used on input line 1703.
+(pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
+
+
+[68 <../../Results/Plots/Yield distributions/Yield_distributions_Portugal.png>]
+<../../Results/Plots/Yield distributions/Yield_distributions_Spain.png, id=290,
+ 1050.0831pt x 1136.0844pt>
+File: ../../Results/Plots/Yield distributions/Yield_distributions_Spain.png Gra
+phic file (type png)
+<use ../../Results/Plots/Yield distributions/Yield_distributions_Spain.png>
+Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
+tions_Spain.png  used on input line 1712.
+(pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
+
+
+[69 <../../Results/Plots/Yield distributions/Yield_distributions_Spain.png>]
+Excluding 'comment' comment. (./Thesis_Ruzhinskii.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
  ***********
- )
-(\end occurred inside a group at level 1)
 
-### semi simple group (level 1) entered at line 501 (\begingroup)
-### bottom level 
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ ) 
 Here is how much of TeX's memory you used:
- 3294 strings out of 473190
- 49427 string characters out of 5715800
- 442686 words of memory out of 5000000
- 26513 multiletter control sequences out of 15000+600000
- 567369 words of font info for 67 fonts, out of 8000000 for 9000
+ 3726 strings out of 473190
+ 61046 string characters out of 5715800
+ 530291 words of memory out of 5000000
+ 26922 multiletter control sequences out of 15000+600000
+ 568030 words of font info for 69 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 57i,11n,65p,3049b,364s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts
-/cm/cmbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/
-cm/cmbx12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/c
-m/cmex10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm
-/cmmi10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/
-cmmi8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cm
-r10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr1
-2.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.
-pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb
-></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
-</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></
-usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></u
-sr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></us
-r/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-</usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb>
-Output written on Thesis_Ruzhinskii.pdf (47 pages, 267610 bytes).
+ 66i,11n,67p,3056b,315s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb
+></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb>
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx8.pfb></
+usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></u
+sr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></us
+r/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/
+local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/lo
+cal/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/loca
+l/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/local/
+texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/local/te
+xlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/local/texli
+ve/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/local/texlive/
+2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2
+025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive/202
+5/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/texlive/2025/
+texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/local/texlive/2025/t
+exmf-dist/fonts/type1/public/amsfonts/cm/cmti8.pfb></usr/local/texlive/2025/tex
+mf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive/2025/texm
+f-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive/2025/
+texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb>
+Output written on Thesis_Ruzhinskii.pdf (79 pages, 5471662 bytes).
 PDF statistics:
- 233 PDF objects out of 1000 (max. 8388607)
- 152 compressed objects within 2 object streams
+ 384 PDF objects out of 1000 (max. 8388607)
+ 239 compressed objects within 3 object streams
  0 named destinations out of 1000 (max. 500000)
- 1 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 56 words of extra memory for PDF output out of 10000 (max. 10000000)
 

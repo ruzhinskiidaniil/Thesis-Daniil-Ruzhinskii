@@ -4,7 +4,7 @@
   Longstaff}{2013}]{ang:longstaff:2013}
 Ang, A. and F.~A. Longstaff (2013).
 \newblock Systemic sovereign credit risk: Lessons from the u.s. and europe.
-\newblock {\em Journal of Monetary Economics\/}.
+\newblock {\em Journal of Monetary Economics\/}~{\em 60\/}(5), 493--510.
 
 \bibitem[\protect\citeauthoryear{Ang and Piazzesi}{Ang and
   Piazzesi}{2003}]{ang:piazzesi:2003}
@@ -84,12 +84,19 @@ Diebold, F.~X. and G.~D. Rudebusch (2013).
 \newblock The Econometric and Tinbergen Institutes Lectures. Princeton
   University Press.
 
+\bibitem[\protect\citeauthoryear{Diebold, Rudebusch, and Aruoba}{Diebold
+  et~al.}{2006}]{diebold:rudebusch:aruoba:2006}
+Diebold, F.~X., G.~D. Rudebusch, and S.~B. Aruoba (2006).
+\newblock The macroeconomy and the yield curve: A dynamic latent factor
+  approach.
+\newblock {\em Journal of Econometrics\/}~{\em 131\/}(1--2), 309--338.
+
 \bibitem[\protect\citeauthoryear{Duffee}{Duffee}{2002}]{duffee:2002}
 Duffee, G.~R. (2002).
 \newblock Term premia and interest rate forecasts in affine models.
 \newblock {\em The Journal of Finance\/}~{\em 57\/}(1), 405--443.
 
-\bibitem[\protect\citeauthoryear{Duffee}{Duffee}{2011}]{Duffee:2011}
+\bibitem[\protect\citeauthoryear{Duffee}{Duffee}{2011}]{duffee:2011}
 Duffee, G.~R. (2011).
 \newblock Information in (and not in) the term structure.
 \newblock {\em The Review of Financial Studies\/}~{\em 24\/}(9), 2895--2934.
@@ -105,6 +112,12 @@ Froot, K.~A. (1989).
 \newblock New hope for the expectations hypothesis of the term structure of
   interest rates.
 \newblock {\em The Journal of Finance\/}~{\em 44\/}(2), 283--305.
+
+\bibitem[\protect\citeauthoryear{Jeanneret}{Jeanneret}{2015}]{jeanneret:2015}
+Jeanneret, A. (2015).
+\newblock The dynamics of sovereign credit risk.
+\newblock {\em Journal of Financial and Quantitative Analysis\/}~{\em 50\/}(5),
+  963--985.
 
 \bibitem[\protect\citeauthoryear{Krishnamurthy, Nagel, and
   Vissing-Jorgensen}{Krishnamurthy
@@ -125,7 +138,7 @@ Longstaff, F.~A., J.~Pan, L.~H. Pedersen, and K.~J. Singleton (2011).
   Soofi-Siavash}{2022}]{moench:soofi:siavash:2022}
 Moench, E. and S.~Soofi-Siavash (2022).
 \newblock What moves treasury yields?
-\newblock {\em Journal of Financial Economics\/}.
+\newblock {\em Journal of Financial Economics\/}~{\em 146\/}(3), 1016--1043.
 
 \bibitem[\protect\citeauthoryear{Nelson and Siegel}{Nelson and
   Siegel}{1987}]{nelson:siegel:1987}
@@ -164,6 +177,6 @@ Svensson, L. E.~O. (1994, September).
   Vila}{2021}]{vayanos:vila:2021}
 Vayanos, D. and J.-L. Vila (2021).
 \newblock A preferred-habitat model of the term structure of interest rates.
-\newblock {\em Econometrica\/}.
+\newblock {\em Econometrica\/}~{\em 89\/}(1), 77--112.
 
 \end{thebibliography}

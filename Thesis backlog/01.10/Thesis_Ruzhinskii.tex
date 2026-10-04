@@ -1,0 +1,750 @@
+% created by Agnieszka Jach, Helsinki, 2020
+
+\documentclass[11pt,leqno]{book}
+
+\usepackage{amsmath,amssymb,amsfonts} % Typical maths resource packages
+\usepackage{graphicx}                 % Packages to allow inclusion of graphics
+\usepackage{color}                    % For creating coloured text and background
+\usepackage{array}%for flexible tables
+\usepackage{natbib}%referencing styles
+\usepackage{comment} %commenting and note keeping
+
+\pagestyle{plain}%to suppress page headings
+
+\setlength{\textwidth}{6.5in} \setlength{\textheight}{9in}
+\setlength{\evensidemargin}{12pt} \setlength{\oddsidemargin}{0in}
+\setlength{\topmargin}{0in}
+\renewcommand{\baselinestretch}{1.5}%spacing
+\setlength{\headheight}{0in} \setlength{\headsep}{0in}
+
+
+\begin{document}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%title page
+\begin{titlepage}
+
+\begin{flushright}
+\includegraphics[width=0.2\textwidth]{hanken_logo_rgb.jpg}
+\end{flushright}
+
+\centering
+
+\vspace*{1in}
+
+{\LARGE Do the credit risk and market uncertainty help to explain and forecast the sovereign yield curve?}
+
+\vspace*{1in}
+
+{\Large Daniil Ruzhiskii}
+
+\vspace*{3.5in}
+
+Department of Finance
+
+Hanken School of Economics
+
+Helsinki
+
+2026
+\end{titlepage}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%page i, English abstract
+\begin{table}[h]
+\noindent
+{\Large HANKEN SCHOOL OF ECONOMICS}\\
+\vspace{0.5cm}
+
+\begin{tabular}{ | p{9cm} | p{4.55cm}| } 
+\hline
+{\bf Department of ... } & {\bf Type of work: Thesis}\\
+\hline
+{\bf Author: ...} & {\bf Date: ...}\\
+\end{tabular}
+%%%
+\begin{tabular}{ | p{14cm}| } 
+\hline
+{\bf Title: Text Text Text Text Text Text Text Text Text}\\
+\hline
+{\bf Abstract:} \\
+Text Text Text Text Text Text Text Text Text  
+
+ 
+\\
+\hline
+{\bf Keywords: word1, word2, word3}\\
+\hline
+\end{tabular}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%page ii, Swedish abstract
+\begin{table}[h]
+\noindent
+{\Large SVENSKA HANDELSH\"{O}GSKOLAN}\\
+\vspace{0.5cm}
+
+\begin{tabular}{ | p{9cm} | p{4.55cm}| } 
+\hline
+{\bf Institution: ...} & {\bf Arbetets art: ...}\\
+\hline
+{\bf F\"{o}rfattare och studerandenummer: ...} & {\bf Datum: ...}\\
+\end{tabular}
+%%%
+\begin{tabular}{ | p{14cm}| } 
+\hline
+{\bf Avhandlingens rubrik: Text Text Text Text Text Text Text Text Text}\\
+\hline
+{\bf Sammandrag::} \\
+Text Text Text Text Text Text Text Text Text  
+
+\\
+\hline
+{\bf Nyckelord: ord1, ord2, ord3}\\
+\hline
+\end{tabular}
+\end{table}
+
+\section{AI Usage Log}
+
+The AI tool used to assist the research is ChatGPT. The default, latest available models are used in light of the rapid development of the technology. The project functionality is used together with memory points to maintain continuity throughout the research process.
+
+In relation to the thesis, AI is used to disentangle complex meanings in research articles, assist with technical code writing for data analysis, polish formatting, and assist with LaTeX document formatting and reference management. Moreover, AI  has been used to suggest alternative Google Scholar search queries in order to identify relevant literature. AI is also used to assist with the extraction of Bloomberg data  by navigating the technical syntax and functions of the Bloomberg Terminal.
+
+The thesis project initially approached the empirical credit-risk literature in June 2026, but the focus was subsequently shifted towards Financial Risk Management  applications in the field of fixed income. ChatGPT was used to narrow down the  relevant sub-fields, which eventually led to a focus on yield curve modelling, interest-rate derivative pricing, and yield curve calibration. Following a chain of  empirical research articles, this process led to the book  \textit{Yield Curve Modeling and Forecasting: The Dynamic Nelson--Siegel Approach} by Francis X. Diebold and Glenn D. Rudebusch \citep{diebold:rudebusch:2013}, which I studied with the assistance of ChatGPT throughout the summer.
+
+Regarding the study of other literature, some papers have required additional elaboration and translation into plain English because of the complexity of the academic and technical language used. Examples include \citet{costain:nuno:thomas:2025}, \citet{krishnamurthy:nagel:vissingjorgensen:2018}, and \citet{froot:1989}, among others. The writer first disentangles the concepts raised in the academic literature and provides their understanding for the AI critical review to assess the gaps in interpretations and avoid misconceptions translating into manuscript. 
+
+Finally, the empirical model setup was recursively drafted and re-developed with AI to leverage features of both referenced methodologies. Such AI assistance was necessary to ensure the consistence of the mathematical derivations. The empirical setup is however driven by the author's interpretation of the existing methods.
+
+This section is being continuously updated as additional AI use cases are introduced during the research process.
+
+\pagenumbering{roman}%Roman numerals before Chapter 1
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%Contents (including bibliography and appendices)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%, list of tables, list of figures
+\tableofcontents
+\listoftables
+\listoffigures
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Introduction}\label{ch:intro}
+\pagenumbering{arabic}%Arabic numerals from Chapter 1 onwards
+%\setcounter{page}{1}%re-set the page counter
+
+The topic of the yield curve modelling is particularly important for the fixed income investment and interest rate derivatives trading \citep[~Preface]{diebold:rudebusch:2013}. The price of the plain vanilla bond is based on the discounting of the future cash flows which is normally determined by the gross rate of return the asset earns or the yield to maturity. If one has that yield at their disposal, it is possible to construct the fair price of the asset. However, there is a secondary challenge rooting from the same nature of the bond price. As it is in mathematical connection with the cash flows the bond earns during its duration, the price of this cash flows will directly depend on the market yield, which is not constant. 
+
+For this purpose, the yield curve modelling and forecasting methods are broadly used in both academic research and in industry to identify the valid forces associated with the yield curve which would allow the financial institutions to price cash flows reliably resulting in the robust performance on the financial markets. To name some of the statistical methods: bootstrapping or interpolation come first to one's mind. To name some of the most notable models, Nelson Siegel or Svensson extension are widely used by practitioners, for example NS model extension is benchmarked by the ECB. The core purpose remains similar - fit the yield curve and preserve the empirically sensible interpretation of its features. However, they do not consider the forecasting. 
+
+There are numerous extensions of the Nelson-Siegel model, as it proved to be the parsimonious, simple and transparent model which fits the entire yield curve using just three latent factors. The rationale behind is that the term structure is interdependent, meaning the certain maturities co-move together which essentially means that there is no need to model every single maturity separately. This significantly reduces the computational burden and preserves the simplicity of the model. The forecasting version of the model which was introduced by \citet{diebold:li:2006} (Dynamic Nelson Siegel) which aims to produce the yield curve forecast based on the historical time series of the yields and derived latent variables.
+
+On the other hand, there is another method motivated by the financial rationale. While statistical models are famous for its good fit in terms of empirical performance, they do not fit into the financial pricing theory, which breaks the assumptions of the fair pricing of cash flows the instruments generate, resulting in price not consistent with the reality. To be precise, the no-arbitrage conditions are not taken into consideration, which imposes the reliability concern on the pricing of fixed income derivatives in particular. 
+
+Instead, another class of models exist which is called affine term structure models \citep{duffie:kan:1996}, which puts at the forefront the financial pricing consistency rather statistical fit. However, as one may expect, the empirical fit has not proved to be outstanding or at par with the statistical models. Hence, there was a need to take the best features of both worlds and yet preserve the goodness of fit and financial pricing fundamentals.
+
+Another meaningful question in the yield curve modelling is to decompose and identify the certain risks which investors require the compensation for, while holding the bond of the particular maturity. What are the reasons why investors require the compensation for the certain maturities? The latent factors (i.e, the yield curve itself) is proven to be the valid vector of the factors explaining the variation in its movements. However, this explains only the future expectation of the rates and misses the point of the additional bond risk premium which is embedded on top on the future expectations. Also, the expectation hypothesis has been disproved empirically, which motivates for the inclusion of premiums in the composition of the yield curve.
+
+The modern yield curve modelling practices require both plausible fit of the model on empirical data as well as integration of the financial pricing mechanics \citep{rebonato:2016}. The empirical literature suggests that while the pure statistical models are well-fitted to the real data, there is an inevitable aspect of making sensical conclusions applicable to the financial investment world \citep{rebonato:2016, diebold:rudebusch:2013}. In addition, \citet[p.~405]{duffee:2002} mentions: "Although forecasting future yields is important in its own right, a model that is consistent with finance theory and produces accurate forecasts can make a deeper contribution to finance". The proposed joint collaboration between the statistics and no-arbitrage pricing theory yields the plausible practical results. For example, \citet{ang:piazzesi:2003} model the short rate with the vector of both latent variables and the macro variables which combines the necessary financial pricing aspect with the working explanatory vector of the latent factors. Notably, they proved that the resulting model was able to explain up to 85\% of the yield curve forecast variance. The macro-finance term structure models are proved to be the industry standard, however, the extensions on top on the conventional latent vector are rarely noticed in the empirical literature.
+
+In contrast to macro drivers, treasuries are market traded securities, hence, market forces may as well contribute to their pricing. One may ponder, which exactly forces are embedded in the pricing of treasuries? Is there a premium for bearing a risk? The Expectation theory states that the yield curve is mostly by the expectation of the future short yields, meaning the longer end maturity yields are effectively their expectation. However, \citep[chap.~19.2,]{cochrane:2005} mentions that risk premium is included into the composition of the yield curve. The investment into the long-end bond exposes the investor to the uncertainty about the future yields which directly will impact the price of bond. The uncertainty about future expectations naturally requires the compensation for bearing such risk. Hence the term premium exists. However, what if such term premium is not constant over time? Given the risk premium is not constant, it naturally drives the question of how to model the dynamics of term premium OR reliably extract such component from the available term structure. However, \citet{rebonato:2016} underline the importance of understanding of expected future yields, risk premium and convexity adjustment approximation (among other things) for the yield curve modelling and forecasting. However, in order to model the premium for holding risky bonds, one needs to identify one it first. Surprisingly, there is not much empirical evidence which corroborates the efficiency for financial market drivers aiding in modelling and forecasting of the yield curve. 
+
+Credit risk is the fundamental component of the yield premium decomposition as the investors bear the default risk of the counterparty. There is an uncertainty if the firm/state will be able to repay its obligations in the future, hence investors require risk premium which is embedded in the yields. In addition, the overall market distress reflects the uncertainty perception of the investors caused by the market wide turbulences. The no-arbitrage pricing postulates the investors being risk averse and hence for any uncertainty one is expected to require the additional risk premium. I propose the suggestion if the general fear factor on the markets measured by the conventional fear gauge of the VIX volatility index and the vector of the credit risk variables are able to improve the fit of the model. The motivation for including the VIX is the following: historically it was benchmarked as the macroeconomy expectation which traders expect to happen in the future. Moreover, the higher volatility on the market may often suggest the higher distress which may recurse into the higher risk compensation demanded by the investors. Similarly, credit risk variables directly reflect the uncertainty around the counterparty being able to repay its obligations. Alternatively, the variables like the CDS index or the overall CDS market activity may be derived to reflect the demand on the credit risk hedging, which would determine overall instability on the credit markets. The higher the uncertainty - higher the compensation for bearing the risks.  
+
+
+\section{Purpose}
+
+In light of the motivation discussed above, the purpose of this study is to examine the explanatory and forecasting power of an affine term structure model of the yield curve using both a vector of latent state variables (level, slope, and curvature) and additional financial market proxies, such as credit risk and market instability factors. The study focuses on the following research question in the context of the sovereign yield curve:
+
+\begin{center}
+\textit{Does the inclusion of credit risk and market volatility factors, in addition 
+to latent state variables, improve the explanatory and forecasting power of the 
+proposed model?}
+\end{center}
+
+
+\section{Contribution}
+
+The empirical literature of the yield curve modelling spans more than two decades and the macro-finance term structure models are the most favourite among the scholars based on the literature reviewed. However, despite the In the light of scarce empirical literature on yield curve modelling with aid of credit risk and market uncertainty proxies, the research contributes the evidence on the explanatory and forecasting power of the affine term structure model including the conventional latent state variables as well as the aforementioned financial factors. 
+The empirical rationale for including the alternative to macro-state variables is discussed in Section 2. 
+
+\begin{comment}
+In general, the sovereign credit risk decompositionIt was found to be associated with the global macro conditions  \citept{longstaff:pan:pedersen:singleton:2011}.  \textbf{Placeholder: Write the rationale that traditionally sovereigns were considered as safe heaven investment during instability}. Given the latest turbulences in the world economics, the sovereign markets might not be as risk-free as they used to be. Hence there is a proposition if the credit risk and market distress measures are able to explain the sovereign yield curve as well as the macro-finance affine term structure models.
+
+\end{comment}
+
+\section{Limitations}
+
+Text Text Text Text Text Text Text Text Text  
+
+\paragraph{Structure}
+The thesis is organized as follows. Chapter \ref{ch:theory} presents the theory and prior research. It begins with the expectations hypothesis and examines whether specific yield curve models are required if the expectations hypothesis holds. The discussion then turns to the available statistical yield curve modelling approaches and their limitations from a financial perspective. This provides the motivation for shifting the literature review towards finance-driven models, particularly affine term structure models, together with their economic rationale and subsequent extensions. Finally, the thoretical and empirical review finishes with the examination of the other factors potentially impacting the yield curve, which are non-macro factors widely discussed in the literature. Chapter \ref{ch:method} presents the methodology planned for the research, including the data selection and the motivation for the chosen empirical approach. Chapter \ref{ch:results} presents and discusses the empirical results, while Chapter \ref{ch:concl} concludes the thesis by summarizing the main findings of the research.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Theory and prior research}\label{ch:theory}
+
+\section{Bond Prices and Interest Rates}
+
+This section aims to introduce the formulation of mathematical relationship between the bond price and yields to showcase that both objects are interrelated.
+
+The yield curve is specifically an interesting object in fixed income asset pricing, specifically for bonds and derivatives, but it does not limit to financial object and expands to macro-rationale, too. To be precise, yield curve is the direct projection of the bond prices, which means that once one gets either in their possession the bond prices or the yield curve, one can price the cash flows which is a necessary step in pricing of financial contracts \citep{cochrane:2005}. Hence, it is natural to start with the object of zero-coupon bond. 
+
+Let \(P(t,T)\) denote the price at time \(t\) of a zero-coupon bond that pays one unit of currency at maturity \(T\). Thus,  \(P(t,T)\) represents the present value at time \(t\) of receiving one unit 
+at time \(T\). For positive interest rates, the value of this future payment is lower than one today because of the time value of money. Consequently, 
+the zero-coupon bond price can itself be interpreted as an expectation of the discount factors between \(t\) and \(T\) \citep{cochrane:2005}.
+
+Let  \(\tau = T-t\) denote the time remaining until maturity. If \(y(t,T)\) denotes the continuously compounded zero-coupon yield over the interval \([t,T]\), the price of the zero-coupon bond can be written as
+
+\begin{equation}
+P(t,T) = \exp[-y(t,T)(T-t)\right] = \exp[-y(t,T)\tau]
+\label{e:bondprice} 
+\end{equation}
+
+The exponential representation follows naturally from the discrete compounding. If interest is compounded \(m\) times per year, the 
+discount factor can be written as
+
+\begin{equation}
+P(t,T) = (1+\frac{y_m}{m})^{-m(T-t)},
+\end{equation}
+
+where \(y_m\) denotes the corresponding annual interest rate. As the compounding frequency increases without bound,
+
+\begin{equation}
+\lim_{m\rightarrow\infty} (1+\frac{y_m}{m})^{-m(T-t)} = \exp[-y(t,T)(T-t)],
+\end{equation}
+
+which gives the continuously compounded representation in 
+Equation~(\ref{e:bondprice}).
+
+The continuously compounded zero-coupon yield can therefore be recovered directly from the observed zero-coupon bond price. Taking logarithms of 
+Equation~(\ref{e:bondprice}) gives
+
+\begin{equation} y(t,T) = -\frac{\ln P(t,T)}{T-t} = -\frac{\ln P(t,T)}{\tau}. \label{e:zeroyield} 
+\end{equation}
+
+The zero-coupon yield can also be interpreted in relation to the accumulation of short-term interest rates over the remaining life of the bond. In particular, \(y(t,T)\) represents the continuously compounded average rate over the interval  \([t,T]\), while the product \(y(t,T)(T-t)\) \label{e:cumulativeyield} represents the total continuously compounded rate accumulated over the same interval. Accordingly, the corresponding accumulation factor is  \exp\left[y(t,T)(T-t)\right]. \label{e:accumulationfactor}
+
+If the instantaneous short rate at time \(s\) is denoted by \(r_s\), and the future path of short rates is known, the total continuously compounded rate accumulated 
+between \(t\) and \(T\) can be expressed as an integral of the short term rate \(\int_t^T r_s \, ds\). \label{e:integratedshortrate}. The corresponding discount factor is therefore
+
+\begin{equation}
+P(t,T) = \exp\left( -\int_t^T r_s \, ds \right).
+\label{e:shortdatediscount}
+\end{equation}
+
+Comparing this expression with Equation~(\ref{e:bondprice}) shows that, when the future path of short rates is deterministic one can directly obtained the total zero-coupon yield directly from the known path of the short-term rate,
+
+\begin{equation}
+y(t,T) =\frac{1}{T-t} \int_t^T r_s \, ds. \label{e:averageyield}
+\end{equation}
+
+Hence, the zero-coupon yield can be interpreted as the average continuously compounded short rate over the remaining maturity of the bond, while  \(y(t,T)(T-t)\) represents the cumulative continuously compounded rate over the same period.
+
+However, once the short-term rate is known to be stochastic, it is not possible to retain the same bond price equation as stated in \ref{e:shortdatediscount} because normally the future path of the short rate is not known at the moment of pricing. Instead, under risk-neutral priicng, the bond price evolves into 
+
+\begin{equation}
+P(t,T) = \mathbb{E}_t^{\mathbb{Q}} \left[\exp\left(-\int_t^T r_s\,ds\right)\right]. 
+\end{equation}
+
+The relationship between bond prices and yields can be extended further to the return earned by an investor from holding a bond over a given period. This distinction is important because the yield \(y(t,T)\) describes the return associated with holding a zero-coupon bond to maturity, whereas an investor may instead sell the bond before its maturity date. In this case, the relevant object is the holding-period return \citep[chap.~19.2, p.~355]{cochrane:2005}.
+
+Consider an \(N\)-period zero-coupon bond purchased at time \(t\). After one period, the same bond has \(N-1\) periods remaining until maturity. The one-period gross holding-period return associated with rolling the bond down the curve is therefore \begin{equation} HPR_{t+1}^{(N)} = \frac{P_{t+1}^{(N-1)}}{P_t^{(N)}}. \label{e:hpr_gross} \end{equation} Taking logarithms, the continuously compounded holding-period return can be written as \begin{equation} hpr_{t+1}^{(N)} = p_{t+1}^{(N-1)} - p_t^{(N)}, \label{e:hpr_log} \end{equation} 
+where \(p_t^{(N)}=\ln P_t^{(N)}\) denotes the logarithm of the zero-coupon bond price. Because the logarithm of a zero-coupon bond price is directly related to its yield (refer to equation \ref{e:bondprice}) it directly follows that \begin{equation} p_t^{(N)} = -Ny_t^{(N)}, \label{e:logprice_yield} \end{equation} equation~(\ref{e:hpr_log}) can equivalently be expressed in terms of yields as \begin{equation} hpr_{t+1}^{(N)} = Ny_t^{(N)} - (N-1)y_{t+1}^{(N-1)}. \label{e:hpr_yield} \end{equation} Hence, the holding-period return depends not only on the yield at which the bond is initially purchased, but also on the change in its price, which, in turn, depends on its yield earned over the holding period. A bond investor may consequently realize a return different from the initial yield to maturity if the bond is sold before maturity.
+
+
+\begin{comment}
+This distinction will become important later when considering expected bond returns, 
+excess holding-period returns, and term premia. In particular, modelling the term 
+structure requires distinguishing between the yield observed at a given point in time 
+and the return subsequently realized from holding the corresponding bond.'
+\end{comment}
+%
+
+\section{Expectation hypothesis and premiums}
+
+Continuing the previous section, the bond price is determined by the total discount factor during the lifetime of the bond which are essentially accumulation of the interest rate which it earns \citep{cochrane:2005}. This means that it is of particular interest to model first and second moment of the yield curve which can be then used in discounting of the cash flows generated by bond. The expectation hypothesis postulates that the N-period yield is no more than expectation of sum of the future yields plus the risk premium \citep{cochrane:2005}:
+\begin{equation} \label{expectationhyp}
+y_t^{(N)} = \frac{1}{N} E_t \left( y_t^{(1)} + y_{t+1}^{(1)} + y_{t+2}^{(1)} + \cdots + y_{t+N-1}^{(1)} \right) + \text{risk premium}.
+\end{equation}
+
+On top of the future yields there is a risk premium which is of special interest. It is fairly simple to model the future rate if risk premium is constant, but it is mentioned to not hold empirically \citep{cochrane:2005}. This is actually logical, as the interest rates are not constant which introduces an arbitrary investor risk of future yield movements which directly will reflect in the price of the held bond. If the future yield drops, the return will rise as the bond offers higher coupon rate in comparison to current market, and inverse otherwise. Hence it is clear that premium required for holding the bond (also called duration risk) is not constant. However, what does the empirical literature tell us?
+
+If we pause and elaborate the earlier expectation hypothesis equation \ref{expectationhyp}, then one notices the interesting sequence. For example, under the expectations hypothesis, the two-period yield can be approximated by the average of the current short rate and the expected future short rate:
+
+\begin{equation} y_t^{(2)} \approx \frac{1}{2} \left(r_t + E_t[r_{t+1}] \right). \label{e:eh_two_period} \end{equation}
+
+Subtracting the current short rate, \(r_t\), from both sides gives
+
+\begin{equation} y_t^{(2)} - r_t \approx \frac{1}{2} \left(E_t[r_{t+1}] - r_t\right).\label{e:eh_spread}\end{equation}
+
+Equivalently,
+
+\begin{equation} y_t^{(2)} - r_t \approx \frac{1}{2} E_t \left[ r_{t+1} - r_t \right]. \label{e:eh_rate_change} \end{equation}
+
+Thus, under the expectations hypothesis, the yield spread \[ y_t^{(2)} - r_t \] is proportional to the expected change in the short rate,\[
+E_t\left[r_{t+1} - r_t\right].\]
+
+This is why the yield spread can be interpreted as a predictor of future changes in short-term interest rates. To be precise, this is exactly how \citet{froot:1989} test the expectation hypothesis in their research: the study if the current yield spread contains information about subsequent short-rate changes under the Expectations Hypothesis. They elaborate the rejection of expectation hypothesis by distinguishing two possible explanations: the presence of time varying premium and or errors in investors' future expectations about short rates being elevated/understated. The first rationale is tested via the standard OLS regression if the current forward premium (yield spread) can predict the subsequent interest-rate changes. Simply packed, they stress the argument if today's term structure correctly encodes expected future interest-rate changes. At short maturities, Froot finds that the spread observed today is the poor predictor of future short-end rate changes, predominantly due to the presence of the time-varying term premium component. However, at longer maturities the evidence differs as investors' expectations of future rate changes are found to be excessively sensitive to movements in current long rates, which the author attains to systematic expectational errors. Nevertheless, Froot concludes that risk premia is especially important as bond duration rises. Overall, the evidence is inconsistent with a simple Expectations Hypothesis with constant term premia, although the source of the deviation differs across the maturities. 
+
+Another study by \citet{campbell:shiller:1991} found contradictory results of the expectation theory. They reject the expectation hypothesis for the long end of the curve aa their results show that when the slope spread is high the future long end rates tend to fall which is the opposite direction postulated by the expectation theory. On the contrary, the argument towards was found by examining the dynamics on the short end: when the spread was high, short rates subsequently tended to rise in roughly the direction implied by the Expectations Theory. They discuss the similar potential explanations for the phenomena as considered by \citet{froot:1989} - time varying risk premia and the distorted investors' rational expectations. Although these two studies are not one-to-one comparable due to varying interpretation of the expectation theory, testing procedures and potential failures of this theory, generally speaking, both provide the evidence that the expectation theory does not hold universally. 
+
+Continuing on the topic, by \citet{bekaert:hodrick:marshall:1997} revisits the tests of the Expectations Hypothesis used by \citet{campbell:shiller:1991} elaborating the focus on small-sample properties. First of all, they argue on the reliabilty of traditional tests relying on the asymptotic inference of the expectation theory, such as those commonly used in the earlier literature. Instead, using the Using Monte Carlo simulations, they found more consistent evidence against the Expectations Hypothesis in the small-sample setups. However, it is crucial to note, that the study does not attempt to provide the economical rationale behind the reasons of theory rejection. In addition, \citet{bekaert:hodrick:2001} take the methodological framework for Expectation theory testing even further. In relation to study by \citet{bekaert:hodrick:marshall:1997}, they agree that the traditional asymptotic tests are overly rejecting the expectation hypothesis. On the opposite, they use bias-corrected VAR based method Monte Carlo distributions, LM tests and other procedures and conclude that for the yield term structure results are mixed. Nevertheless, the researches conclude that the Expectation Theory, again, does not hold empirically. To conclude, using the results implied by the similar methods to \citet{bekaert:hodrick:2001} imply the the rejection on the short end and persistence of the Expectation theory on the longer end of the curve \citep{sarno:thornton:valente:2007}.
+
+To summarize, the provided empirical evidence, it is contradictory across the time samples and currencies. Despite the results of the several reviewed papers cannot converge to the single interpretation of the reasons, there is a vast agreement that the Expectation Theory does not hold empirically, be it time varying risk premia or the inconsistent investors' expectations of the future yields. On the other hand, it is still of one's interest to model the yield curve to, first, have an educated guess about the future rates to foresee the asset value fluctuations, and, second, to price the fixed income cashflows. Hence it is clear that one definitely needs to model the future yields and identify what risk premia the investors require the compensation for, again, even if it is not constant across the periods. So, how one does model the yield curve and what are the premiums included?
+
+ \subsection{Statistical methods} \label{sec:statistics}%Nelson Siegel, DNS - then Transition towards AFNS
+
+To begin with, the discount factors necessary for the cash flow pricing are naturally constructed from the zero-coupon curve, ie where the instruments do not pay any intermediate interest. However, the zero-coupon yield curve itself is non-observable market object  hence, the yields have to be directly implied from the market traded instruments. Generally, there is a scarcity of zero-coupon instruments on the market which complicates the task. The main challenge, however, is to construct the smooth curve to the observable instruments and fill in the missing gaps on the maturity curve for which no market traded instrument exists. For this purpose, conventional statistical methods like bootstrapping and interpolation may assist in recovering of the discount factors, but the resulting curve does not necessarily represent the market term structure shape. Instead, \citet{nelson:siegel:1987} approached this issue and suggested the parsimonious model which was able to replicate the real yield curve shape. The main benefit of the model is its simplicity and low number of parameters which made the operational aspect of model convenient while retaining the model's ability to replicate the economically sensible yield curve shape. The work by itself received a lot of attention and extensions, while the most notable one is by \citet{svensson:1994}. The corresponding model augmented its predecessor by adding two more parameters allowing for the fitting of the curve of more complex shapes, where the well-know mid maturity hump could be calibrated more rigorously. Despite the empirical success of both models, there still remained a question mark on their ability to dynamically model the curve, where the model would not require the constant calibration for each period, which is practically inconvenient.
+
+On the other hand, the forecasting of the yield curve is of the particular interest. \citet{diebold:li:2006} argue that the affine models discussed later in the manuscript are not concerned about the dynamics of the yield curve which in fact is necessary for portfolio management (where single maturity yield is of interest) and financial risk management (for probabilistic distributions). To address this gap, they adapt the already distinguished workhorse Nelson-Siegel model and enhance it with the time series forecasting machinery \citep{rebonato:2016}. They also introduce the interpretation of the modified Nelson-Siegel factors to leverage the existing level, slope and curvature convention describing the shape of the curve. Moreover, they note that the model is well established to produce the sensible results empirically in comparison to assumption of random walk for yields.
+
+Despite the empirical success of the statistical methods to model and forecast the yield curve, the models lack the explanation of compensation for constantly changing nature of the yields driven by non-static economies and risk states \citep{rebonato:2016}. Also, empirically interest rate is known to have slow mean reversion nature (quasi-unit-root process) which does not seem to be considered by statistical methods like DNS (Cochrane \& Piazzesi 2008, Decomposing the yield curve). 
+
+
+\begin{comment}
+Dai and Singleton 2001
+Cochrane Piazzesi 2005
+\end{comment}
+
+\section{No-arbitrage and Affine Term structure models}
+
+\begin{comment}
+\textbf{Plan: Instead of the statistical modelling, what if one approaches from the financial pricing logic? The bond is priced by the discount factor which is the accumulation of the  interest rates it earns during the lifespan like discussed in the first theory section. What if one directly models the short rate and then implies the bond price and then yields directly? Cite Vasicek, CIR, bond price by expectation (Cochrane) and then the emergence of the affine term structure models.}
+
+However, there is not only the economical rationale which is important. What if the model makes sense theoretically but has no practical application?}
+
+\begin{itemize}
+	\item State overall framework, notable fundamental papers, lay foundation for the methodology
+	\item Term premium explanation via the Affine term structure models, but bad empirical fit
+	\item  Cite \citet{duffee:2011} that the latent factors cannot explain the whole of the yield curve. 
+ \end{itemize}
+\end{comment}
+
+In the previous section we established the need to model the future interest rate. However, what an alternative path to statistical modelling and fitting of the yield curve? Instead, it is more favourable from the financial point of view to approach the object of the short rate itself. This way, one is able to then imply the discount factor or the bond as the integral of these future rates of the instruments life span. In fact, bond is priced by the discount factor which is the accumulation of the interest rates it earns during the lifespan as demonstrated in the first theory section. 
+
+It is then clear that one can alternatively model the short rate instead of the whole yield curve to obtain then the discount factors directly translatable to bond prices.Historically, Vasicek and CIR models were widely used as industry standards. Interestingly, they were found to be belonging to the affine class of models. In their paper, \citet{duffie:kan:1996} proposed the general classification framework for the affine term structure models which start from determining the dynamics of the short rate driven by the state vector which is then used to model the short rate path applicable in finding of the desired discount factor for the bonds and hence their yields. 
+
+The core point is that the known Vasicek or CIR model was already affine in the sense that it proposed the dynamics of the stochastic short rate determined by the arbitrary mean and volatility terms specified under martingale measure. As a side note, sometimes Vasicek and CIR models are classified as the equilibrium models, rather than the no-arbitrage as the latter term is reserved for the models which are directly applied in the derivatives pricing, like Hull \& White, HJM models \citep[~p.338]{diebold:li:2006}. However, the composition of the empirical literature and the usage of these models still reminds the no-arbitrage pricing: first comes the short rate modelling via the risk neutral measure which is then converted to physical measure via the market price of risk. 
+
+To elaborate further, \citet{duffie:kan:1996} characterize the proposed term structure modelling framework as affine, in which zero-coupon bond prices take an exponential-affine form in a Markov state vector:
+
+\begin{equation}
+P(t,T) =
+\exp\left[A(\tau)+B(\tau)^\top X_t\right].
+\label{e:dk_bondprice}
+\end{equation} 
+The representation in Equation~(\ref{e:dk_bondprice}) is adapted from Equation~(3.1) in \citet{duffie:kan:1996}.
+
+Mathematically speaking, an affine representation is of the form \[\alpha + \beta^\top x,\]meaning that the function combines a linear transformation in the space. However, in what follows, the emphasis is placed on the linear component. Before continuing, it is crucial to distinguish between bond prices and yields in the Duffie and Kan framework: bond prices are exponential-affine in the state variables, while the corresponding zero-coupon yields are affine in those same state variables.
+
+\citet{duffie:kan:1996} specify the general representation of the state process under the risk-neutral measure as \begin{equation}dX_t = \mu(X_t)\,dt + \sigma(X_t)\,dW_t, \label{e:dk_stateprocess}\end{equation} adapted from Equation~(2.2) in \citet{duffie:kan:1996}.
+
+The short rate is correspondingly defined as \[r_t = R(X_t).\] The zero-coupon bond price is consequently a function of the state vector and time to maturity, \[P(t,T)=F(X_t,T-t).\] Applying It\^{o}'s lemma to the bond-price function \(F(X_t,t)\) gives the stochastic dynamics of the bond price, and the no-arbitrage condition under the risk-neutral measure \(\mathbb{Q}\) requires its expected return to equal the risk free rate. This condition corresponds to the pricing restriction presented in Equation~(3.5) of \citet{duffie:kan:1996}. Duffie and Kan show that when the short-rate function \(R(X_t)\), the risk-neutral drift \(\mu(X_t)\), and the instantaneous conditional covariance matrix \(\sigma(X_t)\sigma(X_t)^\top\) are affine functions of the state vector, the bond price translates to the exponential-affine representation
+
+\begin{equation}
+P(t,T) = \exp\left[A(\tau)+B(\tau)^\top X_t\right], \qquad \tau=T-t, \label{e:dk_affinebond}
+\end{equation}
+
+where \(A(\tau)\) and \(B(\tau)\) are obtained from a system of ordinary differential equations. Consequently, zero-coupon yields are themselves affine in the same state variables:
+
+\begin{equation}
+y_t(\tau) = -\frac{A(\tau)}{\tau} - \frac{B(\tau)^\top}{\tau}X_t. \label{e:dk_affineyield}
+\end{equation}
+
+The appeal of the framework is therefore that a set of stochastic state variables \(X_t\) generates a complete and internally consistent term structure mapping between bond prices and yields while imposing the economically essential no-arbitrage restrictions. Moreover, \citet{duffie:kan:1996} mention that the currently observed yields themselves can be included into the state vector \(X_t\).
+
+The affine framework generated substantial interest in the empirical term-structure literature. \citet{dai:singleton:2000} conduct a systematic specification analysis of available affine term-structure models, focusing on how restrictions imposed on the dynamics of the state vector \(X_t\), and particularly on the conditional covariance structure of its shocks, affect the ability of the model to reproduce observed interest-rate dynamics. In affine term-structure models, the state vector is typically assumed to follow a Markov process, meaning that the current state contains the information required to characterize its conditional future evolution. This makes the time-series modelling of the state vector itself a central part of the framework, since the drift determines how the factors are expected to evolve over time, while the conditional covariance matrix determines the uncertainty and co-movement of shocks around that expected path. No-arbitrage restrictions then link these state dynamics to bond prices and yields across maturities. Consequently, the specification of the conditional covariance matrix of innovations is of particular importance. \citet{dai:singleton:2000} focus empirically on three-factor affine models, denoted \(A_m(3)\), where the total number of state variables is fixed at three and the subclasses differ in how conditional variance depends on these states. The diagonal elements of the conditional covariance matrix describe factor variances, while the off-diagonal elements describe covariances and therefore determine cross-factor correlations. In particular, the authors examine the trade-off between flexibility in state-dependent stochastic volatility and flexibility in cross-factor correlations. They find that several commonly used ATSM specifications impose restrictive correlation and volatility structures that are rejected by the data or perform substantially worse than more flexible admissible alternatives. Models allowing richer dependence among the state variables provide considerably better empirical fit. Nevertheless, the authors conclude that existing affine specifications still fail to capture some important features of historical U.S. dollar interest-rate behavior.
+
+However, the interesting part is to ensure not only the cross-sectional fit, but also reasonable forecasting performance. In addition, \citet{duffee:2002} finds that the affine class of models discussed by \citet{dai:singleton:2000}  is able to poorly produce out of sample estimates of the yield curve, underlying this forecast is no better than the assumption of yields to follow a random walk. If one pays a close attention, in the no-arbitrage risk pricing there is an important component distinguishing between the physical and risk-neutral measure - market price of risk - which essentially links risk-neutral pricing to the physical world in which we can infer the forecast for the future yields. Recalling \citet{dai:singleton:2000}, the completely affine term structure models considered there impose a restrictive relationship between risk compensation and the volatility structure of the state vector \(X_t\). In plain english, if the volatility of the state variables change, market price of risk adjusts accordingly as per the mechanical construction of the model. \citet{duffee:2002} argues about this restriction and its negative impact on the ability of these ATSMs to reproduce bond excess returns. The fact shown is that the excess return on sovereigns have a small mean while the substantial share of time variation in expected excess returns is attained to the slope. Duffee mentions that the completely affine class of models discussed in \citet{dai:singleton:2000} fails to reproduce the curve fitting both of this aspects. The finding of \citet{duffee:2002} suggests that the implication to accomodate both features contemporaneously is high positive skewness of some of the state vector factors, but such finding is still inconsistent with the empirical distrbution of yields. Another finding, it is possible to augument the affine term structure model by loosening the link between market price of risk and state vector volatility but with the certain flexibility tradeoffs between the forecasting yield curve and fitting the empirical interest rate volatility. 
+
+To summarize, the drastic improvement of the empirical performance of the affine term structure models is not that apparent, albeit they integrate the necessary financial pricing mechanics to make the model economically plausible. On the other hand, one might think, that would be in particular logical and supposedly powerful to combine both arbitrage free pricing mechanics while leveraging the already well-working mechanics of the statistical models? The Arbitrage Free Nelson Siegel model developed by \citet{christensen:diebold:rudebusch:2011} take a major step forward this philosophy. Recalling the previous discussion on statistical methods in section \ref{sec:statistics}, the Dynamic Nelson Siegel approach is lacking the necessary no-arbitrage machinery which is also repeatedly stated by \citet{christensen:diebold:rudebusch:2011}. However, they addressed this limitation by embedding the well-known factors of N-S model into the affine framework developed by \citet{duffie:kan:1996} . 
+
+To be more precise, \citet{christensen:diebold:rudebusch:2011} start with the standalone definition of the affine framework under the risk neutral measure. Then they analytically derive the definition of the resulting yield function which includes the familiar Nelson-Siegel factor loadings and the rest definitions of affine bond price, short rate and state variable dynamics are derived from there. In this sense, the AFNS model can be interpreted as reverse-engineering the affine pricing structure to preserve familiar Nelson-Siegel yield-curve representation while contemporaneously ensuring no-arbitrage restrictions. The resulting yield equation differs from the standard DNS specification through an additional maturity-dependent yield-adjustment term, \[-\frac{A(t,T)}{T-t}.\] It is important to note that they also impose the additional restrictions on parameters of the canonical affine framework to ensure the representation of the Nelson-Siegel loadings in the resulting yield equation  \citet[Sec.~3, p.~8]{christensen:diebold:rudebusch:2011}.
+
+In addition, \citet{christensen:diebold:rudebusch:2011} provide alternative specifications of the AFNS model to accommodate both more restricted and more flexible interactions between the state variables. This flexibility can be introduced through the transition dynamics of the factors, in particular through the mean-reversion matrix, as well as through the covariance structure of the stochastic shocks. Recalling the discussion in \citet{dai:singleton:2000}, such flexibility can be important for capturing the dynamics of the term structure, although it comes at the cost of greater computational complexity and a larger set of parameters to be estimated in the AFNS framework. In fact, \citet{christensen:diebold:rudebusch:2011} show that the correlated-factor specification provides a better in-sample fit, whereas the more parsimonious independent-factor model performs better in out-of-sample forecasting, suggesting that the additional flexibility of the correlated specification may come at the cost of forecast robustness.
+
+%Continue with the Generalized Nelson Siegel
+\begin{comment}
+While the Nelson--Siegel factor loadings are determined by the short-rate loading vector and the mean-reversion structure under the risk-neutral measure,\citet{christensen:diebold:rudebusch:2011} note that the risk-neutral mean vector and the volatility matrix \(\Sigma\) enter through the yield-adjustment term. Consequently, the specification of \(\Sigma\) affects both the physical-measure dynamics of the state variables and the resulting yield function.
+\end{comment}
+
+At this point, one may reasonably ask what further improvement is required as the Arbitrage-Free Nelson-Siegel framework already combines the parsimonious statistical representation of the yield curve with no-arbitrage pricing restrictions and more favorable forecasting properties in comparison to its predecessors. However, \citet{duffee:2011} raises a more fundamental question concerning whether the information contained in the observed yield curve is itself sufficient to describe future term-structure dynamics, which basically the vast majority of the previous frameworks were relying on. s already discussed by \citet{duffie:kan:1996}, state variables in affine models may be represented by yields observed at selected maturities and this approach quickly became conventional in the term-structure literature. In contrast, \citet{duffee:2011} argues that the current cross-section of yields does not necessarily contain all information relevant for future term-structure dynamics. In particular, such hidden factor is argued to be important but almost non-detectable in currently observed cross-section while it affects the expected future short rates and bond risk premia in opposite directions. Interestingly, one could already notice the attention of \citet{duffee:2002} to bond excess returns and it seems that modelling of time-varying compensation for holding interest-rate risk becomes increasingly important for understanding yield-curve dynamics. %Duffee further finds that standard macroeconomic variables explain only a modest fraction of variation in this hidden component, suggesting that conventional macro augmentation alone does not fully resolve the problem.
+
+\begin{comment}
+\paragraph{Bond returns and excess returns}
+The analysis of bond excess returns may provide us some hints what do investors require compensation for \citep[~p243]{rebonato:2016}
+Cochrane Piazzesi 2005
+Cochrane Piazzes 2008 Panel 1 and Panel 2 discussion for argument against the pure time series forecasting of yields.
+
+Connect HPR to the Bond Excess Return and finding of Duffee with the slope and excess return variation explained by it.
+\end{comment}
+
+\section{Macro term structure models}
+
+\begin{comment}
+\textbf{Plan: Add into the blend macro rationale and examples of yield curve modelling papers. As soon as one have an understanding of the economic forces driving the yields, premiums one may have the educated guesses on the factors which may proxy these premiums which would positively reflect on the explanatory power and forecasting fit of the model}
+
+\begin{itemize}
+    \item Macro-finance term structure models explaining the term premium.
+    
+    \item Expected short rates + term premium + other premiums.
+    
+    \item Macro factors:
+    \begin{itemize}
+        \item Monetary policy.
+        \item Supply/demand effects (QE \& QT).
+        \item Inflation.
+    \end{itemize}
+    
+    \item Yes, but what other premiums are included? Bonds are still traded instruments, 
+    and investors make investment choices. What other premiums do investors require 
+    as compensation?
+\end{itemize}
+
+\end{comment}
+
+Macro models aim to tackle mostly term premium. Even the further leap towards combination of the two postulates mentioned earlier was by Ang \& Piazzesi 2003.
+
+The model by Ang \& Piazzesi 2003 is cited worldwide and proved to be a workhorse model which urged the emergence of many other sub-class models in the empirical literature. 
+
+Yes, but what other premiums are included? Bonds are still traded instruments, and investors make investment choices. What for do investors require compensation for \citep[~p.242]{rebonato:2016}? 
+
+\section{Credit and market uncertainty}\label{sec:creditvix}
+
+I briefly mentioned earlier that there are other premiums in addition to the term premium. For example, \citet{pan:singleton:2008} consider VIX volatility index as notable proxy of the credit risk perceived by the markets, and hence, for the investors' risk appetite towards credit exposure. They conducted the study of the CDS spread term structure and found economical risk premium in composition of the CDS spreads. Among other findings in the paper, the researchers constructed the credit risk premium measure and run the simple OLS regression using the regressors VIX, spread between 10-year return on U.S. BB-rated industrial corporate bonds and the 6-month U.S. Treasury bill rate and option implied volatility measure. Notably, the VIX correlated with the derived measure of credit risk premium frequently spanning different time periods and the sample countries. The authors suggested that the investors' sentiment towards the credit event was associated (among other things) with the anticipated risk on the distress on the financial markets. Similarly, \citet{longstaff:pan:pedersen:singleton:2011} constructed the principal components from CDS standardised sovereign spreads and found VIX index to be positively moderately (60\%) correlated with the subject matter. The regression on the constructed principal components was run, too. Several endogenous variables were considered, notably local economy measures such as local stock market and strength of the local currency. It is interesting that the study does not include the US as a sample country, which allowed the researchers to use US market health measures as the proxies of the global economy. They motivate the selection as most of the US economy turbulences have the contagion on the global economy too. Of course, other measures were included too. Results point out that the global macro conditions rather the country specific ones influence the credit risk premium component embedded into the sovereign CDS spreads. In addition, using the similar methodology as \citet{pan:singleton:2008}, \citet{longstaff:pan:pedersen:singleton:2011} conducted the sovereign credit risk premium decomposition and found global economic factors (stock market and volatility premium) to impact the credit premium component statistically significantly. Finally, I would like to note that the research underlines the scarcity of the empirical literature on the topic of the sovereign credit risk, which lays additional motivation to examine the credit risk measures as determinants of the sovereign curve. 
+
+Continuing about the market volatility empirical findings, the study by \citet{christensen:lopez:rudebusch:2016} aimed to examine the factors which determine the premium embedded into the inflation protection option in TIPS bonds. They found that the VIX risk gauge was its main source. Another study conveys the evidence about market volatility impacts on sovereign curve. The research by \citet{moench:soofi:siavash:2022}  takes the step forward alternative to the traditional path by deepening into modelling of second moment of the yields. On top of the conventional first and second principal components which explain well the major share of the yield curve, they add the yield news shock (which is orthogonal to the yields simultaneously and have the delayed impact on the yield curve). In turn, such shock is found to be correlated with VXO implied option volatility index which pushes the conclusion of world financial market volatility could be a major driver of the yield curve volatility. Shifting the focus towards the aggregate market health measures, such as conventional market indices or CDS aggregate indices. \citet{ang:longstaff:2013} model the systemic credit shock based on the sovereign CDS spreads and then run the regression on it. They found that the growth of the major stock indices was negatively associated with the systemic sovereign credit risk in both the US and Europe. On top of that, the aggregate CDS hedging activity index such as CDX for US or iTraxx for Europe were found to have positive relationship with the sovereign credit shock, Again recalling the VIX mentioned so many times, the same research found the negative correlation between VIX and US sovereign credit risk motivating it with the capital flows into the safe heaven assets, like US treasuries. This provides the direct evidence on the investors' behaviour in case of market wide distress, supporting the proposed rationale of the credit risk premium consideration. 
+
+If one talks about the world market instabilities, of course 2008 financial crisis comes first to one's mind. It was contagious to other countries and Europe state was not the exception. There are empirical sources describing the sovereign default risk rising in European states and how the EBC was mitigating the domino spillovers on the trust to euro sovereign debt \citet{buraschi:whelan:2016, krishnamurthy:nagel:vissingjorgensen:2018}. In particular the European sovereign bond crisis 2010-2013 urged the emergence of the empirical evidence on how much of the default risk compensation the investors were demanding for lending to the state. For example, study by \citep{krishnamurthy:nagel:vissingjorgensen:2018} was novel to apply the event study on the decomposed premiums of the european sovereign debt. They analysed how much effect the financial markets anticipated from EBC unconventional policy campaigns (SMP, OMP, LTRO). In other words, they analysed the market response which reflected in how much the yields moved during the two day window after announcement of the campaigns. The study identifies the major role of the default risk premium in yields decomposition while underlying the significant reduction of the stated premium after ECB policy announcements. While pursuing different economic rationale, \citet{costain:nuno:thomas:2025} also find the evidence of the credit risk premium role in the bond yields. They contribute to the current literature by extending the workhorse model proposed by \citet{vayanos:vila:2021} by allowing the credit default compensation channel for the preferred-habitat risk-averse investors in sovereign debt market. In addition to the term premium compensation for the duration exposure on the market, they mark that some European states are not completely default free and hence the some European sovereign debt holding must be compensated with the credit risk premium. To support this, also \citep{ang:longstaff:2013}. find the numerical evidence of how much the credit default risk has spiked in 2008-2009 and post well-known event in Europe states like Greece, Ireland, Italy, Portugal and Spain. Continuing, \citet{costain:nuno:thomas:2025}  elaborate the credit risk premium component compensation exactly on the example of Italian sovereign debt. They show that the sovereign spread between the states can be decomposed into expected default loss and credit risk premium. They interpret the German and Italian duration risk (term premium) being roughly the same due to Germany's debt being almost default free and due to both countries sharing same monetary policy regulations. This allows to infer the default probabilities from the yield curve. One of the most interesting findings is that the credit risk premium is attained to roughly 3/4 of the Germany-Italy spread, meaning, the investors, again, require the compensation for the sovereign "risk-free" debt which is directly embedded into the produced yield curve. 
+
+\begin{comment}
+\subsection{European Sovereign bond crisis 2011-2013}
+
+Additional evidence on why the credit risk is a motivated guess variable for the determinant of the yield curve. 
+\end{comment}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Methodology}\label{ch:method}
+
+\section{Motivation for the methodology} \label{sec:methodmotivation}
+
+Methodologically, the purpose of this study is to keep the empirical framework fairly simple and straightforward while being both financially and econometrically sensible. One of such candidates can be framework proposed by \citet{ang:piazzesi:2003}: diagonal restricted dynamics of the latent variables, Gaussian dynamics of the short rate and the affine feature of the resulting bond pricing framework. Such modelling is replicable thanks to its wide-spread application in empirical literature. Most importantly, the common affine framework was augmented by observed macro variables. In addition, the conventional affine no-arbitrage term structure modelling allows the flexibility with parameters in the covariance matrices of the transition and measurement equations, which allows to assert for the different market dynamics. Moreover, the benefit of the affine framework is that it allows the alternative selections of the short rate process, as long as it keeps the affine convention.  
+
+%Also, refer to the paper by \citep{krishnamurthy:nagel:vissingjorgensen:2018}  on how they isolate Expectation hypothesis + term premia components of the bond yields by assuming them to be reflected in EONIA swap rates.
+
+However, in the light of the reviewed literature, the natural recommendation would be to leverage the Arbitrage Free Nelson Siegel model with its ability to accomodate the financial pricing and statistical forecasting power \citep{christensen:diebold:rudebusch:2011}. The model is affine-class with the necessary restrictions imposed on the original affine framework to ensure the tractability of the familiar Nelson-Siegel factor loadings in the derived yield formulation. Similarly, the model allows both parsimonious and more flexible representation, but the parsimonious one is found to be more favorable for the out of sample forecasting. Yet, it was noted that the affine class of models relying on the cross-section of yields representing the state vector cannot fully explain the bond risk premia which is driven by the alternative hidden factor not present in the current yield curve \citep{duffee:2011}. This naturally urges the inclusion of the risk factors which potentially impact the investors' decision investing in the bonds. Similar to that argument, \citet{ang:piazzesi:2003} motivated the inclusion of macro factors as the orthogonal variables to already existent level, slope and curvature. Such decision resulted in higher empirical power of the model than one from the comparable conventional affine model.
+
+Given both facts stated above, would it be logical and natural to combine the working workhorse model of Arbitrage Free Nelson Siegel with the additional factors, not belonging to the yield curve? Repeating the analysis conducted by \citet{ang:piazzesi:2003} would bring no additional economical rationale but what if financial factors would be included? Following the motivation of Ang and Piazzesi, they stated that the additional vector of latent component (level, slope and curvature) was explaining the remaining unexplained yield curve variation left by macro-variables. However, based on the reviewed literature, the common choice is to model the yield curve being driven primarily by the latent factors. Hence, in this case, the assumption is the financial factors may bring additional power to the model as they may represent the risk compensation factors investors demand for holding the government bonds. To summarize, the current research aims to leverage the existing mechanics developed by \citet{christensen:diebold:rudebusch:2011} and also add into the blend the two additional financial risk factors to test whether their inclusion increases the explanatory and the forecasting power of the model. Notably, based on the reviewed literature the following factors are credit risk and the market instability section \ref{sec:creditvix}.
+
+One may question the novelty of the proposed study, while there already exists the studies examining the sovereign credit risk and its impact on the yield curve, for example, the study by \citep{krishnamurthy:nagel:vissingjorgensen:2018}. However, the core emphasis in the latter is to determine how well the default, redenomination and local segmentation risks explain the sovereign bond yield spreads. They take the difference between the bond yields and EONIA swap rates motivating such operations to isolate the additional premium required on top of for expected future yields, including term premium. In fact, they pursue rather economical reasoning goal, directly stating the research goal to corroborate the impact Unconventional ECB mitigation policies on the sovereign defaultable bonds. In contrast, the current research aims to identify how well on average the default risk and the market instability explain and forecast the yield curve. 
+
+To elaborate further on the differences of this study with \citep{krishnamurthy:nagel:vissingjorgensen:2018}, despite the currently proposed methodology may be interpreted as similar, there are visible technical differences which reflect the purpose and financial intepretation of the two paths. The commonly used approach in macro-finance term structure models is to represent the yield curve with level, slope and curvature via the latent state vector (which reflects the affine composition) and extend it with the additional macro-variables as in \citet{ang:piazzesi:2003}. %\textbf{Placeholder: Also check the papers that reference Ang Piazzesi 2003 to get the understanding of empirical models used in MTSM and how well the proposed model performs empirically}.
+In contrast, \citep{krishnamurthy:nagel:vissingjorgensen:2018} define a different path as they do not use principal components of the yield curve. Instead they identify the economically interpretable latent components of the sovereign curve, specifically sovereign default, redenomination and market segmentation risks translated into premiums. Then the transition equation defines the time-series dynamics of these latent components while their final identification in the yield curve is achieved via the measurement equation. They translate the factor loading matrix obtained from the transition equation with help of loading matrix which serves an identification purpose literally switching on and off the specific risk channels according to the economic rationale of the examined instruments. Finally, both papers by \citet{ang:piazzesi:2003} and \citep{krishnamurthy:nagel:vissingjorgensen:2018} represent the macro-economic rationale behind it, while the purpose of this study is to stick with the financial rationale impacting the investment decision making, more importantly to identify if the yield curve actually contains the compensation for the newly proposed factors. Further step would be to measure the impact of both on the yields, similar to what for example \citet{moench:soofi:siavash:2022} do. 
+
+It is essential to elaborate further on the question why does the current research not consider the macro-economic variables as part of the yield curve modelling mechanism? First and foremost, the inclusion of widely used macro factors (like inflation and real economy proxies) is repeated widely in empirical literature and found to increase the explanatory power of the longer end of the curve, which would add little or no evidence in this regard. Second, the application of such model is intended to be practical, replicable and fairly straightforward, while the macro variables require the more fundamental rationale behind the selection of variables and fitting in the equilibrium rationales. 
+
+
+\section{Data}
+
+\subsection{Yield Curve Data}
+
+\begin{comment}
+\begin{itemize}
+ \item\citet{longstaff:pan:pedersen:singleton:2011}: sample countries include Brazil, Bulgaria, Chile, China, Columbia, Croatia, Korea, Malaysia, Mexico, Philippines, Poland, Russia, S. Africa, Thailand, Turkey
+ \item\citet{pan:singleton:2008}: sample countries include Mexico, Korea, Turkey
+ \item\citep{ang:longstaff:2013}: find the vulnerability of Greece, Portugal, Ireland, Italy, Spain and Belgium to the sovereign credit systemic risks. 
+\end{itemsize}
+
+\end{comment}
+
+The current research focuses on the sovereign curve modelling and forecasting for the several reasons. First, the major share of the reviewed literature focuses on the treasuries and the government curves. Second, the data availability and interpretation improves significantly in case of sovereigns, as in case of corporates this would impose additional difficulties with the dimensionality reduction (followed by the interpretation of the reduced dataset) and pricing information on the corporate securities. Based on the practice, the corporate bond price history is often distorted with the change of the security identifiers caused by the re-opening, expiration/maturity or the default of the bonds. In other words, the composition of the corporate dataset would be a separate challenge. 
+
+The empirical literature spans many countries, but most repeatable ones are Mexico, Korea and Turkey from non EU geography \citet{longstaff:pan:pedersen:singleton:2011, pan:singleton:2008} and Greece, Portugal, Ireland, Italy, Spain and Belgium from EU \citep{ang:longstaff:2013}. To preserve the economical tractability of the results it is sensible to avoid the mismatch between the currencies and instead proceed with the European country dataset spanning the euro denominated bonds. The sovereign curve data is extracted from Bloomberg terminal covering the following countries is represented in the table \ref{tab:sovereign_maturity_coverage}. The time series was attempted for the period 2006-2026, but the availability of the majority of the government curve representatives starts at the mid of 2012. 
+
+\begin{table}[htbp]
+    \centering
+    \caption{Maturity Coverage of Bloomberg Generic Government Bond Series}
+    \label{tab:sovereign_maturity_coverage}
+    \begin{tabular}{ll}
+        \hline
+        \textbf{Country} & \textbf{Maturities covered} \\
+        \hline
+        Finland
+        & 6M, 1Y, 2Y, 3Y, 4Y, 5Y, 6Y, 7Y, 8Y, 9Y, 10Y, 15Y, 20Y, 30Y \\
+
+        Spain
+        & 3M, 6M, 9M, 1Y, 2Y, 3Y, 4Y, 5Y, 6Y, 7Y, 8Y, 9Y, 10Y, 15Y, 20Y, 25Y, 30Y, 50Y \\
+
+        Italy
+        & 3M, 6M, 1Y, 2Y, 3Y, 4Y, 5Y, 6Y, 7Y, 8Y, 9Y, 10Y, 15Y, 20Y, 25Y, 30Y, 50Y \\
+
+        Netherlands
+        & 3M, 6M, 2Y, 3Y, 4Y, 5Y, 6Y, 7Y, 8Y, 9Y, 10Y, 15Y, 20Y, 25Y, 30Y \\
+
+        Portugal
+        & 3M, 6M, 1Y, 2Y, 3Y, 4Y, 5Y, 6Y, 7Y, 8Y, 9Y, 10Y, 15Y, 20Y, 30Y \\
+
+        Greece
+        & 3M, 6M, 9M, 1Y, 2Y, 3Y, 4Y, 5Y, 6Y, 7Y, 8Y, 9Y, 10Y, 15Y, 20Y, 25Y, 30Y \\
+
+        Ireland
+        & 1Y, 2Y, 3Y, 4Y, 5Y, 6Y, 7Y, 8Y, 9Y, 10Y, 15Y, 20Y, 25Y, 30Y \\
+
+        Germany
+        & 1M, 3M, 6M, 9M, 1Y, 2Y, 3Y, 4Y, 5Y, 6Y, 7Y, 8Y, 9Y, 10Y, 15Y, 20Y, 25Y, 30Y \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\subsection{Credit Risk and Market Volatility variables}
+For the sovereign credit risk and market instability proxies there can a long list of candidates. However, the choices for the current study are based on the empirical literature. The sovereign CDS spreads provide the direct measure of the state credit risk comparing to the sovereign spreads due to the variety of other macro factors determining the latter one, which may blur the credit risk component \citep{ang:longstaff:2013}. However, \citep{krishnamurthy:nagel:vissingjorgensen:2018}) argue that CDS is not the direct proxy of the default risk of the sovereign state, due to the several reasons. First, CDS might not even trigger in case the default like event occurs, such as debt restructuring or denomination. Second, the history of ECB mitigations during 2010-2013 crisis indicates that investors would be relieved in case the bank would guarantee the repurchase of the defaultable bond which would artificially lower the CDS rates while the real default risk situation would not change. However, these two reasons are purely economical while the goal of this current study is to measure the investors' perception on the sovereign credit risk and if such premium explains well the yield curve state. This is another argument supporting the difference of the proposed study to the already conducted empirical literature. Based on that, the sovereign daily CDS spreads pricing data for the sample countries were extracted from Bloomberg with the benchmark maturity 5Y. Similarly to bonds, the coverage improves starting from the end of 2012.
+
+In addition, several sources refer to the vulnerability of the sovereign debt market during post 2008-crisis period \citep{ang:longstaff:2013, buraschi:whelan:2016}. in fact, the Euro sovereign bond crisis was called to be the systemic shock happening across the euro state due to the shared vulnerability of the state as a unite mechanism \citep{ang:longstaff:2013}. Ang \& Longstaff  provide the detailed motivation why the US and Europe are considered economically similar and why the state-like economic composition may have the contagious effect in case of the systematic credit shock. This can motivate the application of iTraxx CDS index as a market-wide credit risk activity proxy for the Europe, as for example is used by \citet{ang:longstaff:2013}. For this purpose, three five-year Markit iTraxx CDS indices were obtained from Bloomberg. The \texttt{ITRX EUR CDSI GEN 5Y Corp} series represents the broad iTraxx  Europe index, comprising investment-grade European corporate entities. The \texttt{ITRX XOVER CDSI GEN 5Y Corp} series represents the iTraxx Europe Crossover index, which consists of liquid sub-investment-grade European corporate entities. Finally, the \texttt{SNRFIN CDSI GEN 5Y Corp} series represents the senior financial segment of the iTraxx universe and captures CDS spreads of investment-grade European financial institutions. Daily observations are available from September 2011 onward. For each index, Bloomberg provides the last price as well as bid and ask quotations. 
+
+Regarding the market instability proxy, the empirical literature widely uses VIX/VOX volatility indices, sometimes to benchmark even the worldwide market uncertainty and turbulences \citep{pan:singleton:2008, longstaff:pan:pedersen:singleton:2011, moench:soofi:siavash:2022, ang:longstaff:2013}. The Bloomberg data was extracted with the closing daily prices starting from the year of 2000. 
+
+\section{Empirical Model}
+
+\subsubsection{Baseline model}
+The motivation for the empirical model was discussed in the section \ref{sec:methodmotivation} This section will elaborate on the empirical model used and its consistency with the no-arbitrage pricing. This section will continue to repeatedly cross-reference the empirical papers by \citet{ang:piazzesi:2003} and \citet{christensen:diebold:rudebusch:2011}. 
+
+The starting point is the familiar Nelson--Siegel representation of the zero-coupon yield curve. For maturity $\tau$, \citet{nelson:siegel:1987} specify
+
+\begin{equation}
+y_t(\tau) = \beta_{0,t} + \beta_{1,t} \left(\frac{1-e^{-\lambda \tau}}{\lambda \tau}\right) + \beta_{2,t} \left(\frac{1-e^{-\lambda \tau}}{\lambda \tau} - e^{-\lambda \tau} \right).
+\end{equation}
+
+\citet{diebold:li:2006} reinterpret the three time-varying coefficients as
+level, slope and curvature factors,
+
+\begin{equation}
+y_t(\tau) = L_t + S_t \left(\frac{1-e^{-\lambda \tau}}{\lambda \tau}\right) + C_t \left( \frac{1-e^{-\lambda \tau}}{\lambda \tau} - e^{-\lambda \tau}\right).
+\end{equation}
+
+The Dynamic Nelson-Siegel model provides a parsimonious representation of the cross-section and time-series dynamics of yields, but the original specification does not impose no-arbitrage restrictions across maturities. \citet{christensen:diebold:rudebusch:2011} embed the Nelson-Siegel loading structure into the Gaussian affine term-structure framework of
+\citet{duffie:kan:1996}, effectively producing the Arbitrage-Free Nelson-Siegel (AFNS) model.
+
+Let the AFNS state vector be
+
+\begin{equation}
+X_t = 
+\begin{pmatrix}
+X_t^1 \\
+X_t^2 \\
+X_t^3
+\end{pmatrix},
+\end{equation}
+
+where the three states retain the level-, slope-, and curvature-type interpretation. Under the risk-neutral measure $Q$, the factors follow Gaussian Ornstein--Uhlenbeck dynamics,
+
+\begin{equation}
+dX_t = K^Q \left(\theta^Q-X_t\right)dt+ \Sigma dW_t^Q,
+\end{equation}
+
+whereas under the physical measure $P$ their dynamics are
+
+\begin{equation}
+dX_t = K^P \left( \theta^P-X_t \right)dt + \Sigma dW_t^P.
+\end{equation}
+
+The instantaneous short rate is an affine function of the state vector,
+
+\begin{equation}
+r_t = \delta_0+\delta_1'X_t.
+\end{equation}
+
+The physical and risk-neutral dynamics are connected through the market price of risk. In the essentially affine specification used by \citet{christensen:diebold:rudebusch:2011},
+
+\begin{equation}
+dW_t^Q = dW_t^P+\Gamma_t dt,
+\end{equation}
+
+with
+
+\begin{equation}
+\Gamma_t = \gamma_0+\gamma_1 X_t,
+\end{equation}
+
+where $\gamma_0$ is a vector and $\gamma_1$ is a matrix of risk-price parameters.
+
+Under the no-arbitrage restriction, the price at time $t$ of a zero-coupon bond maturing at $T$ is
+
+\begin{equation}
+P(t,T) = E_t^Q \left[ \exp \left( -\int_t^T r_u\,du \right)\right].
+\end{equation}
+
+Because the short rate and the risk-neutral factor dynamics are affine, the bond price admits the exponential-affine representation
+
+\begin{equation}
+P(t,T) = \exp \left[ A(t,T)+B(t,T)'X_t \right],
+\end{equation}
+
+where $A(t,T)$ and $B(t,T)$ solve the corresponding Riccati ordinary differential equations. Consequently, zero-coupon yields are affine in the same state vector,
+
+\begin{equation}
+y(t,T) = -\frac{A(t,T)}{T-t} - \frac{B(t,T)'X_t}{T-t}.
+\end{equation}
+
+
+For the AFNS restrictions, the resulting factor loadings reproduce the Nelson--Siegel level, slope and curvature functions, together with the no-arbitrage adjustment term.
+
+\subsubsection{Extension with observable financial factors}
+
+The proposed extension follows the macro-finance logic of \citet{ang:piazzesi:2003}. Their central methodological contribution is to show that observable economic variables and latent yield factors can be included jointly within a Gaussian affine term-structure model while retaining no-arbitrage pricing.
+
+Let $Z_t$ denote a vector of observable financial factors and let $X_t$ denote the latent AFNS yield factors. The enlarged state vector can be
+written as
+
+\begin{equation}
+F_t = \begin{pmatrix} X_t \\Z_t
+\end{pmatrix}.
+\end{equation}
+
+In discrete time, following the Gaussian macro-finance representation of \citet{ang:piazzesi:2003}, the joint state vector may be represented as
+
+\begin{equation}
+F_t
+=
+\mu+\Phi F_{t-1}+\Sigma \varepsilon_t,
+\qquad
+\varepsilon_t \sim N(0,I).
+\end{equation}
+
+Equivalently, in a continuous-time AFNS formulation, the enlarged state vector may be represented by a multivariate Gaussian diffusion,
+
+\begin{equation}
+dF_t = K^P \left( \theta^P-F_t \right)dt + \Sigma_F dW_t^P.
+\end{equation}
+
+The affine structure also permits the market price of risk to depend on the enlarged state vector,
+
+\begin{equation}
+\Gamma_t
+=
+\Gamma_0+\Gamma_1 F_t,
+\end{equation}
+
+so that observable financial conditions may potentially affect the difference between physical and risk-neutral dynamics and hence the time-varying compensation for interest-rate risk.
+
+
+\subsubsection{Empirical model setup}
+
+Let the latent AFNS state vector be \[X_t = \begin{pmatrix} X_t^1 \\ X_t^2 \\ X_t^3 \end{pmatrix},\] where the three latent states retain the level-, slope-, and curvature-type interpretation of the AFNS framework of \citet{christensen:diebold:rudebusch:2011}. Let the vector of observable financial factors be \[Z_t = \begin{pmatrix} Z_t^1 \\ Z_t^2 \end{pmatrix}.\] The augmented state vector is therefore \[
+F_t = \begin{pmatrix} X_t \\ Z_t \end{pmatrix} = \begin{pmatrix}
+X_t^1 \\
+X_t^2 \\
+X_t^3 \\
+Z_t^1 \\
+Z_t^2
+\end{pmatrix}.\] Following the continuous-time Gaussian affine specification of \citet{christensen:diebold:rudebusch:2011}, the augmented state vector is
+assumed to follow a Gaussian mean-reverting diffusion under the risk-neutral measure $Q$,
+
+\begin{equation}
+dF_t = K^Q
+\left( \theta^Q-F_t\right)dt + \Sigma_F dW_t^Q.
+\end{equation} This extends the Gaussian Ornstein--Uhlenbeck-type state dynamics of the AFNS model to a larger state vector containing both latent yield factors
+and observable financial factors.
+
+Three notable simplifying assumptions are imposed.First, following the separation between observable and latent state blocks
+in \citet{ang:piazzesi:2003}, the latent AFNS factors and the observable financial factors are assumed not to interact dynamically with one
+another. Accordingly, the mean-reversion matrix is restricted to the block-diagonal form
+
+\[K^Q = \begin{pmatrix} K_X^Q & 0 \\ 0 & K_Z^Q \end{pmatrix},\] where $K_X^Q$ reflects the dynamics within the latent AFNS block and $K_Z^Q$ reflects the dynamics within the observable financial-factor block.Consequently, the conditional drift of $X_t$ depends only on $X_t$, while the conditional drift of $Z_t$ depends only on $Z_t$. This restriction is analogous to the independence assumption imposed by \citet{ang:piazzesi:2003} between their observable macroeconomic factors and latent yield factors, implemented through zero off-diagonal blocks in the state-transition matrix. However, the dimensionality of the present state-transition matrix differs from the discrete-time specification of \citet{ang:piazzesi:2003}. In their model, the observable macroeconomic block follows a VAR(12). To express this higher-order process in first-order companion form, the contemporaneous macroeconomic factors and their lags are stacked into a larger state vector. With two observable macro factors and twelve lag positions, the observable block therefore contains $24$ state variables, which gives rise to the $24\times 3$ and $3\times 24$ zero interaction blocks between the observable and latent states. The present specification does not introduce such a companion-form expansion. Instead, the observable financial factors are assumed to follow a continuous-time Gaussian Ornstein--Uhlenbeck process, which is already first-order Markov.
+
+Second, following the uncorrelated-factor AFNS specification of \citet{christensen:diebold:rudebusch:2011}, the stochastic innovations of the latent factors are assumed to be mutually independent. For the present extension, the same simplifying restriction is imposed on the entire augmented state vector, so that each latent and financial factor is driven by its own independent Brownian motion. The diffusion matrix is therefore diagonal,
+\[\Sigma_F = \begin{pmatrix}
+\sigma_1 & 0 & 0 & 0 & 0 \\
+0 & \sigma_2 & 0 & 0 & 0 \\
+0 & 0 & \sigma_3 & 0 & 0 \\
+0 & 0 & 0 & \sigma_{Z_1} & 0 \\
+0 & 0 & 0 & 0 & \sigma_{Z_2}
+\end{pmatrix},\] with 
+
+\[dW_t^{i,Q}dW_t^{j,Q}=0,
+\qquad i\neq j,
+\] and
+
+\[
+\left(dW_t^{i,Q}\right)^2=dt.
+\] It follows that the instantaneous conditional covariance matrix is also diagonal,
+
+\[
+\Sigma_F\Sigma_F'
+=
+\begin{pmatrix}
+\sigma_1^2 & 0 & 0 & 0 & 0 \\
+0 & \sigma_2^2 & 0 & 0 & 0 \\
+0 & 0 & \sigma_3^2 & 0 & 0 \\
+0 & 0 & 0 & \sigma_{Z_1}^2 & 0 \\
+0 & 0 & 0 & 0 & \sigma_{Z_2}^2
+\end{pmatrix}.
+\] Hence all instantaneous cross-quadratic covariations vanish,
+
+\[
+dX_t^i dX_t^j=0,
+\qquad i\neq j,
+\]
+
+\[
+dX_t^i dZ_t^j=0,
+\]
+
+and
+
+\begin{equation}
+dZ_t^1dZ_t^2=0.
+\end{equation}
+
+Third, the conditional drift remains affine in the state variables and the conditional covariance matrix remains constant. The augmented specification therefore remains within the Gaussian affine class.
+
+The block-independence and diagonal-covariance assumptions are imposed here primarily for parsimony and analytical transparency. They are stronger than required for affine no-arbitrage pricing. More flexible dependence structures remain possible within the affine class. In particular, \citet{dai:singleton:2000} study affine specifications allowing richer interactions among the state variables as well as more flexible conditional covariance structures, while \citet{christensen:diebold:rudebusch:2011} consider both uncorrelated- and correlated-factor AFNS specifications. However, as in \citet{ang:piazzesi:2003} who impose independence between their observable macroeconomic and latent yield-factor blocks, the current research assumes the parsimony between observed financial factors and latent yield factors.
+
+\begin{comment}
+
+\end{comment}
+
+
+
+\begin{comment}
+
+\section{Estimation Procedure}
+
+\section{Forecast Evaluation}
+
+\section{Model Comparison}
+
+\end{comment}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Results and discussion}\label{ch:results}
+
+\section{Descriptive Results}
+Text Text Text Text Text Text Text Text Text  
+
+Include autocorrelations of the yields into descriptives. Highlight the near unit root process of the yields.
+
+
+\begin{comment}
+\section{Model Estimation Results}
+
+\section{In-Sample Explanatory Performance}
+
+\section{Out-of-Sample Forecasting Performance}
+
+\section{Role of Credit Risk and Volatility Factors}
+\end{comment}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Conclusions}\label{ch:concl}
+
+Text Text Text Text Text Text Text Text Text  
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%bibliography
+\bibliographystyle{chicago}
+\addcontentsline{toc}{chapter}{Bibliography}
+\bibliography{References_Ruzhinskii}%see myreferences.bib
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\addcontentsline{toc}{chapter}{Appendix}
+\chapter*{Appendix: Additional descriptive statistics}%with an * to suppress numbering
+
+Text Text Text Text Text Text Text Text Text  
+
+\end{document}
