@@ -3,44 +3,44 @@ Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: Thesis_Ruzhinskii.aux
 The style file: chicago.bst
 Database file #1: References_Ruzhinskii.bib
-You've used 28 entries,
+You've used 29 entries,
             2861 wiz_defined-function locations,
-            784 strings with 9080 characters,
-and the built_in function-call counts, 19794 in all, are:
-= -- 1726
-> -- 1371
+            790 strings with 9204 characters,
+and the built_in function-call counts, 20275 in all, are:
+= -- 1769
+> -- 1397
 < -- 2
-+ -- 418
-- -- 482
-* -- 1800
-:= -- 3560
-add.period$ -- 87
-call.type$ -- 28
-change.case$ -- 196
-chr.to.int$ -- 28
-cite$ -- 28
-duplicate$ -- 519
-empty$ -- 1226
-format.name$ -- 566
-if$ -- 3665
++ -- 424
+- -- 492
+* -- 1828
+:= -- 3657
+add.period$ -- 91
+call.type$ -- 29
+change.case$ -- 202
+chr.to.int$ -- 29
+cite$ -- 29
+duplicate$ -- 534
+empty$ -- 1257
+format.name$ -- 576
+if$ -- 3749
 int.to.chr$ -- 1
 int.to.str$ -- 0
 missing$ -- 29
-newline$ -- 143
-num.names$ -- 284
-pop$ -- 130
+newline$ -- 149
+num.names$ -- 294
+pop$ -- 133
 preamble$ -- 1
-purify$ -- 366
+purify$ -- 378
 quote$ -- 0
-skip$ -- 557
+skip$ -- 574
 stack$ -- 0
-substring$ -- 1198
-swap$ -- 171
+substring$ -- 1218
+swap$ -- 176
 text.length$ -- 2
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 540
+type$ -- 560
 warning$ -- 0
-while$ -- 299
+while$ -- 309
 width$ -- 0
-write$ -- 371
+write$ -- 386

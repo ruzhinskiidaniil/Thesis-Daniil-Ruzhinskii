@@ -146,6 +146,12 @@ Nelson, C.~R. and A.~F. Siegel (1987).
 \newblock Parsimonious modeling of yield curves.
 \newblock {\em The Journal of Business\/}~{\em 60\/}(4), 473--489.
 
+\bibitem[\protect\citeauthoryear{{OpenAI}}{{OpenAI}}{2026}]{openai:chatgpt:2026}
+{OpenAI} (2026).
+\newblock Chatgpt.
+\newblock \url{https://chatgpt.com/}.
+\newblock Large language model and AI assistant, accessed October 2026.
+
 \bibitem[\protect\citeauthoryear{Pan and Singleton}{Pan and
   Singleton}{2008}]{pan:singleton:2008}
 Pan, J. and K.~J. Singleton (2008).

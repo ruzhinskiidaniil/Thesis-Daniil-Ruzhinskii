@@ -17,17 +17,28 @@
 \contentsline {subsection}{\numberline {3.2.1}Yield Curve Data}{25}{}%
 \contentsline {subsection}{\numberline {3.2.2}Credit Risk and Market Volatility variables}{27}{}%
 \contentsline {subsubsection}{Data availability}{28}{}%
-\contentsline {section}{\numberline {3.3}Empirical Model}{29}{}%
-\contentsline {subsubsection}{Baseline model}{29}{}%
-\contentsline {subsubsection}{Extension with observable financial factors}{32}{}%
-\contentsline {subsubsection}{Empirical model setup}{32}{}%
-\contentsline {subsubsection}{Estimation method}{35}{}%
-\contentsline {paragraph}{Kalman-filter and maximum-likelihood estimation.}{37}{}%
-\contentsline {subsubsection}{Plan B: discrete-time Gaussian affine specification}{38}{}%
-\contentsline {chapter}{\numberline {4}Results and discussion}{39}{}%
-\contentsline {section}{\numberline {4.1}Descriptive Results}{39}{}%
-\contentsline {section}{\numberline {4.2}Challenges with the project}{48}{}%
-\contentsline {section}{\numberline {4.3}AI Critical comments}{49}{}%
-\contentsline {chapter}{\numberline {5}Conclusions}{53}{}%
-\contentsline {chapter}{Bibliography}{53}{}%
-\contentsline {chapter}{Appendix}{57}{}%
+\contentsline {subsubsection}{Data manipulations}{29}{}%
+\contentsline {subsubsection}{Descrptives}{32}{}%
+\contentsline {section}{\numberline {3.3}Empirical Model}{32}{}%
+\contentsline {subsection}{\numberline {3.3.1}Reference model - \citep {ang:piazzesi:2003} discrete-time Gaussian affine specification}{32}{}%
+\contentsline {subsection}{\numberline {3.3.2}State vector and factor dynamics}{33}{}%
+\contentsline {subsubsection}{State vector formulation}{33}{}%
+\contentsline {subsubsection}{Observed factors}{34}{}%
+\contentsline {subsubsection}{Unobserved factors}{35}{}%
+\contentsline {subsubsection}{Joint dynamics of observed and unobserved vectors}{36}{}%
+\contentsline {subsection}{\numberline {3.3.3}Short rate dynamics}{38}{}%
+\contentsline {subsection}{\numberline {3.3.4}Market price of risk dynamics}{39}{}%
+\contentsline {paragraph}{Parametrization of market price of risk.}{42}{}%
+\contentsline {subsubsection}{Affine bond and yield}{45}{}%
+\contentsline {subsection}{\numberline {3.3.5}Estimation sequence}{49}{}%
+\contentsline {paragraph}{Problem statement.}{49}{}%
+\contentsline {paragraph}{Observed items.}{51}{}%
+\contentsline {paragraph}{Unobserved items.}{52}{}%
+\contentsline {paragraph}{Yield curve fitting.}{55}{}%
+\contentsline {paragraph}{Forecasting mechanics.}{57}{}%
+\contentsline {subsection}{\numberline {3.3.6}Hypothesis testing}{59}{}%
+\contentsline {chapter}{\numberline {4}Results and discussion}{61}{}%
+\contentsline {section}{\numberline {4.1}Descriptive Results}{61}{}%
+\contentsline {chapter}{\numberline {5}Conclusions}{63}{}%
+\contentsline {chapter}{Bibliography}{63}{}%
+\contentsline {chapter}{Appendix}{67}{}%

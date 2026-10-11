@@ -1,10 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.4.18)  4 OCT 2026 19:38
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.4.18)  5 OCT 2026 17:13
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**Thesis_Ruzhinskii.tex
-(./Thesis_Ruzhinskii.tex
+**ERP_Ruzhinskii.tex
+(./ERP_Ruzhinskii.tex
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
 (/usr/local/texlive/2025/texmf-dist/tex/latex/base/book.cls
@@ -220,8 +220,8 @@ File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count293
 \l__pdf_internal_box=\box61
 )
-(./Thesis_Ruzhinskii.aux)
-\openout1 = `Thesis_Ruzhinskii.aux'.
+(./ERP_Ruzhinskii.aux)
+\openout1 = `ERP_Ruzhinskii.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 40.
 LaTeX Font Info:    ... okay on input line 40.
@@ -272,24 +272,24 @@ Package pdftex.def Info: hanken_logo_rgb.jpg  used on input line 45.
 
 {/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map} <./hanke
 n_logo_rgb.jpg>]
-LaTeX Font Info:    Trying to load font information for U+msa on input line 75.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 83.
 
 
 (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 75.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 83.
 
 
 (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-Underfull \hbox (badness 10000) in paragraph at lines 75--95
+Underfull \hbox (badness 10000) in paragraph at lines 83--103
 [][]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 103--122
+Underfull \hbox (badness 10000) in paragraph at lines 111--130
 [][]
  []
 
@@ -301,17 +301,17 @@ Underfull \hbox (badness 10000) in paragraph at lines 103--122
 
 [2
 
-] (./Thesis_Ruzhinskii.toc
+] (./ERP_Ruzhinskii.toc
 
 [3])
 \tf@toc=\write4
-\openout4 = `Thesis_Ruzhinskii.toc'.
+\openout4 = `ERP_Ruzhinskii.toc'.
 
 
 
-[4] (./Thesis_Ruzhinskii.lot)
+[4] (./ERP_Ruzhinskii.lot)
 \tf@lot=\write5
-\openout5 = `Thesis_Ruzhinskii.lot'.
+\openout5 = `ERP_Ruzhinskii.lot'.
 
 
 
@@ -321,9 +321,9 @@ Underfull \hbox (badness 10000) in paragraph at lines 103--122
 
 [6
 
-] (./Thesis_Ruzhinskii.lof)
+] (./ERP_Ruzhinskii.lof)
 \tf@lof=\write6
-\openout6 = `Thesis_Ruzhinskii.lof'.
+\openout6 = `ERP_Ruzhinskii.lof'.
 
 
 
@@ -423,7 +423,7 @@ Underfull \vbox (badness 1281) has occurred while \output is active []
 [27]
 
 [28]
-Overfull \hbox (0.39308pt too wide) in paragraph at lines 549--550
+Overfull \hbox (0.39308pt too wide) in paragraph at lines 557--558
 []\OT1/cmr/m/n/10.95 The market-wide risk vari-ables pro-vide sub-stan-tially b
 et-ter tem-po-ral cov-er-age than the sovereign
  []
@@ -453,11 +453,11 @@ Excluding 'comment' comment.
 Chapter 4.
 
 LaTeX Warning: Reference `fig:yield-surface-finland' on page 39 undefined on in
-put line 1090.
+put line 1098.
 
 
 LaTeX Warning: Reference `fig:yield-surface-italy' on page 39 undefined on inpu
-t line 1090.
+t line 1098.
 
 
 
@@ -484,7 +484,7 @@ c}]
 
 ]
 Chapter 5.
-(./Thesis_Ruzhinskii.bbl
+(./ERP_Ruzhinskii.bbl
 
 [53]
 
@@ -493,6 +493,11 @@ Chapter 5.
 ]
 
 [55]
+./ERP_Ruzhinskii.bbl:152: Undefined control sequence.
+l.152 \newblock \url
+                    {https://chatgpt.com/}.
+? 
+
 
 [56])
 
@@ -507,7 +512,7 @@ File: ../../Results/Plots/Zero_coupon_curves_latest_date.png Graphic file (type
  png)
 <use ../../Results/Plots/Zero_coupon_curves_latest_date.png>
 Package pdftex.def Info: ../../Results/Plots/Zero_coupon_curves_latest_date.png
-  used on input line 1596.
+  used on input line 1604.
 (pdftex.def)             Requested size: 469.75278pt x 272.34335pt.
 
 
@@ -517,7 +522,7 @@ Excluding 'comment' comment.
 File: ../../Results/Plots/VIX_daily.png Graphic file (type png)
 <use ../../Results/Plots/VIX_daily.png>
 Package pdftex.def Info: ../../Results/Plots/VIX_daily.png  used on input line 
-1636.
+1644.
 (pdftex.def)             Requested size: 469.7478pt x 199.30743pt.
 
 
@@ -529,7 +534,7 @@ Package pdftex.def Info: ../../Results/Plots/VIX_daily.png  used on input line
 File: ../../Results/Plots/VSTOXX_daily.png Graphic file (type png)
 <use ../../Results/Plots/VSTOXX_daily.png>
 Package pdftex.def Info: ../../Results/Plots/VSTOXX_daily.png  used on input li
-ne 1645.
+ne 1653.
 (pdftex.def)             Requested size: 469.7533pt x 198.92383pt.
 
 
@@ -542,7 +547,7 @@ File: ../../Results/Plots/Yield distributions/Yield_distributions_Finland.png G
 raphic file (type png)
 <use ../../Results/Plots/Yield distributions/Yield_distributions_Finland.png>
 Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
-tions_Finland.png  used on input line 1658.
+tions_Finland.png  used on input line 1666.
 (pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
 
 
@@ -557,7 +562,7 @@ File: ../../Results/Plots/Yield distributions/Yield_distributions_Germany.png G
 raphic file (type png)
 <use ../../Results/Plots/Yield distributions/Yield_distributions_Germany.png>
 Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
-tions_Germany.png  used on input line 1667.
+tions_Germany.png  used on input line 1675.
 (pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
 
 
@@ -568,7 +573,7 @@ File: ../../Results/Plots/Yield distributions/Yield_distributions_Ireland.png G
 raphic file (type png)
 <use ../../Results/Plots/Yield distributions/Yield_distributions_Ireland.png>
 Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
-tions_Ireland.png  used on input line 1676.
+tions_Ireland.png  used on input line 1684.
 (pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
 
 
@@ -579,7 +584,7 @@ File: ../../Results/Plots/Yield distributions/Yield_distributions_Italy.png Gra
 phic file (type png)
 <use ../../Results/Plots/Yield distributions/Yield_distributions_Italy.png>
 Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
-tions_Italy.png  used on input line 1685.
+tions_Italy.png  used on input line 1693.
 (pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
 
 
@@ -591,7 +596,7 @@ ng Graphic file (type png)
 <use ../../Results/Plots/Yield distributions/Yield_distributions_Netherlands.pn
 g>
 Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
-tions_Netherlands.png  used on input line 1694.
+tions_Netherlands.png  used on input line 1702.
 (pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
 
 
@@ -603,7 +608,7 @@ File: ../../Results/Plots/Yield distributions/Yield_distributions_Portugal.png
 Graphic file (type png)
 <use ../../Results/Plots/Yield distributions/Yield_distributions_Portugal.png>
 Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
-tions_Portugal.png  used on input line 1703.
+tions_Portugal.png  used on input line 1711.
 (pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
 
 
@@ -614,12 +619,12 @@ File: ../../Results/Plots/Yield distributions/Yield_distributions_Spain.png Gra
 phic file (type png)
 <use ../../Results/Plots/Yield distributions/Yield_distributions_Spain.png>
 Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
-tions_Spain.png  used on input line 1712.
+tions_Spain.png  used on input line 1720.
 (pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
 
 
 [69 <../../Results/Plots/Yield distributions/Yield_distributions_Spain.png>]
-Excluding 'comment' comment. (./Thesis_Ruzhinskii.aux)
+Excluding 'comment' comment. (./ERP_Ruzhinskii.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
@@ -628,18 +633,15 @@ L3 programming layer <2025-01-18>
 
 LaTeX Warning: There were undefined references.
 
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
  ) 
 Here is how much of TeX's memory you used:
- 3726 strings out of 473190
- 61046 string characters out of 5715800
- 530291 words of memory out of 5000000
- 26922 multiletter control sequences out of 15000+600000
+ 3729 strings out of 473190
+ 61031 string characters out of 5715800
+ 530318 words of memory out of 5000000
+ 26925 multiletter control sequences out of 15000+600000
  568030 words of font info for 69 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 66i,11n,67p,3056b,315s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 66i,11n,67p,3053b,315s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb
 ></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb>
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx8.pfb></
@@ -660,7 +662,7 @@ exmf-dist/fonts/type1/public/amsfonts/cm/cmti8.pfb></usr/local/texlive/2025/tex
 mf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive/2025/texm
 f-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive/2025/
 texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb>
-Output written on Thesis_Ruzhinskii.pdf (79 pages, 5471662 bytes).
+Output written on ERP_Ruzhinskii.pdf (79 pages, 5473147 bytes).
 PDF statistics:
  384 PDF objects out of 1000 (max. 8388607)
  239 compressed objects within 3 object streams

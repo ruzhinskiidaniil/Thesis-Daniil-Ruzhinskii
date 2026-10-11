@@ -1,0 +1,25 @@
+{
+  "cds_priority": "EUR; USD fallback",
+  "countries": [
+    "Finland",
+    "Germany",
+    "Ireland",
+    "Italy",
+    "Netherlands",
+    "Portugal",
+    "Spain"
+  ],
+  "cds_common_cutoff": "2008-09-05",
+  "aligned_start": "2008-09-05",
+  "aligned_end": "2026-09-01",
+  "aligned_dates": 4492,
+  "country_date_observations": 31444,
+  "full_yield_dates": 6978,
+  "full_yield_observations": 732689,
+  "removed_before_cds_cutoff": 2264,
+  "removed_after_cutoff": 222,
+  "source_sha256": {
+    "Data/Cleansed_outputs/Zero_coupon_sovereign_yields_clean.xlsx": "5907ac0a0d0dafcf5d935c59c024e7e3eed602149ebe50754df0349ccbd1d79e",
+    "Data/Bloomberg/Regressors.xlsx": "61d864d31b57b0b78e1d7ecd8a87ab3d6764b57b6621ddb655e8f428ebf1c5f1"
+  }
+}

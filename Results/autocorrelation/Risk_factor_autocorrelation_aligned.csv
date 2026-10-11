@@ -1,0 +1,55 @@
+sample,series,transformation,lag_observations,autocorrelation,observations,valid_pairs,first_date,last_date
+Common aligned sample,VIX,Level,1,0.9726746415129923,4492,4491,2008-09-05,2026-09-01
+Common aligned sample,VIX,Level,5,0.8992530193861495,4492,4487,2008-09-05,2026-09-01
+Common aligned sample,VIX,Level,20,0.7072209353405914,4492,4472,2008-09-05,2026-09-01
+Common aligned sample,VIX,First difference,1,-0.14133612662329104,4491,4490,2008-09-05,2026-09-01
+Common aligned sample,VIX,First difference,5,0.013535793840749726,4491,4486,2008-09-05,2026-09-01
+Common aligned sample,VIX,First difference,20,0.025428227211266814,4491,4471,2008-09-05,2026-09-01
+Common aligned sample,VSTOXX,Level,1,0.9766187978202521,4492,4491,2008-09-05,2026-09-01
+Common aligned sample,VSTOXX,Level,5,0.9026217289098214,4492,4487,2008-09-05,2026-09-01
+Common aligned sample,VSTOXX,Level,20,0.7236766396143494,4492,4472,2008-09-05,2026-09-01
+Common aligned sample,VSTOXX,First difference,1,-0.049109814804003,4491,4490,2008-09-05,2026-09-01
+Common aligned sample,VSTOXX,First difference,5,-0.03383491876858836,4491,4486,2008-09-05,2026-09-01
+Common aligned sample,VSTOXX,First difference,20,-0.0004449951533723869,4491,4471,2008-09-05,2026-09-01
+Common aligned sample,CDS Finland,Level,1,0.9971621237430844,4492,4491,2008-09-05,2026-09-01
+Common aligned sample,CDS Finland,Level,5,0.9867719915805643,4492,4487,2008-09-05,2026-09-01
+Common aligned sample,CDS Finland,Level,20,0.9401106545836729,4492,4472,2008-09-05,2026-09-01
+Common aligned sample,CDS Finland,First difference,1,-0.03727418385775297,4491,4490,2008-09-05,2026-09-01
+Common aligned sample,CDS Finland,First difference,5,0.024036284890971076,4491,4486,2008-09-05,2026-09-01
+Common aligned sample,CDS Finland,First difference,20,-0.07396204408095446,4491,4471,2008-09-05,2026-09-01
+Common aligned sample,CDS Germany,Level,1,0.9968165052955752,4492,4491,2008-09-05,2026-09-01
+Common aligned sample,CDS Germany,Level,5,0.9849833111468984,4492,4487,2008-09-05,2026-09-01
+Common aligned sample,CDS Germany,Level,20,0.934494738556821,4492,4472,2008-09-05,2026-09-01
+Common aligned sample,CDS Germany,First difference,1,-0.01367497929117024,4491,4490,2008-09-05,2026-09-01
+Common aligned sample,CDS Germany,First difference,5,0.002296040719513609,4491,4486,2008-09-05,2026-09-01
+Common aligned sample,CDS Germany,First difference,20,-0.05061088423998533,4491,4471,2008-09-05,2026-09-01
+Common aligned sample,CDS Ireland,Level,1,0.9988660147698438,4492,4491,2008-09-05,2026-09-01
+Common aligned sample,CDS Ireland,Level,5,0.9921855110868703,4492,4487,2008-09-05,2026-09-01
+Common aligned sample,CDS Ireland,Level,20,0.9710997285627595,4492,4472,2008-09-05,2026-09-01
+Common aligned sample,CDS Ireland,First difference,1,0.22419065423327894,4491,4490,2008-09-05,2026-09-01
+Common aligned sample,CDS Ireland,First difference,5,0.05699443675802437,4491,4486,2008-09-05,2026-09-01
+Common aligned sample,CDS Ireland,First difference,20,-0.025577669615307656,4491,4471,2008-09-05,2026-09-01
+Common aligned sample,CDS Italy,Level,1,0.9961682679175161,4492,4491,2008-09-05,2026-09-01
+Common aligned sample,CDS Italy,Level,5,0.9799068641168962,4492,4487,2008-09-05,2026-09-01
+Common aligned sample,CDS Italy,Level,20,0.9279783209543013,4492,4472,2008-09-05,2026-09-01
+Common aligned sample,CDS Italy,First difference,1,0.0699621580343735,4491,4490,2008-09-05,2026-09-01
+Common aligned sample,CDS Italy,First difference,5,-0.013926607812899514,4491,4486,2008-09-05,2026-09-01
+Common aligned sample,CDS Italy,First difference,20,-0.0004661425646029501,4491,4471,2008-09-05,2026-09-01
+Common aligned sample,CDS Netherlands,Level,1,0.995959073372457,4492,4491,2008-09-05,2026-09-01
+Common aligned sample,CDS Netherlands,Level,5,0.9807978258877854,4492,4487,2008-09-05,2026-09-01
+Common aligned sample,CDS Netherlands,Level,20,0.9164613171881301,4492,4472,2008-09-05,2026-09-01
+Common aligned sample,CDS Netherlands,First difference,1,-0.0014310378021921409,4491,4490,2008-09-05,2026-09-01
+Common aligned sample,CDS Netherlands,First difference,5,0.016219392067754346,4491,4486,2008-09-05,2026-09-01
+Common aligned sample,CDS Netherlands,First difference,20,-0.05261426778853849,4491,4471,2008-09-05,2026-09-01
+Common aligned sample,CDS Portugal,Level,1,0.9987577393662332,4492,4491,2008-09-05,2026-09-01
+Common aligned sample,CDS Portugal,Level,5,0.992195321483786,4492,4487,2008-09-05,2026-09-01
+Common aligned sample,CDS Portugal,Level,20,0.9722225618471577,4492,4472,2008-09-05,2026-09-01
+Common aligned sample,CDS Portugal,First difference,1,0.1905212790983556,4491,4490,2008-09-05,2026-09-01
+Common aligned sample,CDS Portugal,First difference,5,-0.0005597475069996586,4491,4486,2008-09-05,2026-09-01
+Common aligned sample,CDS Portugal,First difference,20,-0.015359683365803654,4491,4471,2008-09-05,2026-09-01
+Common aligned sample,CDS Spain,Level,1,0.9980511360540661,4492,4491,2008-09-05,2026-09-01
+Common aligned sample,CDS Spain,Level,5,0.9903438569593443,4492,4487,2008-09-05,2026-09-01
+Common aligned sample,CDS Spain,Level,20,0.9695028673522516,4492,4472,2008-09-05,2026-09-01
+Common aligned sample,CDS Spain,First difference,1,0.09888698396734504,4491,4490,2008-09-05,2026-09-01
+Common aligned sample,CDS Spain,First difference,5,-0.0016798399273386974,4491,4486,2008-09-05,2026-09-01
+Common aligned sample,CDS Spain,First difference,20,-0.008233667090982175,4491,4471,2008-09-05,2026-09-01
