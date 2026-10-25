@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.4.18)  11 OCT 2026 19:09
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.4.18)  23 OCT 2026 21:30
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -386,53 +386,63 @@ Chapter 2.
 [9]
 
 [10]
+./Thesis_Ruzhinskii.tex:367: Misplaced alignment tab character &.
+l.367 ={}&
+          r_{t+1}^f +(N-2)\mathbb{E}_{t+1}^{\mathbb{P}}
+? 
+./Thesis_Ruzhinskii.tex:368: Undefined control sequence.
+l.368 \left[y_{t+2}^{(N-2)}\right]\+
+                                    \mathbb{E}_{t+1}^{\mathbb{P}}
+? 
+./Thesis_Ruzhinskii.tex:378: Missing } inserted.
+<inserted text> 
+                }
+l.378 \end{aligned}
+                   
+? 
+
 
 [11]
 
-[12] Excluding 'comment' comment. Excluding 'comment' comment.
+[12]
+
+[13]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[13]
-
 [14]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[15]
-Underfull \vbox (badness 4328) has occurred while \output is active []
+
+
+[15] Excluding 'comment' comment. Excluding 'comment' comment.
+Underfull \vbox (badness 3323) has occurred while \output is active []
 
 
 
 [16]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+
+[17]
+
+[18]
+Underfull \vbox (badness 4328) has occurred while \output is active []
 
 
 
-[17] Excluding 'comment' comment. Excluding 'comment' comment.
-Excluding 'comment' comment.
+[19] Excluding 'comment' comment. Excluding 'comment' comment.
 
-[18] Excluding 'comment' comment.
-Underfull \vbox (badness 10000) has occurred while \output is active []
+[20] Excluding 'comment' comment. Excluding 'comment' comment.
 
-
-
-[19]
-
-[20]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
-
-[21] Excluding 'comment' comment.
+[21]
 
 [22]
-Chapter 3.
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
-[23
 
-]
-Underfull \vbox (badness 1281) has occurred while \output is active []
+[23]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
@@ -440,106 +450,113 @@ Underfull \vbox (badness 1281) has occurred while \output is active []
 
 [25]
 
-[26]
+[26
+
+]
+Chapter 3.
+
 
 [27]
+Underfull \vbox (badness 1281) has occurred while \output is active []
 
-[28]
-Overfull \hbox (0.39308pt too wide) in paragraph at lines 553--554
+
+
+[28] Excluding 'comment' comment.
+
+[29]
+
+[30]
+
+[31]
+
+[32]
+Overfull \hbox (0.39308pt too wide) in paragraph at lines 690--691
 []\OT1/cmr/m/n/10.95 The market-wide risk vari-ables pro-vide sub-stan-tially b
 et-ter tem-po-ral cov-er-age than the sovereign
  []
 
 
-./Thesis_Ruzhinskii.tex:559: LaTeX Error: Something's wrong--perhaps a missing 
+./Thesis_Ruzhinskii.tex:696: LaTeX Error: Something's wrong--perhaps a missing 
 \item.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.559 \item J
+l.696 \item J
              oined the two historical exports into one time series and sorte...
 
 ? 
 
 
-[29{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.en
+[33{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.en
 c}]
 
-./Thesis_Ruzhinskii.tex:567: LaTeX Error: Something's wrong--perhaps a missing 
+./Thesis_Ruzhinskii.tex:704: LaTeX Error: Something's wrong--perhaps a missing 
 \item.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.567 \item S
+l.704 \item S
              elected the EUR CDS closing quotes (PX_LAST) and the USD CDS se...
 
 ? 
-./Thesis_Ruzhinskii.tex:567: Missing $ inserted.
+./Thesis_Ruzhinskii.tex:704: Missing $ inserted.
 <inserted text> 
                 $
-l.567 ... Selected the EUR CDS closing quotes (PX_
+l.704 ... Selected the EUR CDS closing quotes (PX_
                                                   LAST) and the USD CDS seri...
 
 ? 
 
-./Thesis_Ruzhinskii.tex:568: LaTeX Error: Command \item invalid in math mode.
+./Thesis_Ruzhinskii.tex:705: LaTeX Error: Command \item invalid in math mode.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.568 \item
+l.705 \item
             Matched the series by country and date.
 ? 
-./Thesis_Ruzhinskii.tex:568: Missing $ inserted.
+./Thesis_Ruzhinskii.tex:705: Missing $ inserted.
 <inserted text> 
                 $
-l.568 \item M
+l.705 \item M
              atched the series by country and date.
 ? 
 
-Overfull \hbox (37.89818pt too wide) in paragraph at lines 567--568
+Overfull \hbox (37.89818pt too wide) in paragraph at lines 704--705
 []\OT1/cmr/m/n/10.95 Selected the EUR CDS clos-ing quotes (PX$[]\OML/cmm/m/it/1
 0.95 AST\OT1/cmr/m/n/10.95 )\OML/cmm/m/it/10.95 andtheUSDCDSseriesforthesamesev
 encountries:
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 567--568
+Underfull \hbox (badness 10000) in paragraph at lines 704--705
 
  []
 
 
-./Thesis_Ruzhinskii.tex:576: LaTeX Error: Something's wrong--perhaps a missing 
+./Thesis_Ruzhinskii.tex:713: LaTeX Error: Something's wrong--perhaps a missing 
 \item.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.576 \item R
+l.713 \item R
              ead the existing exported series, converted dates and values in...
 
 ? 
 
 
-[30]
-
-[31] Excluding 'comment' comment.
-
-[32] Excluding 'comment' comment.
-
-[33]
-
 [34]
 
-[35]
+[35] Excluding 'comment' comment.
 
-[36]
+[36] Excluding 'comment' comment.
 
 [37]
 
@@ -548,47 +565,44 @@ l.576 \item R
 [39]
 
 [40]
-./Thesis_Ruzhinskii.tex:1283: Missing $ inserted.
-<inserted text> 
-                $
-l.1283 ...ket price of risk specification, \lambda
-                                                  _t=\lambda_0+\lambda_1X_t,
-? 
-
-./Thesis_Ruzhinskii.tex:1284: LaTeX Error: \begin{document} ended by \end{equat
-ion*}.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.1284 \]
-         
-? 
-./Thesis_Ruzhinskii.tex:1284: Missing $ inserted.
-<inserted text> 
-                $
-l.1284 \]
-         
-? 
-./Thesis_Ruzhinskii.tex:1284: Extra \endgroup.
-<recently read> \endgroup 
-                          
-l.1284 \]
-         
-? 
-
 
 [41]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
 
 [42]
 
 [43]
 
 [44]
+./Thesis_Ruzhinskii.tex:1420: Missing $ inserted.
+<inserted text> 
+                $
+l.1420 ...ket price of risk specification, \lambda
+                                                  _t=\lambda_0+\lambda_1X_t,
+? 
+
+./Thesis_Ruzhinskii.tex:1421: LaTeX Error: \begin{document} ended by \end{equat
+ion*}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1421 \]
+         
+? 
+./Thesis_Ruzhinskii.tex:1421: Missing $ inserted.
+<inserted text> 
+                $
+l.1421 \]
+         
+? 
+./Thesis_Ruzhinskii.tex:1421: Extra \endgroup.
+<recently read> \endgroup 
+                          
+l.1421 \]
+         
+? 
+
 
 [45]
 
@@ -602,15 +616,23 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 [50]
 
+[51]
+
+[52]
+
+[53]
+
+[54]
+
 Package amsmath Warning: Bracket group [\text {Observed: } f_t^o,f_{t-1}^o,\ldo
 ts ,f_{t-5}^o] at formula start!
 (amsmath)                It could be a misspelled positional argument.
 (amsmath)                If it belongs to the formula add a \relax in
-(amsmath)                front to hide it on input line 2004.
+(amsmath)                front to hide it on input line 2093.
 
 
 
-[51
+[55
 
 
 ]
@@ -619,28 +641,7 @@ Package amsmath Warning: Bracket group [\text {Observed: } r_t,X_t^o] at formul
 a start!
 (amsmath)                It could be a misspelled positional argument.
 (amsmath)                If it belongs to the formula add a \relax in
-(amsmath)                front to hide it on input line 2068.
-
-
-
-[52]
-
-[53]
-
-[54]
-
-Package amsmath Warning: Bracket group [\text {Observed: } Y_t,X_t^o] at formul
-a start!
-(amsmath)                It could be a misspelled positional argument.
-(amsmath)                If it belongs to the formula add a \relax in
-(amsmath)                front to hide it on input line 2297.
-
-
-
-[55]
-
-LaTeX Warning: Reference `eq:physical_state_dynamics' on page 56 undefined on i
-nput line 2394.
+(amsmath)                front to hide it on input line 2157.
 
 
 
@@ -648,90 +649,111 @@ nput line 2394.
 
 [57]
 
-LaTeX Warning: Reference `eq:observed_parameterization' on page 58 undefined on
- input line 2469.
-
-
-
 [58]
+
+Package amsmath Warning: Bracket group [\text {Observed: } Y_t,X_t^o] at formul
+a start!
+(amsmath)                It could be a misspelled positional argument.
+(amsmath)                If it belongs to the formula add a \relax in
+(amsmath)                front to hide it on input line 2386.
+
+
+
+[59]
+
+LaTeX Warning: Reference `eq:physical_state_dynamics' on page 60 undefined on i
+nput line 2483.
+
+
+
+[60]
+
+[61]
+
+LaTeX Warning: Reference `eq:observed_parameterization' on page 62 undefined on
+ input line 2558.
+
+
+
+[62]
 Underfull \vbox (badness 7631) has occurred while \output is active []
 
 
 
-[59] Excluding 'comment' comment.
+[63] Excluding 'comment' comment.
 
-[60]
+[64]
 Chapter 4.
 
-LaTeX Warning: Reference `fig:yield curves-latest' on page 61 undefined on inpu
-t line 2624.
+LaTeX Warning: Reference `fig:yield curves-latest' on page 65 undefined on inpu
+t line 2713.
 
 
-LaTeX Warning: Reference `fig:yield-surface-finland' on page 61 undefined on in
-put line 2624.
+LaTeX Warning: Reference `fig:yield-surface-finland' on page 65 undefined on in
+put line 2713.
 
 
-LaTeX Warning: Reference `fig:yield-surface-italy' on page 61 undefined on inpu
-t line 2624.
+LaTeX Warning: Reference `fig:yield-surface-italy' on page 65 undefined on inpu
+t line 2713.
 
 
-LaTeX Warning: Reference `fig:yield-distributions-finland' on page 61 undefined
- on input line 2624.
+LaTeX Warning: Reference `fig:yield-distributions-finland' on page 65 undefined
+ on input line 2713.
 
 
-LaTeX Warning: Reference `fig:yield-distributions-spain' on page 61 undefined o
-n input line 2624.
+LaTeX Warning: Reference `fig:yield-distributions-spain' on page 65 undefined o
+n input line 2713.
 
 
-LaTeX Warning: Reference `tab:yield_descriptive' on page 61 undefined on input 
-line 2626.
+LaTeX Warning: Reference `tab:yield_descriptive' on page 65 undefined on input 
+line 2715.
 
 
-LaTeX Warning: Reference `fig:vix-daily' on page 61 undefined on input line 262
-8.
+LaTeX Warning: Reference `fig:vix-daily' on page 65 undefined on input line 271
+7.
 
 
-LaTeX Warning: Reference `fig:vstoxx-daily' on page 61 undefined on input line 
-2628.
+LaTeX Warning: Reference `fig:vstoxx-daily' on page 65 undefined on input line 
+2717.
 
 
-LaTeX Warning: Reference `tab:acf_sovereign' on page 61 undefined on input line
- 2690.
+LaTeX Warning: Reference `tab:acf_sovereign' on page 65 undefined on input line
+ 2779.
 
 Excluding 'comment' comment.
 
-[61
+[65
 
 ]
 
-[62]
+[66]
 Chapter 5.
 (./Thesis_Ruzhinskii.bbl
 
-[63
+[67
 
 ]
 
-[64
+[68
 
 ]
 
-[65]
+[69]
 ./Thesis_Ruzhinskii.bbl:152: Undefined control sequence.
 l.152 \newblock \url
                     {https://chatgpt.com/}.
 ? 
 
 
-[66])
+[70])
 
-[67]
+[71]
 
-[68
+[72
 
 ]
 
-[69] (./Thesis_Ruzhinskii.aux)
+[73] (./Thesis_Ruzhinskii.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
@@ -742,13 +764,13 @@ LaTeX Warning: There were undefined references.
 
  ) 
 Here is how much of TeX's memory you used:
- 3860 strings out of 473190
- 59270 string characters out of 5715800
- 454538 words of memory out of 5000000
- 27044 multiletter control sequences out of 15000+600000
+ 3872 strings out of 473190
+ 59592 string characters out of 5715800
+ 454848 words of memory out of 5000000
+ 27056 multiletter control sequences out of 15000+600000
  568967 words of font info for 73 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 66i,13n,67p,3056b,405s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 66i,13n,67p,3045b,405s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb
 ></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb>
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx8.pfb></
@@ -771,10 +793,10 @@ exmf-dist/fonts/type1/public/amsfonts/cm/cmti9.pfb></usr/local/texlive/2025/tex
 mf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive/2025/texm
 f-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive/2025/
 texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb>
-Output written on Thesis_Ruzhinskii.pdf (79 pages, 482161 bytes).
+Output written on Thesis_Ruzhinskii.pdf (83 pages, 487928 bytes).
 PDF statistics:
- 373 PDF objects out of 1000 (max. 8388607)
- 244 compressed objects within 3 object streams
+ 385 PDF objects out of 1000 (max. 8388607)
+ 252 compressed objects within 3 object streams
  0 named destinations out of 1000 (max. 500000)
  6 words of extra memory for PDF output out of 10000 (max. 10000000)
 

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.4.18)  5 OCT 2026 17:13
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.4.18)  12 OCT 2026 07:07
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -423,7 +423,7 @@ Underfull \vbox (badness 1281) has occurred while \output is active []
 [27]
 
 [28]
-Overfull \hbox (0.39308pt too wide) in paragraph at lines 557--558
+Overfull \hbox (0.39308pt too wide) in paragraph at lines 558--559
 []\OT1/cmr/m/n/10.95 The market-wide risk vari-ables pro-vide sub-stan-tially b
 et-ter tem-po-ral cov-er-age than the sovereign
  []
@@ -453,11 +453,11 @@ Excluding 'comment' comment.
 Chapter 4.
 
 LaTeX Warning: Reference `fig:yield-surface-finland' on page 39 undefined on in
-put line 1098.
+put line 1099.
 
 
 LaTeX Warning: Reference `fig:yield-surface-italy' on page 39 undefined on inpu
-t line 1098.
+t line 1099.
 
 
 
@@ -512,7 +512,7 @@ File: ../../Results/Plots/Zero_coupon_curves_latest_date.png Graphic file (type
  png)
 <use ../../Results/Plots/Zero_coupon_curves_latest_date.png>
 Package pdftex.def Info: ../../Results/Plots/Zero_coupon_curves_latest_date.png
-  used on input line 1604.
+  used on input line 1605.
 (pdftex.def)             Requested size: 469.75278pt x 272.34335pt.
 
 
@@ -522,7 +522,7 @@ Excluding 'comment' comment.
 File: ../../Results/Plots/VIX_daily.png Graphic file (type png)
 <use ../../Results/Plots/VIX_daily.png>
 Package pdftex.def Info: ../../Results/Plots/VIX_daily.png  used on input line 
-1644.
+1645.
 (pdftex.def)             Requested size: 469.7478pt x 199.30743pt.
 
 
@@ -534,7 +534,7 @@ Package pdftex.def Info: ../../Results/Plots/VIX_daily.png  used on input line
 File: ../../Results/Plots/VSTOXX_daily.png Graphic file (type png)
 <use ../../Results/Plots/VSTOXX_daily.png>
 Package pdftex.def Info: ../../Results/Plots/VSTOXX_daily.png  used on input li
-ne 1653.
+ne 1654.
 (pdftex.def)             Requested size: 469.7533pt x 198.92383pt.
 
 
@@ -547,7 +547,7 @@ File: ../../Results/Plots/Yield distributions/Yield_distributions_Finland.png G
 raphic file (type png)
 <use ../../Results/Plots/Yield distributions/Yield_distributions_Finland.png>
 Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
-tions_Finland.png  used on input line 1666.
+tions_Finland.png  used on input line 1667.
 (pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
 
 
@@ -562,7 +562,7 @@ File: ../../Results/Plots/Yield distributions/Yield_distributions_Germany.png G
 raphic file (type png)
 <use ../../Results/Plots/Yield distributions/Yield_distributions_Germany.png>
 Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
-tions_Germany.png  used on input line 1675.
+tions_Germany.png  used on input line 1676.
 (pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
 
 
@@ -573,7 +573,7 @@ File: ../../Results/Plots/Yield distributions/Yield_distributions_Ireland.png G
 raphic file (type png)
 <use ../../Results/Plots/Yield distributions/Yield_distributions_Ireland.png>
 Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
-tions_Ireland.png  used on input line 1684.
+tions_Ireland.png  used on input line 1685.
 (pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
 
 
@@ -584,7 +584,7 @@ File: ../../Results/Plots/Yield distributions/Yield_distributions_Italy.png Gra
 phic file (type png)
 <use ../../Results/Plots/Yield distributions/Yield_distributions_Italy.png>
 Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
-tions_Italy.png  used on input line 1693.
+tions_Italy.png  used on input line 1694.
 (pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
 
 
@@ -596,7 +596,7 @@ ng Graphic file (type png)
 <use ../../Results/Plots/Yield distributions/Yield_distributions_Netherlands.pn
 g>
 Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
-tions_Netherlands.png  used on input line 1702.
+tions_Netherlands.png  used on input line 1703.
 (pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
 
 
@@ -608,7 +608,7 @@ File: ../../Results/Plots/Yield distributions/Yield_distributions_Portugal.png
 Graphic file (type png)
 <use ../../Results/Plots/Yield distributions/Yield_distributions_Portugal.png>
 Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
-tions_Portugal.png  used on input line 1711.
+tions_Portugal.png  used on input line 1712.
 (pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
 
 
@@ -619,7 +619,7 @@ File: ../../Results/Plots/Yield distributions/Yield_distributions_Spain.png Gra
 phic file (type png)
 <use ../../Results/Plots/Yield distributions/Yield_distributions_Spain.png>
 Package pdftex.def Info: ../../Results/Plots/Yield distributions/Yield_distribu
-tions_Spain.png  used on input line 1720.
+tions_Spain.png  used on input line 1721.
 (pdftex.def)             Requested size: 468.92786pt x 507.33284pt.
 
 
@@ -662,7 +662,7 @@ exmf-dist/fonts/type1/public/amsfonts/cm/cmti8.pfb></usr/local/texlive/2025/tex
 mf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive/2025/texm
 f-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive/2025/
 texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb>
-Output written on ERP_Ruzhinskii.pdf (79 pages, 5473147 bytes).
+Output written on ERP_Ruzhinskii.pdf (79 pages, 5473151 bytes).
 PDF statistics:
  384 PDF objects out of 1000 (max. 8388607)
  239 compressed objects within 3 object streams
