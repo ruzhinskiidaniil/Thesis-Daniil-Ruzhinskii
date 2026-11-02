@@ -622,9 +622,11 @@ It is essential to elaborate further on the question why does the current resear
 
 \end{comment}
 
-The current research focuses on the sovereign curve modelling and forecasting for the several reasons. First, the major share of the reviewed literature focuses on the treasuries and the government curves. Second, the data availability and interpretation improves significantly in case of sovereigns, as in case of corporates this would impose additional difficulties with the dimensionality reduction (followed by the interpretation of the reduced dataset) and pricing information on the corporate securities. Based on the practice, the corporate bond price history is often more complex to obtain due to, for example, changes of the security identifiers caused by the re-opening, expiration/maturity or the default of the bonds. In other words, the composition of the corporate dataset would be a separate challenge. 
+The current research focuses on the sovereign curve modelling and forecasting for the several reasons. First, the major share of the reviewed literature focuses on the treasuries and the government curves. Second, the data availability and interpretation improves significantly in case of sovereigns, as in case of corporates this would impose additional difficulties with the dimensionality reduction (followed by the interpretation of the reduced dataset) and pricing information on the corporate securities. Based on the practice, the corporate bond price history is often more complex to obtain due to, for example, changes in identifiers caused by the re-opening, expiration/maturity or default of the bonds. In other words, the composition of the corporate dataset would be a separate challenge to solve. 
 
-The empirical literature spans many countries, but most repeatable ones are Mexico, Korea and Turkey from non EU geography \citet{longstaff:pan:pedersen:singleton:2011, pan:singleton:2008} and Greece, Portugal, Ireland, Italy, Spain and Belgium from EU \citep{ang:longstaff:2013}. To preserve the economical tractability of the results it is sensible to avoid the mismatch between the currencies and instead proceed with the European country dataset spanning the euro denominated bonds. The sovereign yield curve dataset consists of Bloomberg zero-coupon sovereign yield curves for Finland, Germany, Ireland, Italy, the Netherlands, Portugal, and Spain. For each country, the available maturity structure includes 3-month and 6-month yields, annual maturities from 1 to 10 years, and longer maturities of 15, 20, and 30 years. Table~\ref{tab:sovereign_maturities} summarizes the maturity coverage. The dataset is available 2000-01-01 to 2026-09-30 with daily frequency. 
+Data has been iterative re-extracted from Bloomberg Terminal with assistance of customer support team. Sovereign zero-coupon yield curve is identified with "GC...Z" ticker family, while being constructed by Bloomberg itself. The curves represent the spot zero rates derived from the curve stripping. The quotes provided are annualized and continuously compounded, denominated in percentage points. The produced curves follow ACT/365 day-count convention. 
+
+The empirical literature spans many countries, but most repeatable ones are Mexico, Korea and Turkey from non EU geography \citet{longstaff:pan:pedersen:singleton:2011, pan:singleton:2008} and Greece, Portugal, Ireland, Italy, Spain and Belgium from EU \citep{ang:longstaff:2013}. To preserve the economical tractability of the results it is sensible to avoid the mismatch between the currencies and instead proceed with European country dataset spanning euro denominated bonds. The resulting zero-coupon sovereign yield curve dataset composes selection with Finland, Germany, Ireland, Italy, the Netherlands, Portugal, and Spain. For each country, the available maturity structure includes 3-month and 6-month yields, annual maturities from 1 to 10 years, and longer maturities of 15, 20, and 30 years. Table~\ref{tab:sovereign_maturities} summarizes the maturity coverage. The dataset is available 2000-01-03 to 2026-10-30 with daily frequency. Although sovereign yield curve data for Greece were available from Bloomberg, Greece was excluded from the final sample for the reasons of shorter time period coverage and notable outliers.
 
 \begin{table}[htbp]
 \centering
@@ -645,54 +647,80 @@ Spain       & 3M, 6M, 1Y-10Y, 15Y, 20Y, 30Y \\
 \end{tabular}
 \end{table}
 
-Although sovereign yield curve data for Greece were available from Bloomberg, Greece was excluded from the final sample for several reasons. First, complete maturity coverage of the Greek zero-coupon sovereign yield curve is available only from 2014 onwards. As a result, approximately 15.55\% of the observations are missing for the Greek curve, whereas substantially longer time series are available for the remaining sample countries. Restricting the entire dataset to the shorter Greek sample would therefore require discarding a considerable portion of otherwise available observations. Second, the Greek zero-coupon yield data contain several extreme observations, particularly at the short and long ends of the curve, as shown in Table~\ref{tab:greece_curve_quality}. This could materially affect model estimation and distort comparisons with other sovereign curves. Finally, the available sovereign CDS series for Greece also contains a substantial amount of missing data, with sufficiently consistent coverage becoming available only around 2018. 
-
-\begin{table}[htbp]
-\centering
-\caption{Maximum observed yields for the Greek zero-coupon sovereign curve}
-\label{tab:greece_curve_quality}
-
-\begin{tabular}{lccc}
-\hline
-\textbf{Ticker} &
-\textbf{Maturity} &
-\textbf{Maximum yield (\%)} &
-\textbf{Date of maximum} \\
-\hline
-
-I15603M Index & 3M  & 1143.119 & 2012-03-09 \\
-I15606M Index & 6M  & 4108.175 & 2012-03-09 \\
-I15601Y Index & 1Y  & 451.015  & 2012-03-07 \\
-I15602Y Index & 2Y  & 105.189  & 2012-03-09 \\
-I15603Y Index & 3Y  & 56.430   & 2012-03-09 \\
-I15604Y Index & 4Y  & 37.500   & 2012-03-08 \\
-I15605Y Index & 5Y  & 29.920   & 2012-03-08 \\
-I15607Y Index & 7Y  & 30.648   & 2012-05-31 \\
-I15608Y Index & 8Y  & 46.959   & 2012-05-31 \\
-I15609Y Index & 9Y  & 106.162  & 2012-06-05 \\
-I15610Y Index & 10Y & 111.930  & 2012-08-07 \\
-I15615Y Index & 15Y & 111.930  & 2012-08-07 \\
-I15620Y Index & 20Y & 106.162  & 2012-06-05 \\
-I15630Y Index & 30Y & 106.162  & 2012-06-05 \\
-
-\hline
-\end{tabular}
-\end{table}
 
 \subsection{Credit Risk and Market Volatility variables}
-For the sovereign credit risk and market instability proxies there can a long list of candidates. However, the choices for the current study are based on the empirical literature. The sovereign CDS spreads provide the direct measure of the state credit risk comparing to the sovereign spreads due to the variety of other macro factors determining the latter one, which may blur the credit risk component \citep{ang:longstaff:2013}. However, \citep{krishnamurthy:nagel:vissingjorgensen:2018} argue that CDS is not the direct proxy of the default risk of the sovereign state, due to the several reasons. First, CDS might not even trigger in case the default like event occurs, such as debt restructuring or denomination. Second, the history of ECB mitigations during 2010-2013 crisis indicates that investors would be relieved in case the bank would guarantee the repurchase of the defaultable bond which would artificially lower the CDS rates while the real default risk situation would not change. However, these two reasons are purely economical while the goal of this current study is to measure the investors' perception on the sovereign credit risk and if such premium explains well the yield curve state. This is another argument supporting the difference of the proposed study to the already conducted empirical literature. Based on that, the sovereign daily CDS spreads pricing data for the sample countries were extracted from Bloomberg with the benchmark maturity 5Y. The coverage, however, is available tarting from the end of 2012. 
+For the current study, sovereign credit risk and market instability proxies are chosen based on the reviewed empirical literature. First, let us present the rationale for selection of sovereign credit risk proxy. The sovereign CDS spreads provide the direct measure of the state credit risk comparing to the sovereign spreads due to the variety of other macro factors determining the latter one, which may blur the credit risk component \citep{ang:longstaff:2013}. However, \citep{krishnamurthy:nagel:vissingjorgensen:2018} argue that CDS is not the direct proxy of the default risk of the sovereign state, due to the several reasons. First, CDS might not even trigger in case the default like event occurs, such as debt restructuring or denomination. Second, the history of ECB mitigations during 2010-2013 crisis indicates that investors would be relieved in case the bank would guarantee the repurchase of the defaultable bond which would artificially lower the CDS rates while the real default risk situation would not change. However, these two reasons are purely economical while the goal of this current study is to measure the investors' perception on the sovereign credit risk and if CDS premium contains additional information to predict the yield curve state. 
 
-In addition, several sources refer to the vulnerability of the sovereign debt market during post 2008-crisis period \citep{ang:longstaff:2013, buraschi:whelan:2016}. In fact, the Euro sovereign bond crisis was called to be the systemic shock happening across the euro state due to the shared vulnerability of the state as a unite mechanism \citep{ang:longstaff:2013}. Ang \& Longstaff  provide the detailed motivation why the US and Europe are considered economically similar and why the state-like economic composition may have the contagious effect in case of the systematic credit shock. This can motivate the application of iTraxx CDS index as a market-wide credit risk activity proxy for the Europe, as for example is used by \citet{ang:longstaff:2013}. For this purpose, three five-year Markit iTraxx CDS indices were obtained from Bloomberg. The \texttt{ITRX EUR CDSI GEN 5Y Corp} series represents the broad iTraxx  Europe index, comprising investment-grade European corporate entities. The \texttt{ITRX XOVER CDSI GEN 5Y Corp} series represents the iTraxx Europe Crossover index, which consists of liquid sub-investment-grade European corporate entities. Finally, the \texttt{SNRFIN CDSI GEN 5Y Corp} series represents the senior financial segment of the iTraxx universe and captures CDS spreads of investment-grade European financial institutions. Daily observations are available from September 2011 onward. For each index, Bloomberg provides the last price as well as bid and ask quotations. 
+Alternatively, other sources of the credit instability in the country can be used. Several sources refer to the vulnerability of the sovereign debt market during post 2008-crisis period \citep{ang:longstaff:2013, buraschi:whelan:2016}. In fact, the Euro sovereign bond crisis was called to be the systemic shock happening across the euro state due to the shared vulnerability as a unite mechanism \citep{ang:longstaff:2013}. Ang \& Longstaff  provide the detailed motivation why the US and Europe are considered economically similar and why the state-like economic composition may have the contagious effect in case of the systematic credit shock. This can motivate the application of iTraxx CDS index as a market-wide credit risk activity proxy for Europe. However, daily observations are available from September 2011 onward which would structurally limit the estimation window for the current research. Hence, due to the short time period coverage of corporate iTraxx indices, sovereign CDS contracts are favoured instead.
 
-Regarding the market instability proxy, the empirical literature widely uses VIX/VOX volatility indices sometimes to benchmark even the worldwide market uncertainty and turbulences \citep{pan:singleton:2008, longstaff:pan:pedersen:singleton:2011, moench:soofi:siavash:2022, ang:longstaff:2013}. In addition, VSTOXX volatility index is used as an alternative proxy for Europe \citep{jeanneret:2015}. Both VIX and VSTOXX data were extracted from Bloomberg with the closing daily prices starting from the year of 2000. 
+First, let's discuss the data availability for the sovereign credit proxy. Time series for of CDS spread (measured in bps) for EUR and USD denominated sovereign five-year contracts were obtained for each country in scope. However, as in case of corporate CDS, coverage does not span full sovereign yield curve window. Despite the examination of other curve maturity nodes for EUR-denominated CDS contracts sufficiently consistent coverage was available only for the five-year benchmark maturity. The EUR-denominated five-year CDS series begin on 2012-12-19. Moreover, Italian EUR CDS series begins only on 2018-08-30, making it unsuitable for constructing a consistent longer cross-country panel. Consequently, relying exclusively on EUR-denominated CDS contracts would restrict the common estimation period to the post-2012 sample and reduce the time-series dimension of the analysis considerably. To mitigate this loss of observations, five-year sovereign CDS series quoted in USD were extracted as alternative measures of sovereign credit risk. The individual USD series begin between 2003-03 and 2008-09. A complete cross-country panel for all seven available countries can be constructed from 2008-09-05 onwards. 
 
-\subsubsection{Data availability}
-The availability of sovereign credit-risk data imposes a more substantial limitation. Bloomberg sovereign CDS data were examined across the maturity structure, but sufficiently consistent coverage was available only for the five-year benchmark maturity. The EUR-denominated five-year CDS series begin on 2012-12-19. Moreover, the Italian EUR CDS series begins only on 2018-08-30, making it unsuitable for constructing a consistent longer cross-country panel. Greece was earlier excluded from the analysis sample. Consequently, relying exclusively on EUR-denominated CDS contracts would restrict the common estimation period to the post-2012 sample and reduce the time-series dimension of the analysis considerably. To mitigate this loss of observations, five-year sovereign CDS series quoted in USD were extracted as alternative measures of sovereign credit risk. The individual USD series begin between 2003-03 and 2008-09. A complete cross-country panel for all seven available countries can be constructed from 2008-09-05 onwards. Relative to the EUR CDS starting date, the USD series extend the common sample by 1118 trading-day observations, or approximately 4.3 years, covering the additional period from 5 September 2008 to 18 December 2012. Bloomberg automatically converts the extracted USD-quoted series into EUR terms. The use of USD-traded CDS contracts improves the temporal coverage and permits the construction of a substantially fuller credit-risk regressor. However, it may also introduce measurement differences relative to EUR-traded contracts. These differences may arise from contract currency, market liquidity, investor composition, and currency-specific pricing conditions that are not necessarily eliminated by Bloomberg's currency conversion. 
+Now, given the data in our disposal, there are two alternative ways to construct time series sample for sovereign CDS: either use USD-denominated contracts to fill the missing time series gaps in the beginning (accommodating for approximately 1100 added daily observations per country) or use solely USD-denominated time series. According to Bloomberg Support, CDS contracts denominated in different currencies are not necessarily directly interchangeable, as their quoted spreads may differ due to currency-related pricing effects, liquidity conditions, and differences in market-data contributors. Bloomberg Support further noted that historical CDS coverage and reliability can depend on the selected pricing source, with certain contributed or proxy-based series exhibiting sparse observations or artificially constant values. To avoid the potential distortion caused by aforementioned factors, the USD-only time series is selected for the analysis. Table below summarizes the ticker and coverage information for the obtained sovereign CDS data. The quote CBIL signifies London intraday pricing quotation. 
 
-The market-wide risk variables provide substantially better temporal coverage than the sovereign CDS series. VSTOXX is available over the full sovereign yield curve sample from 2020-01-03 to 2026-09-30. Neither source series contains internal missing observations. Nevertheless, differences between the trading calendars produce 169 unmatched yield curve dates for VSTOXX and 219 within-sample unmatched dates for VIX. Constructing the final estimation sample will therefore require harmonising the trading-day indices with the government curve time series. This may involve removing non-common dates or carrying the most recently observed index value forward over market-calendar gaps. 
+Regarding the market instability proxy, the empirical literature widely uses VIX/VOX volatility indices sometimes to benchmark market uncertainty and turbulences, sometimes even global instabilities \citep{pan:singleton:2008, longstaff:pan:pedersen:singleton:2011, moench:soofi:siavash:2022, ang:longstaff:2013}. In addition, VSTOXX volatility index is used as an alternative proxy for Europe \citep{jeanneret:2015}. Both VIX and VSTOXX data were extracted from Bloomberg with the closing daily prices starting from the year of 2000. As current research focuses exclusively on European sovereign yield curve modelling, VSTOXX is favoured to VIX. 
+
+\begin{comment}
+
+In particular, the difference between USD- and EUR-denominated CDS spreads may contain a sovereign quanto component reflecting the interaction between sovereign default risk and exchange-rate risk \citep{augustin:chernov:song:2020}. Therefore, the USD-denominated spread is interpreted as a market-based measure of sovereign credit-risk conditions rather than a currency-neutral measure of default risk.
+
+\end{comment}
+
+\subsubsection{Short Rate Proxy}
 
 
-\subsubsection{Data manipulations}
+\begin{comment}
+\Paragraph{Motivation for selection}
+**Add the reason why it is a good proxy**. 
+
+Market-specific risk. Whether unsecured overnight borrowing costs adequately represent the short end of Finnish sovereign yields
+\end{comment}
+
+In the reference framework by \citet{ang:piazzesi:2003}, the observed annualized, continuously compounded one-month Treasury yield is used in the short-rate regression. The estimated short-rate coefficients, $\delta_0$ and $\delta_{11}$, are subsequently scaled by a factor of $1/12$ to express them in monthly units, consistent with the model's one-month pricing period. Equivalently, this adjustment could be performed on the observed short-rate series before OLS estimation, yielding the same estimated coefficients in monthly units.
+
+The selected short-rate proxy for the current research is provisionally constructed from the historical EONIA and €STR benchmark series. In Bloomberg terminal, both are quoted as annualized overnight interest rates using simple interest and the ACT/360 day-count convention, rather than as continuously compounded rates. To preserve consistency with the discrete-time affine term-structure framework of \citet{ang:piazzesi:2003}, the observed benchmark must be converted into a continuously compounded rate expressed over one model period.
+
+Under the proposed convention of 260 standardized business-day periods per year, the transformation is
+
+\[
+r_t^{model}
+=
+\frac{365}{260}
+\ln\left(1+\frac{R_t}{360}\right),
+\]
+
+where \(R_t\) denotes the annualized benchmark rate expressed in decimal units. This transformation first converts the simple ACT/360 overnight quotation into an annualized continuously compounded equivalent using an ACT/365 basis, and subsequently expresses it over one standardized model period, which is one business day. 
+
+\Paragraph{Historical publication conventions and rate availability.} An important consideration is the timing of the short-rate observations, since the one-period short rate enters the discount factor \(p_t^1=e^{-r_t}\). The rate used for pricing must therefore be consistent with the information available at the specified valuation time.
+
+Before October 2019, EONIA represented the volume-weighted average of eligible unsecured overnight interbank lending transactions executed during the reference business day. The fixing was published on the evening of the same day, at approximately 19:00 CET. In contrast, €STR reflects unsecured overnight wholesale borrowing transactions by euro-area banks. Its publication takes place at 08:00 CET on the following TARGET business day, allowing the underlying transactions to be reported and validated by the ECB.
+
+Following the benchmark reform implemented on 2 October 2019, EONIA was calculated as €STR plus a fixed spread of 8.5 basis points. Consequently, its publication also moved to the following TARGET business day, at approximately 09:15 CET. EONIA was subsequently discontinued in January 2022. The construction of a consistent historical EONIA–€STR series therefore requires consideration of both the methodological transition and the difference between the benchmarks' underlying markets.
+
+\Paragraph{Transition from EONIA to ESTR - implications} 
+he relation EONIA = €STR + 8.5 bps applies to the reformed EONIA methodology, not automatically to original EONIA before October 2019.
+
+\Paragraph{Bloomberg historical data indexing} According to Bloomberg Support, historical observations retrieved through `PX_LAST`, including the Excel `BDH` function, are indexed by the benchmark's effective or reference date rather than its publication timestamp. For example, the €STR fixing calculated from Monday's transactions is published on Tuesday morning but appears under Monday's date in the Bloomberg historical time series. Thus, the observation date identifies the period represented by the fixing, not necessarily the date on which the information became available to market participants.
+
+\Paragraph{Implications for time-series alignment} Assuming a market valuation cutoff of approximately 17:30 CET the latest, neither the original EONIA fixing nor the €STR fixing for business day \(t\) would have been publicly available at the valuation time on that same day. Original EONIA was published at approximately 19:00 CET on day \(t\), while €STR and reformed EONIA were published on the following TARGET business day.
+
+Therefore, despite the differences in publication schedules, both benchmarks require an adjustment when constructing the information set available at the 17:30 valuation cutoff. Since Bloomberg indexes historical observations by reference date, a practical approach is to shift the benchmark fixing values forward by one eligible business observation, while preserving the original reference dates in the raw dataset.
+
+For example, the short-rate information available at the close of Monday would ordinarily be the fixing referring to the preceding business day. This alignment prevents the use of benchmark observations that had not yet been published at the assumed valuation time.
+
+However, the shifted series represents the latest publicly available overnight fixing, which is not necessarily identical to the contemporaneous one-period risk-free discount rate. The suitability of this approximation for the affine pricing framework remains a separate methodological consideration.
+
+\begin{comment}
+\Paragraph{Weekend and holiday accrual — to be added.}
+
+
+\Paragraph{Historical splice - how two series will be combined}
+Whether both series have gaps, exceptional observations or revised fixings
+\end{comment}
+
+
+\subsubsection{Data manipulations and time series alignment}
+
+The market-wide risk variables provide substantially better temporal coverage than the sovereign CDS series. VSTOXX is available over the full sovereign yield curve sample from 2020-01-03 to 2026-10-30. Neither source series contains internal missing observations. Nevertheless, differences between the trading calendars produce 169 unmatched yield curve dates for VSTOXX and 219 within-sample unmatched dates for VIX. Constructing the final estimation sample will therefore require harmonising the trading-day indices with the government curve time series. This may involve removing non-common dates or carrying the most recently observed index value forward over market-calendar gaps. 
 
 \begin{itemize}Sovereign yields
 \item Joined the two historical exports into one time series and sorted the dates.
@@ -719,7 +747,7 @@ The market-wide risk variables provide substantially better temporal coverage th
 \end{itemize}
 
 
-\subsubsection{Descrptives}
+\subsubsection{Descriptives}
 
 \begin{table}[htbp]
 \centering
@@ -846,6 +874,9 @@ the two-step procedure is substantially simpler to implement and reduces
 the computational and numerical burden of the estimation.
 
 \end{comment}
+
+\paragraph{One model period}
+
 
 \subsection{State vector and factor dynamics}
 
@@ -2392,7 +2423,9 @@ For the second-stage estimation,
 \end{gathered}
 \]
 
-\paragraph{Yield curve fitting.}
+\Paragraph{Selection of Yields for inversion of latent factors}
+
+\paragraph{Yield curve fitting}
 
 At this stage, the estimation procedure has produced all components required to reconstruct the model-implied yield curve. From the first stage, the observable-factor dynamics $\widehat{\rho}_1,\ldots,\widehat{\rho}_5$ and $\widehat{\Omega}$, together with the observable short-rate coefficients $\widehat{\delta}_0$ and $\widehat{\delta}_{11}$, have been estimated and fixed. From the second-stage maximum-likelihood estimation, the latent transition matrix $\widehat{\rho}$, the latent short-rate loading $\widehat{\delta}_{12}$, and the market-price-of-risk parameters $\widehat{\lambda}_0$ and $\widehat{\lambda}_1$ have been obtained, together with the corresponding inferred latent factor vector $\widehat{X}_t^u$.
 
