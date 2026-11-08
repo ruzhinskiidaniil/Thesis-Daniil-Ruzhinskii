@@ -1,0 +1,2844 @@
+% created by Agnieszka Jach, Helsinki, 2020
+
+\documentclass[11pt,leqno]{book}
+
+\usepackage{amsmath,amssymb,amsfonts} % Typical maths resource packages
+\usepackage{graphicx}                 % Packages to allow inclusion of graphics
+\usepackage{color}                    % For creating coloured text and background
+\usepackage{array}%for flexible tables
+\usepackage{natbib}%referencing styles
+\usepackage{comment} %commenting and note keeping
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{pdflscape}
+
+\usepackage{rotating}
+\usepackage{tabularx}
+
+
+%\hbadness=10000
+%\vbadness=10000
+%\hfuzz=1pt
+
+\graphicspath{
+    {../../Results/Plots/}
+    {../../Results/Plots/Yield distributions/}
+    {figures/main/}
+    {figures/appendix/yield_curves/}
+    {figures/appendix/yield-timeseries/}
+    {figures/appendix/acf/}
+    {figures/appendix/cds/}
+    {figures/appendix/volatility/}
+    {figures/appendix/diagnostics/}
+}
+
+\pagestyle{plain}%to suppress page headings
+
+\setlength{\textwidth}{6.5in} \setlength{\textheight}{9in}
+\setlength{\evensidemargin}{12pt} \setlength{\oddsidemargin}{0in}
+\setlength{\topmargin}{0in}
+\renewcommand{\baselinestretch}{1.5}%spacing
+\setlength{\headheight}{0in} \setlength{\headsep}{0in}
+
+
+\begin{document}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%title page
+\begin{titlepage}
+
+\begin{flushright}
+\includegraphics[width=0.2\textwidth]{hanken_logo_rgb.jpg}
+\end{flushright}
+
+\centering
+
+\vspace*{1in}
+
+{\LARGE Does the inclusion of credit risk and market uncertainty contain additional information to forecast the sovereign yield curve?}
+
+\vspace*{1in}
+
+{\Large Daniil Ruzhiskii}
+
+\vspace*{3.5in}
+
+Department of Finance
+
+Hanken School of Economics
+
+Helsinki
+
+2026
+\end{titlepage}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%page i, English abstract
+\begin{table}[h]
+\noindent
+{\Large HANKEN SCHOOL OF ECONOMICS}\\
+\vspace{0.5cm}
+
+\begin{tabular}{ | p{9cm} | p{4.55cm}| } 
+\hline
+{\bf Department of ... } & {\bf Type of work: Thesis}\\
+\hline
+{\bf Author: ...} & {\bf Date: ...}\\
+\end{tabular}
+%%%
+\begin{tabular}{ | p{14cm}| } 
+\hline
+{\bf Title: Text Text Text Text Text Text Text Text Text}\\
+\hline
+{\bf Abstract:} \\
+Text Text Text Text Text Text Text Text Text  
+
+ 
+\\
+\hline
+{\bf Keywords: word1, word2, word3}\\
+\hline
+\end{tabular}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%page ii, Swedish abstract
+\begin{table}[h]
+\noindent
+{\Large SVENSKA HANDELSH\"{O}GSKOLAN}\\
+\vspace{0.5cm}
+
+\begin{tabular}{ | p{9cm} | p{4.55cm}| } 
+\hline
+{\bf Institution: ...} & {\bf Arbetets art: ...}\\
+\hline
+{\bf F\"{o}rfattare och studerandenummer: ...} & {\bf Datum: ...}\\
+\end{tabular}
+%%%
+\begin{tabular}{ | p{14cm}| } 
+\hline
+{\bf Avhandlingens rubrik: Text Text Text Text Text Text Text Text Text}\\
+\hline
+{\bf Sammandrag::} \\
+Text Text Text Text Text Text Text Text Text  
+
+\\
+\hline
+{\bf Nyckelord: ord1, ord2, ord3}\\
+\hline
+\end{tabular}
+\end{table}
+
+\section{AI Usage Log}
+
+The AI tool used to assist the research is ChatGPT. The default, latest available models are used in light of the rapid development of the technology. The project functionality is used together with memory points to maintain continuity throughout the research process.
+
+In relation to the thesis, AI is used to disentangle complex meanings in research articles, assist with technical code writing for data analysis, polish formatting, and assist with LaTeX document formatting and reference management. Moreover, AI  has been used to suggest alternative Google Scholar search queries in order to identify relevant literature. AI is also used to assist with the extraction of Bloomberg data  by navigating the technical syntax and functions of the Bloomberg Terminal.
+
+The thesis project initially approached the empirical credit-risk literature in June 2026, but the focus was subsequently shifted towards Financial Risk Management  applications in the field of fixed income. ChatGPT was used to narrow down the  relevant sub-fields, which eventually led to a focus on yield curve modelling, interest-rate derivative pricing, and yield curve calibration. Following a chain of  empirical research articles, this process led to the book  \textit{Yield Curve Modelling and Forecasting: The Dynamic Nelson-Siegel Approach} by Francis X. Diebold and Glenn D. Rudebusch \citep{diebold:rudebusch:2013}, which I studied with the assistance of ChatGPT throughout the summer.
+
+Regarding the study of other literature, some papers have required additional elaboration and translation into plain English because of the complexity of the academic and technical language used. Examples include \citet{costain:nuno:thomas:2025}, \citet{krishnamurthy:nagel:vissingjorgensen:2018}, and \citet{froot:1989}, among others. The writer first disentangles the concepts raised in the academic literature and provides their understanding for the AI critical review to assess the gaps in interpretations and avoid misconceptions translating into manuscript. 
+
+Finally, the empirical model setup is recursively drafted and re-developed with AI to leverage features the referenced methodologies. Such AI assistance is necessary to ensure the consistence of the mathematical derivations. The approach is however driven by the author's interpretation of the existing methods. The mathematical formulations are produced by AI under the author's supervision.
+
+This section is being continuously updated as additional AI use cases are introduced during the research process \citep{openai:chatgpt:2026}.
+
+None of the literature searching with AI have been done. All the research and constructing the logical chain of the research development throughout the years is done independently by the author. 
+
+\pagenumbering{roman}%Roman numerals before Chapter 1
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%Contents (including bibliography and appendices)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%, list of tables, list of figures
+\tableofcontents
+\listoftables
+\listoffigures
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Introduction}\label{ch:intro}
+\pagenumbering{arabic}%Arabic numerals from Chapter 1 onwards
+%\setcounter{page}{1}%re-set the page counter
+
+The topic of the yield curve modelling is particularly important for the fixed income investment and interest rate derivatives trading \citep[~Preface]{diebold:rudebusch:2013}. The price of the plain vanilla bond is based on the discounting of the future cash flows which is normally determined by the gross rate of return the asset earns or, in other words, the yield to maturity. If one has that yield at their disposal, it is possible to construct the fair price of the asset. However, there is a secondary challenge rooting from the same nature of the bond price. As it is in mathematical connection with the cash flows the bond earns during its duration, the price of this cash flows will directly depend on the market yield, which is not constant. 
+
+Before one dives deeper into the yield curve modelling, one needs to determine if such methods are actually required. The Expectation theory states that the longer end of the curve can be well approximated by the expectation of the future short yields, plus some premium \citep[chap.~19.2,]{cochrane:2005}. However, the investment into the long-end bond exposes the investor to the uncertainty about the future rates (not being constant) which requires the compensation for bearing such risk. Hence the term premium exists. However, several research concluded that term premium is not constant over time \citep{froot:1989, campbell:shiller:1991} and that expectation hypothesis does not hold universally.
+
+Another problem is that the desired zero-coupon curve which is used for the cash flow pricing is not observable. Quite often there is a scarcity on the instruments with no coupons which complicates the challenge. So, at the first place, one needs to construct the curve from the observable instruments and fill-in the gap of the missing maturities. To name some of the statistical methods, bootstrapping or interpolation come first to one's mind. More sophisticated methods are present, too, To name some of the most notable models, Nelson Siegel or Svensson extension are widely used by practitioners, for example NS model extension is benchmarked by the ECB. The core purpose remains similar - fit the yield curve and preserve the empirically sensible interpretation of its features. However, they do not consider what will the yield curve be tomorrow, which is the challenge that forecasting models solve.
+
+The Nelson-Siegel model mentioned earlier proved to be the parsimonious, simple and transparent model which fits the entire yield curve using just three latent factors. The rationale behind is that the term structure is interdependent, meaning the certain maturities co-move together which essentially means that there is no need to model every single maturity separately. This significantly reduces the computational burden and preserves the simplicity of the model. The forecasting version of the model which was introduced by \citet{diebold:li:2006} (Dynamic Nelson Siegel) aims to produce the yield curve forecast based on the historical time series of the yields and derived latent variables (which are essentially the yield curve itself). On the other hand, there is another method motivated by the financial rationale. While statistical models are famous for its ability to fit well empirically, they do not take into consideration the financial pricing theory, which breaks the assumptions of the fair pricing of cash flows, resulting in the yields not consistent with reality. To be precise, the no-arbitrage conditions are not taken into consideration, which limits the model's interpretation for consistent financial pricing.
+
+Instead, another class of models was classified as affine term structure models \citep{duffie:kan:1996}, which puts at the forefront the financial pricing consistency. The logic is fairly straightforward, instead of starting from the yields themselves, model the future short rate first (which we recall can be non-constant) and then derive the fair price of the bond which delivers the yield figure. Financially the approach allows to accommodate for no-arbitrage pricing. However, as one may expect, what should work in theory not always will work in practice. The classical affine class of the models is struggling with forecasting \citep{duffee:2002}. It has not proved to be outstanding or even at par with the statistical models. Hence, there was a need to take the best features of both worlds and yet preserve the goodness of fit and financial pricing fundamentals. 
+
+To summarize what have been said, the modern yield curve modelling practices require both plausible fit of the model on empirical data as well as integration of the financial pricing mechanics \citep{rebonato:2016}. The empirical literature suggests that while the pure statistical models are well-fitted to the real data, there is an inevitable aspect of making sensical conclusions applicable to the financial investment world \citep{rebonato:2016, diebold:rudebusch:2013}. In addition, \citet[p.~405]{duffee:2002} mentions: "Although forecasting future yields is important in its own right, a model that is consistent with finance theory and produces accurate forecasts can make a deeper contribution to finance".
+
+Another meaningful question in the yield curve modelling is to decompose and identify the certain risks which investors require the compensation for, while holding the bond of the particular maturity. What are the reasons why investors require the compensation for the certain maturities? The latent factors (i.e., the yield curve itself) is proven to be the valid vector of the factors explaining the variation in its movements. However, this misses the point of the additional bond risk premium as it shown on the example of affine models \citep{duffee:2002}. As it is known empirically, the expectation hypothesis does not hold universally, which additionally motivates for the inclusion of premiums in the composition of the yield curve.
+
+Some approaches considered the extension of the affine term structure model with the macro-factors. For example, \citet{ang:piazzesi:2003} model the short rate with the vector of both latent variables and the macro variables. Notably, the resulting model was able to explain up to 85\% of the yield curve forecast variance. The macro-finance term structure models are quite frequently met if one researches the yield curve modelling. However, they do not consider the financial risk component which is essential in the asset pricing. 
+
+In contrast to macro drivers, treasuries are market traded securities, hence, market forces may as well contribute to their pricing. One may ponder, which exactly forces are embedded in the pricing of treasuries? \citet{rebonato:2016} underlines the importance of understanding of expected future yields, risk premium and convexity adjustment approximation (among other things) for the yield curve modelling and forecasting. However, in order to model the premium for holding risky bonds, one needs to identify one it first. Surprisingly, there is not much empirical evidence which corroborates the efficiency for financial market drivers aiding in modelling and forecasting of the yield curve. 
+
+Beyond macroeconomic expectations, government bond yields may also reflect broader financial-market conditions. Periods of elevated credit-market stress can coincide with changes in investors' willingness to bear risk \citep{ang:longstaff:2013}. It may affect the compensation investors require for holding duration risk even if sovereign bond carries minor share of the default risk. However, empirical evidence shown that sometimes government bonds are not that risk-free \citet{costain:nuno:thomas:2025}. The empirical literature repeatedly mentions several notable risk proxies. Credit spreads and CDS-based measures can be interpreted as indicators of conditions in the sovereign credit market, while the VIX captures market-implied equity volatility and is commonly associated with periods of elevated uncertainty and risk aversion \citet{pan:singleton:2008, longstaff:pan:pedersen:singleton:2011}. 
+
+For the high-rated sovereigns the motivation for risk compensation might not necessarily stem from high probability of default event, despite some states are more prone to that \citep{krishnamurthy:nagel:vissingjorgensen:2018}. The question is, whether the market wide uncertainty and distress may reflect in the investors' risk compensation requirement in treasures among other asset classes. This motivates the examination whether the credit and market instability channels contain additional information to explain the dynamics of the government curve. 
+
+\section{Purpose}
+
+In light of the motivation discussed above, the purpose of this study is to examine the forecasting power of an affine term structure model of the yield curve using both a vector of latent state variables (level, slope, and curvature) and additional financial market proxies, such as credit risk and market instability factors. The study focuses on the following research question in the context of the sovereign yield curve.
+
+\begin{center}
+\textit{Does the inclusion of credit risk and market volatility factors, in addition to latent state variables, improve the forecasting power of the  proposed model?}
+\end{center}
+
+\section{Contribution}
+
+The empirical literature of the yield curve modelling spans more than two decades and the macro-finance term structure models are the most favourite among the scholars based on the literature reviewed. In the light of scarce empirical literature on yield curve modelling with aid of credit risk and market uncertainty proxies, the research contributes the evidence on the explanatory and forecasting power of the affine term structure model including the conventional latent state variables as well as the aforementioned financial risk factors. The empirical rationale for including the alternative to macro-state variables is discussed in Section 2. 
+
+\begin{comment}
+In general, the sovereign credit risk decompositionIt was found to be associated with the global macro conditions  \citept{longstaff:pan:pedersen:singleton:2011}.  \textbf{Placeholder: Write the rationale that traditionally sovereigns were considered as safe heaven investment during instability}. Given the latest turbulences in the world economics, the sovereign markets might not be as risk-free as they used to be. Hence there is a proposition if the credit risk and market distress measures are able to explain the sovereign yield curve as well as the macro-finance affine term structure models.
+
+\end{comment}
+
+\section{Limitations}
+
+The current study aims to examine whether sovereign credit risk and market instability, proxied by sovereign CDS spreads and VSTOXX market volatility index respectively, contain incremental information that improves the out of sample forecasts of government yield curve. However, the current empirical framework does not provide a structural decomposition of sovereign credit risk compensation. For example, the affine bond pricing specification does not explicitly incorporate the default probabilities, expected recovery cash flows or any additional pricing channels through which credit risk component priced by investors in sovereign CDS spreads would be isolated. Hence, the empirical interpretation of the results is explicitly restricted to assessing whether the selected proxy contains incremental predictive information for the yield curve dynamics, rather than measuring a distinct sovereign credit risk premium.
+
+In addition, the current specification restricts interactions between the observed financial and latent factors within the affine framework. The state transition matrix and innovation covariance structure in state vector transition equation, as well as market price of risk specification are constructed such that the observed financial and unobserved latent factor blocks remain dynamically independent -- with zero cross-block interactions. These assumptions exclude contemporaneous shock correlation and direct cross-block dynamic transmission that may be present in the data. Interpreting, the model neither allows current financial conditions to directly predict the latent yield curve factors, nor, under market price of risk specification, allows them to directly affect the compensation for the latent factor shocks. Nevertheless, current financial conditions may contribute to yield dynamics through the observable factor block itself. More flexible affine specifications allowing non-zero cross-block transition coefficients, cross-block risk price effects, and richer covariance structures therefore represent a natural extension for future research.
+
+The study is also subject to data limitations. The explanatory variable series require date alignment with the trading dates of sovereign yield curves, while the sovereign CDS panel must be constructed by combining EUR and Bloomberg-converted USD five-year CDS series covering different periods. Although this extends the complete CDS sample by 1118 trading days to September 2008, combining contracts traded in different currencies may introduce measurement inconsistencies and potentially affect comparability across the combined series.
+
+\paragraph{Structure}
+The thesis is organized as follows. Chapter \ref{ch:theory} presents the theory and prior research. It begins with the expectations hypothesis and examines whether specific yield curve models are required if the expectations hypothesis holds. The discussion then turns to the available statistical yield curve modelling approaches and their limitations from a financial perspective. This provides the motivation for shifting the literature review towards finance-driven models, particularly affine term structure models, together with their economic rationale and subsequent extensions. Finally, the thoretical and empirical review finishes with the examination of the other factors potentially impacting the yield curve, which are non-macro factors widely discussed in the literature. Chapter \ref{ch:method} presents the methodology planned for the research, including the data selection and the motivation for the chosen empirical approach. Chapter \ref{ch:results} presents and discusses the empirical results, while Chapter \ref{ch:concl} concludes the thesis by summarizing the main findings of the research.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Theory and prior research}\label{ch:theory}
+
+\section{Bond Prices and Interest Rates}
+
+This section aims to introduce the formulation of mathematical relationship between the bond price and yields to showcase that both objects are interrelated.
+
+The yield curve is specifically an interesting object in fixed income asset pricing, specifically for bonds and derivatives, but it does not limit to financial object and expands to macro-rationale, too. To be precise, yield curve is the direct projection of the bond prices, which means that once one gets either in their possession the bond prices or the yield curve, one can price the cash flows which is a necessary step in pricing of financial contracts \citep{cochrane:2005}. Hence, it is natural to start with the object of zero-coupon bond. 
+
+Let \(P(t,T)\) denote the price at time \(t\) of a zero-coupon bond that pays one unit of currency at maturity \(T\). Thus,  \(P(t,T)\) represents the present value at time \(t\) of receiving one unit 
+at time \(T\). For positive interest rates, the value of this future payment is lower than one today because of the time value of money. Consequently, 
+the zero-coupon bond price can itself be interpreted as an expectation of the discount factors between \(t\) and \(T\) \citep{cochrane:2005}.
+
+Let  \(\tau = T-t\) denote the time remaining until maturity. If \(y(t,T)\) denotes the continuously compounded zero-coupon yield over the interval \([t,T]\), the price of the zero-coupon bond can be written as
+
+\begin{equation}
+P(t,T) = \exp[-y(t,T)(T-t)] = \exp[-y(t,T)\tau]
+\label{e:bondprice} 
+\end{equation}
+
+The exponential representation follows naturally from the discrete compounding. If interest is compounded \(m\) times per year, the 
+discount factor can be written as
+
+\begin{equation}
+P(t,T) = (1+\frac{y_m}{m})^{-m(T-t)},
+\end{equation}
+
+where \(y_m\) denotes the corresponding annual interest rate. As the compounding frequency increases without bound,
+
+\begin{equation}
+\lim_{m\rightarrow\infty} (1+\frac{y_m}{m})^{-m(T-t)} = \exp[-y(t,T)(T-t)],
+\end{equation}
+
+which gives the continuously compounded representation in 
+Equation~(\ref{e:bondprice}).
+
+The continuously compounded zero-coupon yield can therefore be recovered directly from the observed zero-coupon bond price. Taking logarithms of 
+Equation~(\ref{e:bondprice}) gives
+
+\begin{equation} y(t,T) = -\frac{\ln P(t,T)}{T-t} = -\frac{\ln P(t,T)}{\tau}. \label{e:zeroyield} 
+\end{equation}
+
+The zero-coupon yield can also be interpreted in relation to the accumulation of short-term interest rates over the remaining life of the bond. In particular, \(y(t,T)\) represents the continuously compounded average rate over the interval  \([t,T]\), while the product \(y(t,T)(T-t)\) \label{e:cumulativeyield} represents the total continuously compounded rate accumulated over the same interval. Accordingly, the corresponding accumulation factor is \(\exp\left[y(t,T)(T-t)\right]\). \label{e:accumulationfactor}
+
+If the instantaneous short rate at time \(s\) is denoted by \(r_s\), and the future path of short rates is known, the total continuously compounded rate accumulated 
+between \(t\) and \(T\) can be expressed as an integral of the short term rate \(\int_t^T r_s \, ds\). \label{e:integratedshortrate} The corresponding discount factor is therefore
+
+\begin{equation}
+P(t,T) = \exp\left( -\int_t^T r_s \, ds \right).
+\label{e:shortdatediscount}
+\end{equation}
+
+Comparing this expression with Equation~(\ref{e:bondprice}) shows that, when the future path of short rates is deterministic one can directly obtained the total zero-coupon yield directly from the known path of the short-term rate,
+
+\begin{equation}
+y(t,T) =\frac{1}{T-t} \int_t^T r_s \, ds. \label{e:averageyield}
+\end{equation}
+
+Hence, the zero-coupon yield can be interpreted as the average continuously compounded short rate over the remaining maturity of the bond, while  \(y(t,T)(T-t)\) represents the cumulative continuously compounded rate over the same period.
+
+However, once the short-term rate is known to be stochastic, it is not possible to retain the same bond price equation as stated in \ref{e:shortdatediscount} because normally the future path of the short rate is not known at the moment of pricing. Instead, under risk neutral pricng, the bond price evolves into 
+
+\begin{equation}
+P(t,T) = \mathbb{E}_t^{\mathbb{Q}} \left[\exp\left(-\int_t^T r_s\,ds\right)\right]. 
+\end{equation}
+
+The relationship between bond prices and yields can be extended further to the return earned by an investor from holding a bond over a given period. This distinction is important because the yield \(y(t,T)\) describes the return associated with holding a zero-coupon bond to maturity, whereas an investor may instead sell the bond before its maturity date. In this case, the relevant object is the holding-period return \citep[chap.~19.2, p.~355]{cochrane:2005}.
+
+Consider an \(N\)-period zero-coupon bond purchased at time \(t\). After one period, the same bond has \(N-1\) periods remaining until maturity. The one-period gross holding-period return associated with rolling the bond down the curve is therefore \begin{equation} HPR_{t+1}^{(N)} = \frac{P_{t+1}^{(N-1)}}{P_t^{(N)}}. \label{e:hpr_gross} \end{equation} Taking logarithms, the continuously compounded holding-period return can be written as \begin{equation} hpr_{t+1}^{(N)} = p_{t+1}^{(N-1)} - p_t^{(N)}, \label{e:hpr_log} \end{equation} 
+where \(p_t^{(N)}=\ln P_t^{(N)}\) denotes the logarithm of the zero-coupon bond price. Because the logarithm of a zero-coupon bond price is directly related to its yield (refer to equation \ref{e:bondprice}) it directly follows that \begin{equation} p_t^{(N)} = -Ny_t^{(N)}, \label{e:logprice_yield} \end{equation} equation~(\ref{e:hpr_log}) can equivalently be expressed in terms of yields as \begin{equation} hpr_{t+1}^{(N)} = Ny_t^{(N)} - (N-1)y_{t+1}^{(N-1)}. \label{e:hpr_yield} \end{equation} Hence, the holding-period return depends not only on the yield at which the bond is initially purchased, but also on the change in its price, which, in turn, depends on its yield earned over the holding period. A bond investor may consequently realize a return different from the initial yield to maturity if the bond is sold before maturity.
+
+
+\begin{comment}
+This distinction will become important later when considering expected bond returns, 
+excess holding-period returns, and term premia. In particular, modelling the term 
+structure requires distinguishing between the yield observed at a given point in time 
+and the return subsequently realized from holding the corresponding bond.'
+\end{comment}
+%
+
+The holding-period return can be further extended to define the excess bond return, which measures the additional return earned by an investor relative to a risk-free investment over the same holding period. For an \(N\)-period zero-coupon bond held for one period, the logarithmic excess bond return can be defined as
+\begin{equation}
+rx_{t+1}^{(N)}
+=
+\underbrace{hpr_{t+1}^{(N)}}_{\text{log holding-period return}}
+-
+\underbrace{r_t^f}_{\text{risk-free log return}}.
+\label{e:excess_bond_return}
+\end{equation}
+Here, \(r_t^f\) denotes the continuously compounded risk-free return over the one-period holding horizon, known at time \(t\). It is distinguished from \(y_t^{(N)}\), which represents the yield to maturity of the \(N\)-period bond. %Under the assumption of a default-free zero-coupon bond market with matching compounding and maturity conventions, one can define the following: \(r_t^f=y_t^{(1)}\).
+
+Using the previously derived logarithmic holding-period return in Equation~(\ref{e:hpr_log}), the excess return can equivalently be expressed as
+\begin{equation}
+rx_{t+1}^{(N)}
+=
+\underbrace{p_{t+1}^{(N-1)}}_{\text{log selling price}}
+-
+\underbrace{p_t^{(N)}}_{\text{log purchase price}}
+-
+\underbrace{r_t^f}_{\text{risk-free log return}}.
+\label{e:excess_bond_return_prices}
+\end{equation}
+This expression follows directly from the logarithmic holding-period return in Equation~(\ref{e:hpr_log}), after subtracting the risk-free return available over the corresponding period. Unlike the risk-free return, however, the future holding-period return is not known at time \(t\), since the selling price of the bond at time \(t+1\) depends on the future realization of the yield curve.
+
+Nevertheless, it is possible to calculate the conditional expectation of the excess bond return under the physical probability measure \(\mathbb{P}\). Taking expectations conditional on the information available at time \(t\) gives
+\begin{equation}
+\mathbb{E}_t^{\mathbb{P}}
+\left[rx_{t+1}^{(N)}\right]
+=
+\mathbb{E}_t^{\mathbb{P}}
+\left[p_{t+1}^{(N-1)}\right]
+-
+p_t^{(N)}
+-
+r_t^f.
+\label{e:expected_excess_return}
+\end{equation}
+Here, the initial purchase price and the one-period risk-free return are already known at time \(t\), while the future selling price remains uncertain. The conditional expectation of the excess return therefore describes the expected additional logarithmic return from holding the bond relative to the risk-free investment.
+
+Using the previously established relationship between logarithmic bond prices and yields in Equation~(\ref{e:logprice_yield}), the expected excess return can be expressed directly in terms of current and expected future yields:
+\begin{equation}
+\begin{aligned}
+\mathbb{E}_t^{\mathbb{P}}
+\left[rx_{t+1}^{(N)}\right]
+&=
+-(N-1)\mathbb{E}_t^{\mathbb{P}}
+\left[y_{t+1}^{(N-1)}\right] 
+-\left(-Ny_t^{(N)}\right)
+-r_t^f.
+\end{aligned}
+\label{e:expected_excess_substitution}
+\end{equation}
+Simplifying gives
+\begin{equation}
+\mathbb{E}_t^{\mathbb{P}}
+\left[rx_{t+1}^{(N)}\right]
+=
+Ny_t^{(N)}
+-
+(N-1)\mathbb{E}_t^{\mathbb{P}}
+\left[y_{t+1}^{(N-1)}\right]
+-
+r_t^f.
+\label{e:expected_excess_yields}
+\end{equation}
+Equation~(\ref{e:expected_excess_yields}) establishes the relationship between the current yield curve and expected excess bond returns. In particular, the expected excess return depends on the yield observed at the time of purchase, the expected yield of the bond at the end of the holding period, and the risk-free return over the same period. While the current yields are observable, the expected future yield must be estimated using a model of the yield curve dynamics under the physical probability measure.
+
+The relationship can be rearranged to express the current \(N\)-period yield as a function of the one-period risk-free return, the expected future yield, and the expected excess bond return:
+\begin{equation}
+Ny_t^{(N)}
+=
+r_t^f
++
+(N-1)\mathbb{E}_t^{\mathbb{P}}
+\left[y_{t+1}^{(N-1)}\right]
++
+\mathbb{E}_t^{\mathbb{P}}
+\left[rx_{t+1}^{(N)}\right].
+\label{e:yield_recursive}
+\end{equation}
+The same relationship can be applied at time \(t+1\) to a bond with \(N-1\) periods remaining until maturity:
+\begin{equation}
+(N-1)y_{t+1}^{(N-1)}
+={}&r_{t+1}^f +(N-2)\mathbb{E}_{t+1}^{\mathbb{P}}
+\left[y_{t+2}^{(N-2)}\right]\+\mathbb{E}_{t+1}^{\mathbb{P}}
+\left[rx_{t+2}^{(N-1)}\right].
+\label{e:yield_recursive_next}
+\end{equation}
+Taking the conditional expectation at time \(t\) and applying the law of iterated expectations yields
+\begin{equation}
+\begin{aligned}
+(N-1)\mathbb{E}_t^{\mathbb{P}}
+\left[y_{t+1}^{(N-1)}\right]
+={ \mathbb{E}_t^{\mathbb{P}}\left[r_{t+1}^f\right] +(N-2)\mathbb{E}_t^{\mathbb{P}} \left[y_{t+2}^{(N-2)}\right] +\mathbb{E}_t^{\mathbb{P}} \left[rx_{t+2}^{(N-1)}\right].
+\end{aligned}
+\label{e:yield_recursive_expectation}
+\end{equation}
+Substituting this expression into Equation~(\ref{e:yield_recursive}) gives
+\begin{equation}
+\begin{aligned}
+Ny_t^{(N)}
+={}&r_t^f
++\mathbb{E}_t^{\mathbb{P}}\left[r_{t+1}^f\right]
++(N-2)\mathbb{E}_t^{\mathbb{P}}
+\left[y_{t+2}^{(N-2)}\right]
++\mathbb{E}_t^{\mathbb{P}}
+\left[rx_{t+1}^{(N)}\right]
++\mathbb{E}_t^{\mathbb{P}}
+\left[rx_{t+2}^{(N-1)}\right].
+\end{aligned}
+\label{e:yield_recursive_substitution}
+\end{equation}
+Continuing this recursive substitution until the bond reaches its final remaining period produces the following decomposition:
+\begin{equation}
+y_t^{(N)}
+=
+\underbrace{
+\frac{1}{N}
+\sum_{j=0}^{N-1}
+\mathbb{E}_t^{\mathbb{P}}
+\left[r_{t+j}^f\right]
+}_{\text{expected future risk-free short rates}}
++
+\underbrace{
+\frac{1}{N}
+\sum_{j=0}^{N-2}
+\mathbb{E}_t^{\mathbb{P}}
+\left[rx_{t+j+1}^{(N-j)}\right]
+}_{\text{expected future excess bond returns}}
+\label{e:yield_decomposition}
+\end{equation}
+The first component represents the average of the current and expected future one-period risk-free returns. These correspond to short-term interest rates because each \(r_{t+j}^f\) is defined over a single period, rather than over the full remaining maturity of the bond. Although each risk-free return is known at the beginning of its respective holding period, its future value is generally unknown at time \(t\), and must therefore be expressed through the conditional expectation under \(\mathbb{P}\).
+
+The second component represents the accumulated expected excess bond returns associated with holding the bond over successive periods as its remaining maturity declines. Consequently, the current yield reflects both expectations concerning future short-term risk-free rates and expectations concerning future excess returns on the bond.
+
+\section{Expectation hypothesis and premiums}
+
+Continuing the previous section, the bond price is determined by the total discount factor during the lifetime of the bond which are essentially accumulation of the interest rate which it earns \citep{cochrane:2005}. This means that it is of particular interest to model first and second moment of the yield curve which can be then used in discounting of the cash flows generated by bond. The expectation hypothesis postulates that the N-period yield is no more than expectation of sum of the future yields plus the risk premium \citep{cochrane:2005}:
+\begin{equation} \label{expectationhyp}
+y_t^{(N)} = \frac{1}{N} E_t \left( y_t^{(1)} + y_{t+1}^{(1)} + y_{t+2}^{(1)} + \cdots + y_{t+N-1}^{(1)} \right) + \text{risk premium}.
+\end{equation}
+
+On top of the future yields there is a risk premium which is of special interest. It is fairly simple to model the future rate if risk premium is constant, but it is mentioned to not hold empirically \citep{cochrane:2005}. This is actually logical, as the interest rates are not constant which introduces an arbitrary investor risk of future yield movements which directly will reflect in the price of the held bond. If the future yield drops, the return will rise as the bond offers higher coupon rate in comparison to current market, and inverse otherwise. Hence it is clear that premium required for holding the bond (also called duration risk) is not constant. However, what does the empirical literature tell us?
+
+If we pause and elaborate the earlier expectation hypothesis equation \ref{expectationhyp}, then one notices the interesting sequence. For example, under the expectations hypothesis, the two-period yield can be approximated by the average of the current short rate and the expected future short rate:
+
+\begin{equation} y_t^{(2)} \approx \frac{1}{2} \left(r_t + E_t[r_{t+1}] \right). \label{e:eh_two_period} \end{equation}
+
+Subtracting the current short rate, \(r_t\), from both sides gives
+
+\begin{equation} y_t^{(2)} - r_t \approx \frac{1}{2} \left(E_t[r_{t+1}] - r_t\right).\label{e:eh_spread}\end{equation}
+
+Equivalently,
+
+\begin{equation} y_t^{(2)} - r_t \approx \frac{1}{2} E_t \left[ r_{t+1} - r_t \right]. \label{e:eh_rate_change} \end{equation}
+
+Thus, under the expectations hypothesis, the yield spread \[ y_t^{(2)} - r_t \] is proportional to the expected change in the short rate,\[
+E_t\left[r_{t+1} - r_t\right].\]
+
+This is why the yield spread can be interpreted as a predictor of future changes in short-term interest rates. To be precise, this is exactly how \citet{froot:1989} test the expectation hypothesis in their research: the study if the current yield spread contains information about subsequent short-rate changes under the Expectations Hypothesis. They elaborate the rejection of expectation hypothesis by distinguishing two possible explanations: the presence of time varying premium and or errors in investors' future expectations about short rates being elevated/understated. The first rationale is tested via the standard OLS regression if the current forward premium (yield spread) can predict the subsequent interest-rate changes. Simply packed, they stress the argument if today's term structure correctly encodes expected future interest-rate changes. At short maturities, Froot finds that the spread observed today is the poor predictor of future short-end rate changes, predominantly due to the presence of the time-varying term premium component. However, at longer maturities the evidence differs as investors' expectations of future rate changes are found to be excessively sensitive to movements in current long rates, which the author attains to systematic expectational errors. Nevertheless, Froot concludes that risk premia is especially important as bond duration rises. Overall, the evidence is inconsistent with a simple Expectations Hypothesis with constant term premia, although the source of the deviation differs across the maturities. 
+
+Another study by \citet{campbell:shiller:1991} found contradictory results of the expectation theory. They reject the expectation hypothesis for the long end of the curve aa their results show that when the slope spread is high the future long end rates tend to fall which is the opposite direction postulated by the expectation theory. On the contrary, the argument towards was found by examining the dynamics on the short end: when the spread was high, short rates subsequently tended to rise in roughly the direction implied by the Expectations Theory. They discuss the similar potential explanations for the phenomena as considered by \citet{froot:1989} - time varying risk premia and the distorted investors' rational expectations. Although these two studies are not one-to-one comparable due to varying interpretation of the expectation theory, testing procedures and potential failures of this theory, generally speaking, both provide the evidence that the expectation theory does not hold universally. 
+
+Continuing on the topic, by \citet{bekaert:hodrick:marshall:1997} revisits the tests of the Expectations Hypothesis used by \citet{campbell:shiller:1991} elaborating the focus on small-sample properties. First of all, they argue on the reliability of traditional tests relying on the asymptotic inference of the expectation theory, such as those commonly used in the earlier literature. Instead, using the Using Monte Carlo simulations, they found more consistent evidence against the Expectations Hypothesis in the small-sample setups. However, it is crucial to note, that the study does not attempt to provide the economical rationale behind the reasons of theory rejection. In addition, \citet{bekaert:hodrick:2001} take the methodological framework for Expectation theory testing even further. In relation to study by \citet{bekaert:hodrick:marshall:1997}, they agree that the traditional asymptotic tests are overly rejecting the expectation hypothesis. On the opposite, they use bias-corrected VAR based method Monte Carlo distributions, LM tests and other procedures and conclude that for the yield term structure results are mixed. Nevertheless, the researches conclude that the Expectation Theory, again, does not hold empirically. To conclude, using the results implied by the similar methods to \citet{bekaert:hodrick:2001} imply the rejection on the short end and persistence of the Expectation theory on the longer end of the curve \citep{sarno:thornton:valente:2007}.
+
+To summarize, the provided empirical evidence, it is contradictory across the time samples and currencies. Despite the results of the several reviewed papers cannot converge to the single interpretation of the reasons, there is a vast agreement that the Expectation Theory does not hold empirically, be it time varying risk premia or the inconsistent investors' expectations of the future yields. On the other hand, it is still of one's interest to model the yield curve to, first, have an educated guess about the future rates to foresee the asset value fluctuations, and, second, to price the fixed income cashflows. Hence it is clear that one definitely needs to model the future yields and identify what risk premia the investors require the compensation for, again, even if it is not constant across the periods. So, how one does model the yield curve and what are the premiums included?
+
+%Newer evidence: Cochrane Piazzesi 2005, Diebold et al 2006
+
+ \subsection{Statistical methods} \label{sec:statistics}%Nelson Siegel, DNS - then Transition towards AFNS
+
+To begin with, the discount factors necessary for the cash flow pricing are naturally constructed from the zero-coupon curve, ie where the instruments do not pay any intermediate interest. However, the zero-coupon yield curve itself is non-observable market object  hence, the yields have to be directly implied from the market traded instruments. Generally, there is a scarcity of zero-coupon instruments on the market which complicates the task. The main challenge, however, is to construct the smooth curve to the observable instruments and fill in the missing gaps on the maturity curve for which no market traded instrument exists. For this purpose, conventional statistical methods like bootstrapping and interpolation may assist in recovering of the discount factors, but the resulting curve does not necessarily represent the market term structure shape. Instead, \citet{nelson:siegel:1987} approached this issue and suggested the parsimonious model which was able to replicate the real yield curve shape. The main benefit of the model is its simplicity and low number of parameters which made the operational aspect of model convenient while retaining the model's ability to replicate the economically sensible yield curve shape. The work by itself received a lot of attention and extensions, while the most notable one is by \citet{svensson:1994}. The corresponding model augmented its predecessor by adding two more parameters allowing for the fitting of the curve of more complex shapes, where the well-know mid maturity hump could be calibrated more rigorously. Despite the empirical success of both models, there still remained a question mark on their ability to dynamically model the curve, where the model would not require the constant calibration for each period, which is practically inconvenient.
+
+On the other hand, the forecasting of the yield curve is of the particular interest. \citet{diebold:li:2006} argue that the affine models discussed later in the manuscript are not concerned about the dynamics of the yield curve which in fact is necessary for portfolio management (where single maturity yield is of interest) and financial risk management (for probabilistic distributions). To address this gap, they adapt the already distinguished workhorse Nelson-Siegel model and enhance it with the time series forecasting machinery \citep{rebonato:2016}. They also introduce the interpretation of the modified Nelson-Siegel factors to leverage the existing level, slope and curvature convention describing the shape of the curve. Moreover, they note that the model is well established to produce the sensible results empirically in comparison to assumption of random walk for yields.
+
+Despite the empirical success of the statistical methods to model and forecast the yield curve, the models lack the explanation of compensation for constantly changing nature of the yields driven by non-static economies and risk states \citep{rebonato:2016}. Also, empirically interest rate is known to have slow mean reversion nature (quasi-unit-root process) which does not seem to be considered by statistical methods like DNS (Cochrane \& Piazzesi 2008, Decomposing the yield curve). 
+
+
+\begin{comment}
+Dai and Singleton 2001
+Cochrane Piazzesi 2005
+\end{comment}
+
+\section{No-arbitrage and Affine Term structure models}
+
+\begin{comment}
+\textbf{Plan: Instead of the statistical modelling, what if one approaches from the financial pricing logic? The bond is priced by the discount factor which is the accumulation of the  interest rates it earns during the lifespan like discussed in the first theory section. What if one directly models the short rate and then implies the bond price and then yields directly? Cite Vasicek, CIR, bond price by expectation (Cochrane) and then the emergence of the affine term structure models.}
+
+However, there is not only the economical rationale which is important. What if the model makes sense theoretically but has no practical application?}
+
+\begin{itemize}
+	\item State overall framework, notable fundamental papers, lay foundation for the methodology
+	\item Term premium explanation via the Affine term structure models, but bad empirical fit
+	\item  Cite \citet{duffee:2011} that the latent factors cannot explain the whole of the yield curve. 
+ \end{itemize}
+\end{comment}
+
+In the previous section we established the need to model the future interest rate. However, what an alternative path to statistical modelling and fitting of the yield curve? Instead, it is more favourable from the financial point of view to approach the object of the short rate itself. This way, one is able to then imply the discount factor or the bond as the integral of these future rates of the instruments life span. In fact, bond is priced by the discount factor which is the accumulation of the interest rates it earns during the lifespan as demonstrated in the first theory section. 
+
+It is then clear that one can alternatively model the short rate instead of the whole yield curve to obtain then the discount factors directly translatable to bond prices. Historically, Vasicek and CIR models were widely used as industry standards. Interestingly, they were found to be belonging to the affine class of models. In their paper, \citet{duffie:kan:1996} proposed the general classification framework for the affine term structure models which start from determining the dynamics of the short rate driven by the state vector which is then used to model the short rate path applicable in finding of the desired discount factor for the bonds and hence their yields. 
+
+The core point is that the known Vasicek or CIR model was already affine in the sense that it proposed the dynamics of the stochastic short rate determined by the arbitrary mean and volatility terms specified under martingale measure. As a side note, sometimes Vasicek and CIR models are classified as the equilibrium models, rather than the no-arbitrage as the latter term is reserved for the models which are directly applied in the derivatives pricing, like Hull \& White, HJM models \citep[~p.338]{diebold:li:2006}. However, the composition of the empirical literature and the usage of these models still reminds the no-arbitrage pricing: first comes the short rate modelling via the risk neutral measure which is then converted to physical measure via the market price of risk. 
+
+To elaborate further, \citet{duffie:kan:1996} characterize the proposed term structure modelling framework as affine, in which zero-coupon bond prices take an exponential-affine form in a Markov state vector:
+
+\begin{equation}
+P(t,T) =
+\exp\left[A(\tau)+B(\tau)^\top X_t\right].
+\label{e:dk_bondprice}
+\end{equation} 
+The representation in Equation~(\ref{e:dk_bondprice}) is adapted from Equation~(3.1) in \citet{duffie:kan:1996}.
+
+Mathematically speaking, an affine representation is of the form \[\alpha + \beta^\top x,\]meaning that the function combines a linear transformation in the space. However, in what follows, the emphasis is placed on the linear component. Before continuing, it is crucial to distinguish between bond prices and yields in the Duffie and Kan framework: bond prices are exponential-affine in the state variables, while the corresponding zero-coupon yields are affine in those same state variables.
+
+\citet{duffie:kan:1996} specify the general representation of the state process under the risk neutral measure as \begin{equation}dX_t = \mu(X_t)\,dt + \sigma(X_t)\,dW_t, \label{e:dk_stateprocess}\end{equation} adapted from Equation~(2.2) in \citet{duffie:kan:1996}.
+
+The short rate is correspondingly defined as \[r_t = R(X_t).\] The zero-coupon bond price is consequently a function of the state vector and time to maturity, \[P(t,T)=F(X_t,T-t).\] Applying It\^{o}'s lemma to the bond-price function \(F(X_t,t)\) gives the stochastic dynamics of the bond price, and the no-arbitrage condition under the risk neutral measure \(\mathbb{Q}\) requires its expected return to equal the risk free rate. This condition corresponds to the pricing restriction presented in Equation~(3.5) of \citet{duffie:kan:1996}. Duffie and Kan show that when the short-rate function \(R(X_t)\), the risk neutral drift \(\mu(X_t)\), and the instantaneous conditional covariance matrix \(\sigma(X_t)\sigma(X_t)^\top\) are affine functions of the state vector, the bond price translates to the exponential-affine representation
+
+\begin{equation}
+P(t,T) = \exp\left[A(\tau)+B(\tau)^\top X_t\right], \qquad \tau=T-t, \label{e:dk_affinebond}
+\end{equation}
+
+where \(A(\tau)\) and \(B(\tau)\) are obtained from a system of ordinary differential equations. Consequently, zero-coupon yields are themselves affine in the same state variables:
+
+\begin{equation}
+y_t(\tau) = -\frac{A(\tau)}{\tau} - \frac{B(\tau)^\top}{\tau}X_t. \label{e:dk_affineyield}
+\end{equation}
+
+The appeal of the framework is therefore that a set of stochastic state variables \(X_t\) generates a complete and internally consistent term structure mapping between bond prices and yields while imposing the economically essential no-arbitrage restrictions. Moreover, \citet{duffie:kan:1996} mention that the currently observed yields themselves can be included into the state vector \(X_t\).
+
+The affine framework generated substantial interest in the empirical term structure literature. \citet{dai:singleton:2000} conduct a systematic specification analysis of available affine term structure models, focusing on how restrictions imposed on the dynamics of the state vector \(X_t\), and particularly on the conditional covariance structure of its shocks, affect the ability of the model to reproduce observed interest-rate dynamics. In affine term structure models, the state vector is typically assumed to follow a Markov process, meaning that the current state contains the information required to characterize its conditional future evolution. This makes the time-series modelling of the state vector itself a central part of the framework, since the drift determines how the factors are expected to evolve over time, while the conditional covariance matrix determines the uncertainty and co-movement of shocks around that expected path. No-arbitrage restrictions then link these state dynamics to bond prices and yields across maturities. Consequently, the specification of the conditional covariance matrix of innovations is of particular importance. \citet{dai:singleton:2000} focus empirically on three-factor affine models, denoted \(A_m(3)\), where the total number of state variables is fixed at three and the subclasses differ in how conditional variance depends on these states. The diagonal elements of the conditional covariance matrix describe factor variances, while the off-diagonal elements describe covariances and therefore determine cross-factor correlations. In particular, the authors examine the trade-off between flexibility in state-dependent stochastic volatility and flexibility in cross-factor correlations. They find that several commonly used ATSM specifications impose restrictive correlation and volatility structures that are rejected by the data or perform substantially worse than more flexible admissible alternatives. Models allowing richer dependence among the state variables provide considerably better empirical fit. Nevertheless, the authors conclude that existing affine specifications still fail to capture some important features of historical U.S. dollar interest-rate behavior.
+
+However, the interesting part is to ensure not only the cross-sectional fit, but also reasonable forecasting performance. In addition, \citet{duffee:2002} finds that the affine class of models discussed by \citet{dai:singleton:2000}  is able to poorly produce out of sample estimates of the yield curve, underlying this forecast is no better than the assumption of yields to follow a random walk. If one pays a close attention, in the no-arbitrage risk pricing there is an important component distinguishing between the physical and risk neutral measure - market price of risk - which essentially links risk neutral pricing to the physical world in which we can infer the forecast for the future yields. Recalling \citet{dai:singleton:2000}, the completely affine term structure models considered there impose a restrictive relationship between risk compensation and the volatility structure of the state vector \(X_t\). In plain english, if the volatility of the state variables change, market price of risk adjusts accordingly as per the mechanical construction of the model. \citet{duffee:2002} argues about this restriction and its negative impact on the ability of these ATSMs to reproduce bond excess returns. The fact shown is that the excess return on sovereigns have a small mean while the substantial share of time variation in expected excess returns is attained to the slope. Duffee mentions that the completely affine class of models discussed in \citet{dai:singleton:2000} fails to reproduce the curve fitting both of this aspects. The finding of \citet{duffee:2002} suggests that the implication to accomodate both features contemporaneously is high positive skewness of some of the state vector factors, but such finding is still inconsistent with the empirical distribution of yields. Another finding, it is possible to augment the affine term structure model by loosening the link between market price of risk and state vector volatility but with the certain flexibility tradeoffs between the forecasting yield curve and fitting the empirical interest rate volatility. 
+
+To summarize, the drastic improvement of the empirical performance of the affine term structure models is not that apparent, albeit they integrate the necessary financial pricing mechanics to make the model economically plausible. On the other hand, one might think, that would be in particular logical and supposedly powerful to combine both arbitrage free pricing mechanics while leveraging the already well-working mechanics of the statistical models? The Arbitrage Free Nelson Siegel model developed by \citet{christensen:diebold:rudebusch:2011} take a major step forward this philosophy. Recalling the previous discussion on statistical methods in section \ref{sec:statistics}, the Dynamic Nelson Siegel approach is lacking the necessary no-arbitrage machinery which is also repeatedly stated by \citet{christensen:diebold:rudebusch:2011}. However, they addressed this limitation by embedding the well-known factors of N-S model into the affine framework developed by \citet{duffie:kan:1996}. 
+
+To be more precise, \citet{christensen:diebold:rudebusch:2011} start with the standalone definition of the affine framework under the risk neutral measure. Then they analytically derive the definition of the resulting yield function which includes the familiar Nelson-Siegel factor loadings and the rest definitions of affine bond price, short rate and state variable dynamics are derived from there. In this sense, the AFNS model can be interpreted as reverse-engineering the affine pricing structure to preserve familiar Nelson-Siegel yield curve representation while contemporaneously ensuring no-arbitrage restrictions. The resulting yield equation differs from the standard DNS specification through an additional maturity-dependent yield-adjustment term, \[-\frac{A(t,T)}{T-t}.\] It is important to note that they also impose the additional restrictions on parameters of the canonical affine framework to ensure the representation of the Nelson-Siegel loadings in the resulting yield equation  \citet[Sec.~3, p.~8]{christensen:diebold:rudebusch:2011}.
+
+In addition, \citet{christensen:diebold:rudebusch:2011} provide alternative specifications of the AFNS model to accommodate both more restricted and more flexible interactions between the state variables. This flexibility can be introduced through the transition dynamics of the factors, in particular through the mean-reversion matrix, as well as through the covariance structure of the stochastic shocks. Recalling the discussion in \citet{dai:singleton:2000}, such flexibility can be important for capturing the dynamics of the term structure, although it comes at the cost of greater computational complexity and a larger set of parameters to be estimated in the AFNS framework. In fact, \citet{christensen:diebold:rudebusch:2011} show that the correlated-factor specification provides a better in-sample fit, whereas the more parsimonious independent-factor model performs better in out-of-sample forecasting, suggesting that the additional flexibility of the correlated specification may come at the cost of forecast robustness.
+
+%Continue with the Generalized Nelson Siegel
+\begin{comment}
+While the Nelson-Siegel factor loadings are determined by the short-rate loading vector and the mean-reversion structure under the risk neutral measure,\citet{christensen:diebold:rudebusch:2011} note that the risk neutral mean vector and the volatility matrix \(\Sigma\) enter through the yield-adjustment term. Consequently, the specification of \(\Sigma\) affects both the physical-measure dynamics of the state variables and the resulting yield function.
+\end{comment}
+
+At this point, one may reasonably ask what further improvement is required as the Arbitrage-Free Nelson-Siegel framework already combines the parsimonious statistical representation of the yield curve with no-arbitrage pricing restrictions and more favorable forecasting properties in comparison to its predecessors. However, \citet{duffee:2011} raises a more fundamental question concerning whether the information contained in the observed yield curve is itself sufficient to describe future term structure dynamics, which basically the vast majority of the previous frameworks were relying on. As already discussed by \citet{duffie:kan:1996}, state variables in affine models may be represented by yields observed at selected maturities and this approach quickly became conventional in the term structure literature. In contrast, \citet{duffee:2011} argues that the current cross-section of yields does not necessarily contain all information relevant for future term structure dynamics. In particular, such hidden factor is argued to be important but almost non-detectable in currently observed cross-section while it affects the expected future short rates and bond risk premia in opposite directions. Interestingly, one could already notice the attention of \citet{duffee:2002} to bond excess returns and it seems that modelling of time-varying compensation for holding interest-rate risk becomes increasingly important for understanding yield curve dynamics.
+\begin{comment}
+\paragraph{Bond returns and excess returns}
+The analysis of bond excess returns may provide us some hints what do investors require compensation for \citep[~p243]{rebonato:2016}
+Cochrane Piazzesi 2005
+Cochrane Piazzes 2008 Panel 1 and Panel 2 discussion for argument against the pure time series forecasting of yields.
+
+Connect HPR to the Bond Excess Return and finding of Duffee with the slope and excess return variation explained by it.
+\end{comment}
+
+\section{Macro term structure models}
+
+\begin{comment}
+\textbf{Plan: Add into the blend macro rationale and examples of yield curve modelling papers. As soon as one have an understanding of the economic forces driving the yields, premiums one may have the educated guesses on the factors which may proxy these premiums which would positively reflect on the explanatory power and forecasting fit of the model}
+
+\begin{itemize}
+    \item Macro-finance term structure models explaining the term premium.
+    
+    \item Expected short rates + term premium + other premiums.
+    
+    \item Macro factors:
+    \begin{itemize}
+        \item Monetary policy.
+        \item Supply/demand effects (QE \& QT).
+        \item Inflation.
+    \end{itemize}
+    
+    \item Yes, but what other premiums are included? Bonds are still traded instruments, 
+    and investors make investment choices. What other premiums do investors require 
+    as compensation?
+\end{itemize}
+
+\end{comment}
+
+So far the reviewed literature brought upfront only the models utilising the latent factors. Despite the affine framework does not restrict the other variables than the yield curve itself in the state vector dynamics, empirically researchers were not heavily relying on the augmented representation. However, \citet{ang:piazzesi:2003} challenged such approach and instead proposed the inclusion of macroeconomic variables to explain the dynamics of bond yields. They constructed the principal components from several observed macro variables to proxy inflation and real activity factors which were then included in the state vector dynamics. The proposed model combines the observed macro factors and additional latent term structure variables which are assumed to be orthogonal to macroeconomic shocks. This way the latent part would capture the yield variation not contemporaneously explained by inflation and real activity. Notably, despite the inclusion of macro factors, the bond price remained affine, hence the yield formulation, too. The variance decompositions results showed that macro factors accounted for the major share of the forecast variance of the short and mid maturities while for the long-end curve the latent factor vector prevailed its dominance. The dominance of the latent factors at longer maturities is explained due to its highly persistent nature with near unit-root feature. Finally, inflation proved to be more efficient in explaining the yield curve than the real activity. 
+
+\begin{comment}
+Ang and Piazzesi show that imposing affine no-arbitrage restrictions substantially improves out-of-sample yield forecasts relative to unconstrained VARs. The restricted specifications perform approximately at part with or slightly better than a random-walk benchmark, while the macro-augmented affine model shows much stronger forecasting performance.
+\end{comment}
+
+\citet{diebold:rudebusch:aruoba:2006} extend the macro-factor yield curve modelling framework by augmenting the latent Nelson-Siegel factors with observable macroeconomic variables. In contrast to the one-directional macro-to-yields interaction considered by \citet{ang:piazzesi:2003}, they allowed for bidirectional feedback between the macroeconomy and the yield curve. The variance decompositions results showed that macroeconomic factors explain minor share of yield variance at short forecast horizons, but their importance increases substantially at longer horizons, accounting for approximately 40\% of yield variation at a 60-month horizon, which is similar to \citet{ang:piazzesi:2003}. The reverse effect of yield curve factors on macroeconomic variables is generally weaker. Unlike \citet{ang:piazzesi:2003}, the model does not impose no-arbitrage restrictions. Nevertheless, the results provide further evidence that augmenting latent yield curve factors with observable economic variables can improve the economic interpretation of yield curve dynamics. Although the authors describe their specification as a macro-finance framework, the federal funds rate included in the model is more naturally interpreted as a monetary-policy variable than as a measure of broader financial-market conditions.
+
+Although macroeconomic variables can improve the explanation of yield curve dynamics, they do not appear to capture all economically relevant variation in bond risk premia. \citet{duffee:2011} shows that an important component of expected bond returns may be largely hidden from the contemporaneous cross-section of yields. This hidden component contains is noted to be hardly related to conventional macroeconomic variables, like aggregate economic activity. The result is particularly relevant from an asset-pricing perspective: government bonds are traded securities, and their yields might not reflect only the expectation of future short rates, but perhaps also include the compensation investors require for bearing risks associated with holding them. This naturally motivates looking beyond conventional macroeconomic variables toward broader financial-market conditions. So, it will be feasible to ask the question: what other premiums investors require compensation for \citep[~p.242]{rebonato:2016}? 
+
+\section{Credit and market uncertainty}\label{sec:creditvix}
+
+One possible source of such variation is the state of financial markets. Credit market uncertainty, changes in market-wide volatility and investors' risk appetite may affect the compensation required for holding risky or duration-sensitive assets. This motivates examining whether credit-risk indicators and market-volatility measures contain additional information about government bond risk premia and yield curve dynamics.
+
+For example, \citet{pan:singleton:2008} consider VIX volatility index as notable proxy of the credit risk perceived by the markets, and hence, for the investors' risk appetite towards credit exposure. They conducted the study of the CDS spread term structure and found economical risk premium in composition of the CDS spreads. Among other findings in the paper, the researchers constructed the credit risk premium measure and run the simple OLS regression with exogenous variables such as VIX, spread between 10-year return on U.S. BB-rated industrial corporate bonds and the 6-month U.S. Treasury bill rate and option implied volatility measure. Notably, the VIX correlated with the derived measure of credit risk premium frequently spanning different time periods and the sample countries. The authors suggested that the investors' sentiment towards the credit event was associated (among other things) with the anticipated risk on the distress on the financial markets. Similarly, \citet{longstaff:pan:pedersen:singleton:2011} constructed the principal components from CDS standardised sovereign spreads and found VIX index to be positively moderately (60\%) correlated with the subject matter. The regression on the constructed principal components was run, too. Several regressors were considered, notably local economy measures such as local stock market and strength of the local currency. It is interesting that the study does not include the US as a sample country, which allowed the researchers to use US market health measures as the proxies of the global economy. They motivate the selection as most of the US economy turbulences have the contagion on the global economy too. Of course, other measures were included as well. Results point out that the global macro conditions rather the country specific ones influence the credit risk premium component embedded into the sovereign CDS spreads. In addition, using the similar methodology as \citet{pan:singleton:2008}, \citet{longstaff:pan:pedersen:singleton:2011} conducted the sovereign credit risk premium decomposition and found global economic factors (stock market and volatility premium) to impact the credit premium component statistically significantly. Finally, the researchers underlined scarcity of the empirical literature on the topic of the sovereign credit risk, which lays additional motivation to examine the credit risk measures as determinants of the sovereign curve. 
+
+Continuing about the market volatility empirical findings, the study by \citet{christensen:lopez:rudebusch:2016} aimed to examine the factors which determine the premium embedded into the inflation protection option in TIPS bonds. They found that the VIX risk gauge was its main source. Another study conveys the evidence about market volatility impacts on sovereign curve. The research by \citet{moench:soofi:siavash:2022} takes the step forward alternative to the traditional path by deepening into modelling of second moment of the yields. On top of the conventional first and second principal components which explain well the major share of the yield curve, they add the yield news shock (which is orthogonal to the yields simultaneously and have the delayed impact on the yield curve). In turn, such shock is found to be correlated with VXO implied option volatility index which pushes the conclusion of world financial market volatility could be a major driver of the yield curve volatility. Shifting the focus towards the aggregate market health measures, such as conventional market indices or CDS aggregate indices. \citet{ang:longstaff:2013} model the systemic credit shock based on the sovereign CDS spreads and then run the regression on it. They found that the growth of the major stock indices was negatively associated with the systemic sovereign credit risk in both the US and Europe. On top of that, the aggregate CDS hedging activity index such as CDX for US or iTraxx for Europe were found to have positive relationship with the sovereign credit shock, Again recalling the VIX mentioned so many times, the same research found the negative correlation between VIX and US sovereign credit risk motivating it with the capital flows into the safe heaven assets, like US treasuries. This provides the direct evidence on the investors' behaviour in case of market wide distress, supporting the proposed rationale of the credit risk premium consideration. 
+
+If one talks about the world market instabilities, of course 2008 financial crisis comes first to one's mind. It was contagious to other countries and Europe state was not the exception. There are empirical sources describing the sovereign default risk rising in European states and how the ECB was mitigating the domino spillovers on the trust to euro sovereign debt \citep{buraschi:whelan:2016, krishnamurthy:nagel:vissingjorgensen:2018}. In particular the European sovereign bond crisis 2010-2013 urged the emergence of the empirical evidence on how much of the default risk compensation the investors were demanding for lending to the state. For example, study by \citet{krishnamurthy:nagel:vissingjorgensen:2018} was novel to apply the event study on the decomposed premiums of the European sovereign debt. They analysed how much effect the financial markets anticipated from ECB unconventional policy campaigns (SMP, OMP, LTRO). In other words, they analysed the market response which reflected in how much the yields moved during the two day window after announcement of the campaigns. The study identifies the major role of the default risk premium in yields decomposition while underlying the significant reduction of the stated premium after ECB policy announcements. While pursuing different economic rationale, \citet{costain:nuno:thomas:2025} also find the evidence of the credit risk premium role in the bond yields. They contribute to the current literature by extending the workhorse model proposed by \citet{vayanos:vila:2021} by allowing the credit default compensation channel for the preferred-habitat risk-averse investors in sovereign debt market. In addition to the term premium compensation for the duration exposure on the market, they mark that some European states are not completely default free and hence some European sovereign debt holding must be compensated with the credit risk premium. To support this, also \citep{ang:longstaff:2013}. find the numerical evidence of how much the credit default risk has spiked in 2008-2009 and post well-known event in Europe states like Greece, Ireland, Italy, Portugal and Spain. Continuing, \citet{costain:nuno:thomas:2025}  elaborate the credit risk premium component compensation exactly on the example of Italian sovereign debt. They show that the sovereign spread between the states can be decomposed into expected default loss and credit risk premium. They interpret the German and Italian duration risk (term premium) being roughly the same due to Germany's debt being almost default free and due to both countries sharing same monetary policy regulations. This allows to infer the default probabilities from the yield curve. One of the most interesting findings is that the credit risk premium is attained to roughly 3/4 of the Germany-Italy spread, meaning, the investors, again, require the compensation for the sovereign "risk-free" debt which is directly embedded into the produced yield curve. 
+
+\begin{comment}
+\subsection{European Sovereign bond crisis 2011-2013}
+
+Additional evidence on why the credit risk is a motivated guess variable for the determinant of the yield curve. 
+\end{comment}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Methodology}\label{ch:method}
+
+\section{Motivation for the methodology} \label{sec:methodmotivation}
+
+Methodologically, the purpose of this study is to keep the empirical framework fairly simple and straightforward while being both financially and econometrically sensible. One of such candidates can be framework proposed by \citet{ang:piazzesi:2003}: diagonal restricted dynamics of the latent variables, Gaussian dynamics of the short rate and the affine feature of the resulting bond pricing framework. Such modelling is replicable thanks to its wide-spread application in empirical literature. Most importantly, the common affine framework was augmented by observed macro variables. In addition, the conventional affine no-arbitrage term structure modelling allows the flexibility with parameters in the covariance matrices of the transition and measurement equations, which allows to assert for the different market dynamics. Moreover, the benefit of the affine framework is that it allows the alternative selections of the short rate process, as long as it keeps the affine convention.  
+
+%Also, refer to the paper by \citep{krishnamurthy:nagel:vissingjorgensen:2018}  on how they isolate Expectation hypothesis + term premia components of the bond yields by assuming them to be reflected in EONIA swap rates.
+
+However, in the light of the reviewed literature, the natural recommendation would be to leverage the Arbitrage Free Nelson Siegel model with its ability to accommodate the financial pricing and statistical forecasting power \citep{christensen:diebold:rudebusch:2011}. The model is affine-class with the necessary restrictions imposed on the original affine framework to ensure the tractability of the familiar Nelson-Siegel factor loadings in the derived yield formulation. Similarly, the model allows both parsimonious and more flexible representation, but the parsimonious one is found to be more favorable for the out of sample forecasting. Yet, it was noted that the affine class of models relying on the cross-section of yields representing the state vector cannot fully explain the bond risk premia which is driven by the alternative hidden factor not present in the current yield curve \citep{duffee:2011}. This naturally urges the inclusion of the risk factors which potentially impact the investors' decision investing in the bonds. Similar to that argument, \citet{ang:piazzesi:2003} motivated the inclusion of macro factors as the orthogonal variables to already existent level, slope and curvature. Such decision resulted in higher empirical power of the model than one from the comparable conventional affine model.
+
+Given both facts stated above, would it be logical and natural to combine the working workhorse model of Arbitrage Free Nelson Siegel with the additional factors, not belonging to the yield curve? Repeating the analysis conducted by \citet{ang:piazzesi:2003} would bring no additional economical rationale but what if financial factors would be included? Following the motivation of Ang and Piazzesi, they stated that the additional vector of latent component (level, slope and curvature) was explaining the remaining unexplained yield curve variation left by macro-variables. However, based on the reviewed literature, the common choice is to model the yield curve being driven primarily by the latent factors. Hence, in this case, the assumption is the financial factors may bring additional power to the model as they may represent the risk compensation factors investors demand for holding the government bonds. To summarize, the current research aims to leverage the existing mechanics developed by \citet{christensen:diebold:rudebusch:2011} and also add into the blend the two additional financial risk factors to test whether their inclusion increases the explanatory and the forecasting power of the model. Notably, based on the reviewed literature the following factors are credit risk and the market instability section \ref{sec:creditvix}.
+
+One may question the novelty of the proposed study, while there already exists the studies examining the sovereign credit risk and its impact on the yield curve, for example, the study by \citep{krishnamurthy:nagel:vissingjorgensen:2018}. However, the core emphasis in the latter is to determine how well the default, redenomination and local segmentation risks explain the sovereign bond yield spreads. They take the difference between the bond yields and EONIA swap rates motivating such operations to isolate the additional premium required on top of for expected future yields, including term premium. In fact, they pursue rather economical reasoning goal, directly stating the research goal to corroborate the impact Unconventional ECB mitigation policies on the sovereign defaultable bonds. In contrast, the current research aims to identify how well on average the default risk and the market instability explain and forecast the yield curve. 
+
+To elaborate further on the differences of this study with \citep{krishnamurthy:nagel:vissingjorgensen:2018}, despite the currently proposed methodology may be interpreted as similar, there are visible technical differences which reflect the purpose and financial intepretation of the two paths. The commonly used approach in macro-finance term structure models is to represent the yield curve with level, slope and curvature via the latent state vector (which reflects the affine composition) and extend it with the additional macro-variables as in \citet{ang:piazzesi:2003}. %\textbf{Placeholder: Also check the papers that reference Ang Piazzesi 2003 to get the understanding of empirical models used in MTSM and how well the proposed model performs empirically}.
+In contrast, \citep{krishnamurthy:nagel:vissingjorgensen:2018} define a different path as they do not use principal components of the yield curve. Instead they identify the economically interpretable latent components of the sovereign curve, specifically sovereign default, redenomination and market segmentation risks translated into premiums. Then the transition equation defines the time-series dynamics of these latent components while their final identification in the yield curve is achieved via the measurement equation. They translate the factor loading matrix obtained from the transition equation with help of loading matrix which serves an identification purpose literally switching on and off the specific risk channels according to the economic rationale of the examined instruments. Finally, both papers by \citet{ang:piazzesi:2003} and \citep{krishnamurthy:nagel:vissingjorgensen:2018} represent the macro-economic rationale behind it, while the purpose of this study is to stick with the financial rationale impacting the investment decision making, more importantly to identify if the yield curve actually contains the compensation for the newly proposed factors. Further step would be to measure the impact of both on the yields, similar to what for example \citet{moench:soofi:siavash:2022} do. 
+
+It is essential to elaborate further on the question why does the current research not consider the macro-economic variables as part of the yield curve modelling mechanism? First and foremost, the inclusion of widely used macro factors (like inflation and real economy proxies) is repeated widely in empirical literature and found to increase the explanatory power of the longer end of the curve, which would add little or no evidence in this regard. Second, the application of such model is intended to be practical, replicable and fairly straightforward, while the macro variables require the more fundamental rationale behind the selection of variables and fitting in the equilibrium rationales. 
+
+
+\section{Data}
+
+\subsection{Yield Curve Data}
+
+\begin{comment}
+\begin{itemize}
+ \item\citet{longstaff:pan:pedersen:singleton:2011}: sample countries include Brazil, Bulgaria, Chile, China, Columbia, Croatia, Korea, Malaysia, Mexico, Philippines, Poland, Russia, S. Africa, Thailand, Turkey
+ \item\citet{pan:singleton:2008}: sample countries include Mexico, Korea, Turkey
+ \item\citep{ang:longstaff:2013}: find the vulnerability of Greece, Portugal, Ireland, Italy, Spain and Belgium to the sovereign credit systemic risks. 
+\end{itemsize}
+
+\end{comment}
+
+The current research focuses on the sovereign curve modelling and forecasting for the several reasons. First, the major share of the reviewed literature focuses on the treasuries and the government curves. Second, the data availability and interpretation improves significantly in case of sovereigns, as in case of corporates this would impose additional difficulties with the dimensionality reduction (followed by the interpretation of the reduced dataset) and pricing information on the corporate securities. Based on the practice, the corporate bond price history is often more complex to obtain due to, for example, changes in identifiers caused by the re-opening, expiration/maturity or default of the bonds. In other words, the composition of the corporate dataset would be a separate challenge to solve. 
+
+Data has been iterative re-extracted from Bloomberg Terminal with assistance of customer support team. Sovereign zero-coupon yield curve is identified with "GC...Z" ticker family, while being constructed by Bloomberg itself. The curves represent the spot zero rates derived from the curve stripping. The quotes provided are annualized and continuously compounded, denominated in percentage points. The produced curves follow ACT/365 day-count convention. 
+
+The empirical literature spans many countries, but most repeatable ones are Mexico, Korea and Turkey from non EU geography \citet{longstaff:pan:pedersen:singleton:2011, pan:singleton:2008} and Greece, Portugal, Ireland, Italy, Spain and Belgium from EU \citep{ang:longstaff:2013}. To preserve the economical tractability of the results it is sensible to avoid the mismatch between the currencies and instead proceed with European country dataset spanning euro denominated bonds. The resulting zero-coupon sovereign yield curve dataset composes selection with Finland, Germany, Ireland, Italy, the Netherlands, Portugal, and Spain. For each country, the available maturity structure includes 3-month and 6-month yields, annual maturities from 1 to 10 years, and longer maturities of 15, 20, and 30 years. Table~\ref{tab:sovereign_maturities} summarizes the maturity coverage. The dataset is available 2000-01-03 to 2026-10-30 with daily frequency. Although sovereign yield curve data for Greece were available from Bloomberg, Greece was excluded from the final sample for the reasons of shorter time period coverage and notable outliers.
+
+\begin{table}[htbp]
+\centering
+\caption{Sovereign zero-coupon yield curve maturities}
+\label{tab:sovereign_maturities}
+\begin{tabular}{ll}
+\hline
+\textbf{Country} & \textbf{Maturities covered} \\
+\hline
+Finland     & 3M, 6M, 1Y-10Y, 15Y, 20Y, 30Y \\
+Germany     & 3M, 6M, 1Y-10Y, 15Y, 20Y, 30Y \\
+Ireland     & 3M, 6M, 1Y-10Y, 15Y, 20Y, 30Y \\
+Italy       & 3M, 6M, 1Y-10Y, 15Y, 20Y, 30Y \\
+Netherlands & 3M, 6M, 1Y-10Y, 15Y, 20Y, 30Y \\
+Portugal    & 3M, 6M, 1Y-10Y, 15Y, 20Y, 30Y \\
+Spain       & 3M, 6M, 1Y-10Y, 15Y, 20Y, 30Y \\
+\hline
+\end{tabular}
+\end{table}
+
+
+\subsection{Credit Risk and Market Volatility variables}
+For the current study, sovereign credit risk and market instability proxies are chosen based on the reviewed empirical literature. First, let us present the rationale for selection of sovereign credit risk proxy. The sovereign CDS spreads provide the direct measure of the state credit risk comparing to the sovereign spreads due to the variety of other macro factors determining the latter one, which may blur the credit risk component \citep{ang:longstaff:2013}. However, \citep{krishnamurthy:nagel:vissingjorgensen:2018} argue that CDS is not the direct proxy of the default risk of the sovereign state, due to the several reasons. First, CDS might not even trigger in case the default like event occurs, such as debt restructuring or denomination. Second, the history of ECB mitigations during 2010-2013 crisis indicates that investors would be relieved in case the bank would guarantee the repurchase of the defaultable bond which would artificially lower the CDS rates while the real default risk situation would not change. However, these two reasons are purely economical while the goal of this current study is to measure the investors' perception on the sovereign credit risk and if CDS premium contains additional information to predict the yield curve state. 
+
+Alternatively, other sources of the credit instability in the country can be used. Several sources refer to the vulnerability of the sovereign debt market during post 2008-crisis period \citep{ang:longstaff:2013, buraschi:whelan:2016}. In fact, the Euro sovereign bond crisis was called to be the systemic shock happening across the euro state due to the shared vulnerability as a unite mechanism \citep{ang:longstaff:2013}. Ang \& Longstaff  provide the detailed motivation why the US and Europe are considered economically similar and why the state-like economic composition may have the contagious effect in case of the systematic credit shock. This can motivate the application of iTraxx CDS index as a market-wide credit risk activity proxy for Europe. However, daily observations are available from September 2011 onward which would structurally limit the estimation window for the current research. Hence, due to the short time period coverage of corporate iTraxx indices, sovereign CDS contracts are favoured instead.
+
+First, let's discuss the data availability for the sovereign credit proxy. Time series for of CDS spread (measured in bps) for EUR and USD denominated sovereign five-year contracts were obtained for each country in scope. However, as in case of corporate CDS, coverage does not span full sovereign yield curve window. Despite the examination of other curve maturity nodes for EUR-denominated CDS contracts sufficiently consistent coverage was available only for the five-year benchmark maturity. The EUR-denominated five-year CDS series begin on 2012-12-19. Moreover, Italian EUR CDS series begins only on 2018-08-30, making it unsuitable for constructing a consistent longer cross-country panel. Consequently, relying exclusively on EUR-denominated CDS contracts would restrict the common estimation period to the post-2012 sample and reduce the time-series dimension of the analysis considerably. To mitigate this loss of observations, five-year sovereign CDS series quoted in USD were extracted as alternative measures of sovereign credit risk. The individual USD series begin between 2003-03 and 2008-09. A complete cross-country panel for all seven available countries can be constructed from 2008-09-05 onwards. 
+
+Now, given the data in our disposal, there are two alternative ways to construct time series sample for sovereign CDS: either use USD-denominated contracts to fill the missing time series gaps in the beginning (accommodating for approximately 1100 added daily observations per country) or use solely USD-denominated time series. According to Bloomberg Support, CDS contracts denominated in different currencies are not necessarily directly interchangeable, as their quoted spreads may differ due to currency-related pricing effects, liquidity conditions, and differences in market-data contributors. Bloomberg Support further noted that historical CDS coverage and reliability can depend on the selected pricing source, with certain contributed or proxy-based series exhibiting sparse observations or artificially constant values. To avoid the potential distortion caused by aforementioned factors, the USD-only time series is selected for the analysis. Table below summarizes the ticker and coverage information for the obtained sovereign CDS data. The quote CBIL signifies London intraday pricing quotation. 
+
+Regarding the market instability proxy, the empirical literature widely uses VIX/VOX volatility indices sometimes to benchmark market uncertainty and turbulences, sometimes even global instabilities \citep{pan:singleton:2008, longstaff:pan:pedersen:singleton:2011, moench:soofi:siavash:2022, ang:longstaff:2013}. In addition, VSTOXX volatility index is used as an alternative proxy for Europe \citep{jeanneret:2015}. Both VIX and VSTOXX data were extracted from Bloomberg with the closing daily prices starting from the year of 2000. As current research focuses exclusively on European sovereign yield curve modelling, VSTOXX is favoured to VIX. 
+
+\begin{comment}
+
+In particular, the difference between USD- and EUR-denominated CDS spreads may contain a sovereign quanto component reflecting the interaction between sovereign default risk and exchange-rate risk \citep{augustin:chernov:song:2020}. Therefore, the USD-denominated spread is interpreted as a market-based measure of sovereign credit-risk conditions rather than a currency-neutral measure of default risk.
+
+\end{comment}
+
+\subsubsection{Short Rate Proxy}
+
+
+\begin{comment}
+\Paragraph{Motivation for selection}
+**Add the reason why it is a good proxy**. 
+
+Market-specific risk. Whether unsecured overnight borrowing costs adequately represent the short end of Finnish sovereign yields
+\end{comment}
+
+In the reference framework by \citet{ang:piazzesi:2003}, the observed annualized, continuously compounded one-month Treasury yield is used in the short-rate regression. The estimated short-rate coefficients, $\delta_0$ and $\delta_{11}$, are subsequently scaled by a factor of $1/12$ to express them in monthly units, consistent with the model's one-month pricing period. Equivalently, this adjustment could be performed on the observed short-rate series before OLS estimation, yielding the same estimated coefficients in monthly units.
+
+The selected short-rate proxy for the current research is provisionally constructed from the historical EONIA and €STR benchmark series. In Bloomberg terminal, both are quoted as annualized overnight interest rates using simple interest and the ACT/360 day-count convention, rather than as continuously compounded rates. To preserve consistency with the discrete-time affine term-structure framework of \citet{ang:piazzesi:2003}, the observed benchmark must be converted into a continuously compounded rate expressed over one model period.
+
+Under the proposed convention of 260 standardized business-day periods per year, the transformation is
+
+\[
+r_t^{model}
+=
+\frac{365}{260}
+\ln\left(1+\frac{R_t}{360}\right),
+\]
+
+where \(R_t\) denotes the annualized benchmark rate expressed in decimal units. This transformation first converts the simple ACT/360 overnight quotation into an annualized continuously compounded equivalent using an ACT/365 basis, and subsequently expresses it over one standardized model period, which is one business day. 
+
+\Paragraph{Historical publication conventions and rate availability.} An important consideration is the timing of the short-rate observations, since the one-period short rate enters the discount factor \(p_t^1=e^{-r_t}\). The rate used for pricing must therefore be consistent with the information available at the specified valuation time.
+
+Before October 2019, EONIA represented the volume-weighted average of eligible unsecured overnight interbank lending transactions executed during the reference business day. The fixing was published on the evening of the same day, at approximately 19:00 CET. In contrast, €STR reflects unsecured overnight wholesale borrowing transactions by euro-area banks. Its publication takes place at 08:00 CET on the following TARGET business day, allowing the underlying transactions to be reported and validated by the ECB.
+
+Following the benchmark reform implemented on 2 October 2019, EONIA was calculated as €STR plus a fixed spread of 8.5 basis points. Consequently, its publication also moved to the following TARGET business day, at approximately 09:15 CET. EONIA was subsequently discontinued in January 2022. The construction of a consistent historical EONIA–€STR series therefore requires consideration of both the methodological transition and the difference between the benchmarks' underlying markets.
+
+\Paragraph{Transition from EONIA to ESTR - implications} 
+he relation EONIA = €STR + 8.5 bps applies to the reformed EONIA methodology, not automatically to original EONIA before October 2019.
+
+\Paragraph{Bloomberg historical data indexing} According to Bloomberg Support, historical observations retrieved through `PX_LAST`, including the Excel `BDH` function, are indexed by the benchmark's effective or reference date rather than its publication timestamp. For example, the €STR fixing calculated from Monday's transactions is published on Tuesday morning but appears under Monday's date in the Bloomberg historical time series. Thus, the observation date identifies the period represented by the fixing, not necessarily the date on which the information became available to market participants.
+
+\Paragraph{Implications for time-series alignment} Assuming a market valuation cutoff of approximately 17:30 CET the latest, neither the original EONIA fixing nor the €STR fixing for business day \(t\) would have been publicly available at the valuation time on that same day. Original EONIA was published at approximately 19:00 CET on day \(t\), while €STR and reformed EONIA were published on the following TARGET business day.
+
+Therefore, despite the differences in publication schedules, both benchmarks require an adjustment when constructing the information set available at the 17:30 valuation cutoff. Since Bloomberg indexes historical observations by reference date, a practical approach is to shift the benchmark fixing values forward by one eligible business observation, while preserving the original reference dates in the raw dataset.
+
+For example, the short-rate information available at the close of Monday would ordinarily be the fixing referring to the preceding business day. This alignment prevents the use of benchmark observations that had not yet been published at the assumed valuation time.
+
+However, the shifted series represents the latest publicly available overnight fixing, which is not necessarily identical to the contemporaneous one-period risk-free discount rate. The suitability of this approximation for the affine pricing framework remains a separate methodological consideration.
+
+\begin{comment}
+\Paragraph{Weekend and holiday accrual — to be added.}
+
+
+\Paragraph{Historical splice - how two series will be combined}
+Whether both series have gaps, exceptional observations or revised fixings
+\end{comment}
+
+
+\subsubsection{Data manipulations and time series alignment}
+
+The market-wide risk variables provide substantially better temporal coverage than the sovereign CDS series. VSTOXX is available over the full sovereign yield curve sample from 2020-01-03 to 2026-10-30. Neither source series contains internal missing observations. Nevertheless, differences between the trading calendars produce 169 unmatched yield curve dates for VSTOXX and 219 within-sample unmatched dates for VIX. Constructing the final estimation sample will therefore require harmonising the trading-day indices with the government curve time series. This may involve removing non-common dates or carrying the most recently observed index value forward over market-calendar gaps. 
+
+\begin{itemize}Sovereign yields
+\item Joined the two historical exports into one time series and sorted the dates.
+\item Converted Bloomberg error entries and nonnumeric values into missing values.
+\item Identified each series’ country and maturity, and excluded Greece.
+\item Kept the remaining yield values unchanged—no smoothing, outlier removal or filling of missing values.
+\item For descriptive statistics, pooled observations across countries within each maturity.
+\end{itemize}
+
+\begin{itemize}Sovereign CDS
+\item Selected the EUR CDS closing quotes (PX_LAST) and the USD CDS series for the same seven countries.
+\item Matched the series by country and date.
+\item Used EUR quotes wherever available, filling their gaps with USD quotes.
+\item Applied no additional currency conversion, averaging or adjustment between the two sources.
+\item Recorded whether each merged observation came from EUR or USD.
+\item Removed the initial period before all seven countries had CDS observations: 5 September 2008.
+\end{itemize}
+
+\begin{itemize}VIX and VSTOXX
+\item Read the existing exported series, converted dates and values into usable formats, and sorted by date.
+\item Kept their values unchanged. VIX came from the column labelled “VIX Last Price EUR”; VSTOXX came from “VSTOXX Last Price.”
+\item Did not interpolate or carry earlier values forward.
+\item For the correlations, I then kept only dates when every yield series, all seven merged CDS series, VIX and VSTOXX were observed. This gave 4,492 common dates, from 5 September 2008 to 1 September 2026. Correlations used the levels, not daily changes.
+\end{itemize}
+
+
+\subsubsection{Descriptives}
+
+\begin{table}[htbp]
+\centering
+\caption{Yield correlations with financial risk factors}
+\label{tab:yield_riskfactor_correlations}
+
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Maturity} &
+\textbf{Sovereign CDS} &
+\textbf{VIX} &
+\textbf{VSTOXX} \\
+\midrule
+3M  & 0.202 & 0.116  & 0.085 \\
+6M  & 0.298 & 0.117  & 0.108 \\
+1Y  & 0.530 & 0.108  & 0.157 \\
+2Y  & 0.683 & 0.092  & 0.188 \\
+3Y  & 0.711 & 0.090  & 0.206 \\
+4Y  & 0.715 & 0.088  & 0.219 \\
+5Y  & 0.729 & 0.079  & 0.224 \\
+6Y  & 0.739 & 0.068  & 0.224 \\
+7Y  & 0.740 & 0.059  & 0.225 \\
+8Y  & 0.736 & 0.052  & 0.228 \\
+9Y  & 0.712 & 0.048  & 0.230 \\
+10Y & 0.701 & 0.043  & 0.229 \\
+15Y & 0.685 & 0.030  & 0.227 \\
+20Y & 0.659 & 0.022  & 0.222 \\
+30Y & 0.638 & -0.003 & 0.194 \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.2cm}
+
+\begin{minipage}{0.92\textwidth}
+\footnotesize
+\textit{Notes:} Pearson correlations are calculated in levels. Sovereign CDS is
+matched to the corresponding country yield. The pooled correlations combine
+cross-country and time-series variation. EUR-denominated CDS observations are
+used where available, while USD-denominated CDS observations fill gaps; no
+date filling or interpolation is applied. The common sample covers
+2008-09-05 to 2026-09-01, corresponding to 4,492 observed dates,
+31,444 country-date observations, and seven countries.
+\end{minipage}
+
+\end{table}
+
+Table~\ref{tab:yield_riskfactor_correlations} provides an initial descriptive assessment of the relationship between sovereign yields and the proposed financial risk factors. Sovereign CDS spreads display relatively strong positive correlations with yields, particularly across the intermediate and long maturities, while VIX and VSTOXX exhibit smaller but generally positive associations. Already at the correlation stage, these patterns provide encouraging preliminary evidence that sovereign CDS, VIX, and VSTOXX may contain information relevant for yield curve dynamics and therefore motivate their inclusion in the subsequent empirical models. However, these correlations are purely descriptive and do not by themselves establish incremental explanatory or forecasting power.
+
+
+\section{Empirical Model}
+
+\subsection{Reference model - \citep{ang:piazzesi:2003} discrete-time Gaussian affine specification}
+
+The proposed extension of the continuous-time AFNS framework requires a careful treatment of the continuous-to-discrete transformation, the conditional state distribution, and the corresponding state-space estimation procedure. This means that augmenting the AFNS state vector with observable financial factors requires ensuring that the transition and measurement equations remain internally consistent with no-arbitrage pricing, while keeping the bond price and yield equations affine. Developing these derivations rigorously may therefore impose a substantial mathematical and computational burden relative to the scope of the thesis. Moreover, such empirical setup would impose additional computational burden on Kalman-filter and maximum-likelihood estimation framework, if one-step estimation is preferred.
+
+If the continuous-time AFNS extension proves unnecessarily demanding, an alternative specification is to adopt a discrete-time Gaussian affine framework following \citet{ang:piazzesi:2003}. The central economic modification would remain unchanged: the observable macroeconomic factors used in their original specification would be replaced by observable financial-risk variables, while the remaining econometrical framework would stay identical as in the original paper.
+
+\begin{comment}
+A generic Gaussian state process can be represented as
+
+\begin{equation}
+F_{t+1}
+=
+\mu
++
+\Phi F_t
++
+\Sigma \varepsilon_{t+1},
+\qquad
+\varepsilon_{t+1}
+\sim N(0,I),
+\end{equation}
+
+where the augmented state vector contains both yield curve information and the observable financial factors. Specifying the dynamics directly in discrete time avoids the need to derive the continuous-to-discrete transition matrix
+
+\begin{equation}
+e^{-K^P\Delta t}
+\end{equation}
+
+and the corresponding innovation covariance
+
+\begin{equation}
+Q
+=
+\int_0^{\Delta t}
+e^{-K^Ps}
+\Sigma\Sigma'
+e^{-(K^P)'s}
+\,ds.
+\end{equation}
+\end{comment}
+
+An additional advantage of the approach of \citet{ang:piazzesi:2003} is that they use two-step estimation procedure, which is computationally much simpler than the one-step approach with Kalman filter. Rather than estimating all parameters of the term structure model simultaneously by maximum likelihood, the parameters in the observable-factor dynamics and their contribution to the short rate are estimated first, for example with OLS like \citet{ang:piazzesi:2003} do in their research. In the second step, these previously estimated parameters are held fixed and the remaining parameters of the affine term structure model, including those associated with the latent factors and risk-price dynamics, are estimated using maximum likelihood. 
+
+\begin{comment}
+
+The procedure substantially reduces the dimensionality of the nonlinear optimization
+problem and avoids estimating the complete set of highly persistent
+term structure parameters simultaneously. This is particularly useful
+because the likelihood surface of affine term structure models can be
+flat in some dimensions and highly sensitive to starting values.
+
+The same principle could be adopted in the proposed empirical
+application. In the first stage, the time-series dynamics of the
+observable financial-risk factors could be estimated separately using a
+Gaussian VAR or related linear specification. In the second stage, the
+estimated financial-factor dynamics would be treated as fixed while the
+remaining parameters governing the yield curve and risk-premium
+components are estimated.
+
+A similar distinction between one-step and two-step estimation appears in
+the Dynamic Nelson-Siegel literature. \citet[Chapter~2.4] {diebold:rudebusch2013} discuss alternative DNS estimation procedures.
+Under two-step estimation, the Nelson-Siegel factors are first estimated
+cross-sectionally at each observation date and their time-series dynamics
+are subsequently estimated in a separate step. In contrast, one-step
+state-space estimation jointly estimates the yield curve factors and
+their dynamics, typically using the Kalman filter and maximum likelihood.
+
+From a statistical perspective, one-step estimation is generally
+preferable because the cross-sectional and time-series dimensions of the
+model are estimated jointly and uncertainty from the first-stage factor
+estimation is incorporated directly into the likelihood. Nevertheless,
+the two-step procedure is substantially simpler to implement and reduces
+the computational and numerical burden of the estimation.
+
+\end{comment}
+
+\paragraph{One model period}
+
+
+\subsection{State vector and factor dynamics}
+
+\subsubsection{State vector formulation}
+Following \citet{ang:piazzesi:2003}, the model contains two observable financial factors, collected in $f_t^o$, and three latent yield-curve factors, collected in $f_t^u$. At this stage, the contemporaneous factor vector is denoted by
+\[
+F_t
+=
+\begin{pmatrix}
+f_t^o\\
+f_t^u
+\end{pmatrix},
+\]
+where
+\(
+f_t^o\in\mathbb{R}^{2}, f_t^u\in\mathbb{R}^{3}, F_t\in\mathbb{R}^{5}.
+\)
+The vector $F_t$ is used here only to describe which contemporaneous factors enter the model. In generic form, the joint factor dynamics can be represented as
+\begin{equation}
+F_t
+=
+\Phi_0
++
+\Phi_1F_{t-1}
++\cdots+
+\Phi_pF_{t-p}
++
+\Theta u_t,
+\qquad
+u_t \overset{iid}{\sim} N(0,I).
+\label{eq:joint_var}
+\end{equation}
+The observable block is intended to capture financial conditions related to credit risk and market instability, while the latent block represents the conventional level, slope, and curvature dimensions of the yield curve. Conceptually,
+\[
+F_t
+=
+\begin{pmatrix}
+\text{VIX}_t\\
+\text{CDS}_t\\
+L_t\\
+S_t\\
+C_t
+\end{pmatrix}.
+\]
+More generally, the observable and latent components are written as
+\[
+f_t^o
+=
+\begin{pmatrix}
+Z_{1,t}\\
+Z_{2,t}
+\end{pmatrix},
+\qquad
+f_t^u
+=
+\begin{pmatrix}
+L_t\\
+S_t\\
+C_t
+\end{pmatrix},
+\]
+where $Z_{1,t}$ and $Z_{2,t}$ denote the selected financial-risk factors.
+
+For the subsequent parameterization, estimation, pricing, and forecasting, the model is rewritten in first-order companion form. The corresponding state vector is denoted by $X_t$ and partitioned as
+\[
+X_t
+=
+\begin{pmatrix}
+X_t^o\\
+X_t^u
+\end{pmatrix}.
+\]
+Because the observable factors follow a VAR(5), the observable companion-state block contains the current values and four lagged observations,
+\[
+X_t^o
+=
+\begin{pmatrix}
+f_t^o\\
+f_{t-1}^o\\
+f_{t-2}^o\\
+f_{t-3}^o\\
+f_{t-4}^o
+\end{pmatrix}
+\in\mathbb{R}^{10}.
+\]
+The latent factors follow a first-order autoregressive process and therefore enter the companion state only through their contemporaneous values,
+\(
+X_t^u
+=
+f_t^u
+\in\mathbb{R}^{3}.
+\)
+Hence, the complete state vector used in the subsequent affine term structure model is
+\[
+X_t
+=
+\begin{pmatrix}
+X_t^o\\
+X_t^u
+\end{pmatrix}
+\in\mathbb{R}^{13}.
+\]
+The distinction between $F_t$ and $X_t$ is therefore purely notational and dimensional: $F_t$ denotes the contemporaneous five-factor representation, whereas $X_t$ denotes the corresponding $13$-dimensional first-order companion state used in the parameterization and estimation of the model.
+
+\subsubsection{Observed factors}
+The dynamics of the two blocks are specified separately. The observable financial factors are assumed to follow a VAR(5) process,
+\begin{equation}
+f_t^o
+=
+c_o
++
+\Phi_1^of_{t-1}^o
++
+\Phi_2^of_{t-2}^o
++
+\Phi_3^of_{t-3}^o
++
+\Phi_4^of_{t-4}^o
++
+\Phi_5^of_{t-5}^o
++
+\Omega u_t^o,
+\qquad
+u_t^o \overset{iid}{\sim} N(0,I_2).
+\label{eq:financial_var}
+\end{equation}
+The coefficient matrices matrices $\Phi_j^o$, $j=1,\ldots,5$, are unrestricted and govern the dynamic interaction and persistence of the observable financial factors across the five lagged periods, while $\Omega$ determines the contemporaneous covariance structure of their innovations. The coefficient matrices $\Phi_j^o$ have a form of
+\[
+\Phi_j^o =
+\begin{pmatrix}
+\phi_{11,j}^o & \phi_{12,j}^o\\
+\phi_{21,j}^o & \phi_{22,j}^o
+\end{pmatrix},
+\qquad j=1,\ldots,5.
+\]
+The unrestricted structure allows the two observable financial factors to affect both their own future values and each other across lagged periods. This is economically relevant in the present setting because changes in sovereign credit-risk conditions may occur jointly with changes in broader market uncertainty, while neither direction of dynamic interaction is restricted a priori.
+
+Following \citet{ang:piazzesi:2003}, the contemporaneous shock-loading matrix is specified as lower triangular,
+\[
+\Omega =
+\begin{pmatrix}
+\omega_{11} & 0\\
+\omega_{21} & \omega_{22}
+\end{pmatrix}.
+\]
+Since the primitive innovation vector has identity covariance,
+\(
+\operatorname{Var}(u_t^o)=I_2,
+\)
+the covariance matrix of the observable-factor innovations is
+\(
+\operatorname{Var}(\Omega u_t^o)
+=
+\Omega\Omega'.
+\)
+The lower-triangular form of $\Omega$ provides an identified Cholesky-type parameterization of the contemporaneous innovation covariance matrix, following the normalization employed by \citet{ang:piazzesi:2003}. This restriction concerns the statistical identification of the shock-loading matrix and does not by itself require a structural causal interpretation of the ordering of the financial factors.
+
+\subsubsection{Unobserved factors}
+Following the parsimonious latent-factor specification of \citet{ang:piazzesi:2003}, the latent yield curve factors are assumed to follow a first-order autoregressive process,
+\begin{equation}
+f_t^u
+=
+c_u
++
+\rho f_{t-1}^u
++
+u_t^u,
+\qquad
+u_t^u \overset{iid}{\sim} N(0,I_3).
+\label{eq:latent_ar1}
+\end{equation}
+Here, $\rho\in\mathbb R^{3\times3}$ is the latent transition matrix. Following \citet{ang:piazzesi:2003}, it is restricted to lower-triangular form,
+\[
+\rho =
+\begin{pmatrix}
+\rho_{11} & 0 & 0\\
+\rho_{21} & \rho_{22} & 0\\
+\rho_{31} & \rho_{32} & \rho_{33}
+\end{pmatrix}.
+\]
+Hence, the latent factor vector depends only on its immediately preceding state, while interaction among the three latent factors is allowed through the off-diagonal elements of \(\rho\). The lower-triangular restriction is imposed for identification rather than as an economic restriction on the underlying yield curve dynamics. \citet{ang:piazzesi:2003} mention that such representation is the most common for Gaussian case. 
+
+In addition, the latent factors are unobserved, rotations and rescalings of the latent state vector can otherwise produce observationally equivalent representations of the yield curve. Following \citet{ang:piazzesi:2003}, the lower-triangular transition matrix together with the normalization
+\(
+\operatorname{Var}(u_t^u)
+=
+I_3
+\)
+selects an identified representation of the Gaussian latent-factor system.
+
+The identity covariance normalization implies that the primitive latent innovations are standardized to have unit variance and zero contemporaneous covariance,
+
+\[
+\operatorname{Var}(u_{i,t}^u)=1,
+\qquad
+\operatorname{Cov}(u_{i,t}^u,u_{j,t}^u)=0,
+\quad i\neq j.
+\]
+This normalization is not driven by economical reasons either. Rather, because the latent factors are not directly observed, their scale and orientation are not uniquely determined by the observed yields. Rescaling a latent factor while correspondingly adjusting its factor loadings can leave the implied yield curve unchanged. Normalizing the innovation covariance to the identity matrix therefore fixes the scale of the latent shocks and avoids observationally equivalent parameterizations.
+
+\subsubsection{Joint dynamics of observed and unobserved vectors}
+Given the observed and unobserved vector dynamics, it is possible to define the joint interaction.between these two components of the state vector. Following \citet{ang:piazzesi:2003}, the observable and latent factor blocks are assumed to be dynamically independent. In the first-order companion representation,
+\[
+X_t
+=
+\begin{pmatrix}
+X_t^o\\
+X_t^u
+\end{pmatrix}
+=
+\begin{pmatrix}
+f_t^o\\
+f_{t-1}^o\\
+f_{t-2}^o\\
+f_{t-3}^o\\
+f_{t-4}^o\\
+f_t^u
+\end{pmatrix}
+\in\mathbb{R}^{13},
+\]
+and evolves according to
+\begin{equation}
+X_t
+=
+\mu
++
+\Phi X_{t-1}
++
+\Sigma\varepsilon_t,
+\label{eq:physical_state_companion}
+\end{equation}
+where
+\(
+\mu\in\mathbb{R}^{13}, \Phi\in\mathbb{R}^{13\times13}, \Sigma\in\mathbb{R}^{13\times5},\varepsilon_t\in\mathbb{R}^{5}.
+\)
+Given the separate intercepts of the observable and latent factor dynamics, the companion-form intercept vector is
+\[
+\mu
+=
+\begin{pmatrix}
+c_o\\
+0_{8\times1}\\
+c_u
+\end{pmatrix}.
+\]
+The full transition matrix can be written as
+\[
+\Phi
+=
+\begin{pmatrix}
+\Phi_1^o & \Phi_2^o & \Phi_3^o & \Phi_4^o & \Phi_5^o & 0_{2\times3}\\
+I_2      & 0        & 0        & 0        & 0        & 0_{2\times3}\\
+0        & I_2      & 0        & 0        & 0        & 0_{2\times3}\\
+0        & 0        & I_2      & 0        & 0        & 0_{2\times3}\\
+0        & 0        & 0        & I_2      & 0        & 0_{2\times3}\\
+0_{3\times2} & 0_{3\times2} & 0_{3\times2} & 0_{3\times2} & 0_{3\times2} & \rho
+\end{pmatrix}
+\in\mathbb{R}^{13\times13}.
+\]
+Equivalently, the transition matrix can be represented in block form as
+\[
+\Phi
+=
+\begin{pmatrix}
+\Phi_o & 0_{10\times3}\\
+0_{3\times10} & \rho
+\end{pmatrix},
+\]
+where $\Phi_o\in\mathbb{R}^{10\times10}$ denotes the companion matrix associated with the observable VAR(5) process, while $\rho\in\mathbb{R}^{3\times3}$ governs the dynamics of the latent factors. The zero off-diagonal blocks imply that lagged observable financial factors do not directly enter the transition dynamics of the latent factors and, correspondingly, lagged latent factors do not directly enter the transition dynamics of the observable financial factors.
+
+The innovation vector combines the two observable-factor shocks and the three latent-factor shocks,
+\[
+\varepsilon_t
+=
+\begin{pmatrix}
+u_t^o\\
+u_t^u
+\end{pmatrix}
+\in\mathbb{R}^{5},
+\qquad
+\varepsilon_t
+\overset{iid}{\sim}
+N(0,I_5).
+\] and $\Sigma_o$ incorporates the observable-factor shock-loading matrix $\Omega$ together with the zero rows required by the companion-form lag structure. The corresponding innovation-loading matrix is
+\[
+\Sigma
+=
+\begin{pmatrix}
+\Omega & 0_{2\times3}\\
+0_{8\times2} & 0_{8\times3}\\
+0_{3\times2} & I_3
+\end{pmatrix}
+\in\mathbb{R}^{13\times5}.
+\] The zero cross-blocks in $\Sigma$ imply that innovations to the observable and latent factor blocks are assumed to be mutually independent,
+\[
+\operatorname{Cov}(u_t^o,u_t^u)=0.
+\]
+
+Together, the block-diagonal structures of $\Phi$ and $\Sigma$ impose independence between the observable and latent blocks, while allowing unrestricted interaction within each block according to their respective parameterizations. The motivation for this specification differs from that in \citet{ang:piazzesi:2003}. In their framework, the economic rationale originates from the preceding Taylor rule interpretation of the short rate, where the observable macroeconomic factors explain part of short-rate variation and the latent factors capture the remaining unobserved component. This motivates the assumption that the observable and unobservable factor blocks are orthogonal. In the present study, the motivation instead follows from the literature that not all information is fully captured by the contemporaneous yield curve or by conventional macroeconomic factors. In particular, \citet{duffee:2011} argues that relevant information for future yield dynamics and bond risk premia may remain hidden from the current cross-section of yields. The observable financial-risk factors introduced here are therefore intended to capture an additional source of information that is distinct from the conventional latent yield curve factors. For parsimony, the transition dynamics of the observable financial-risk block and the latent yield curve block are assumed to be independent. This restriction does not imply that the two blocks are economically irrelevant to one another, since both are allowed to affect the short rate and, subsequently, bond prices and risk premia through the affine pricing equations. The restriction also substantially simplifies the estimation of the model as well. More detailed specification of the yield curve and observed factors can be inferred after preliminary OLS is run to estimate first parameter set for the estimation process.
+
+
+\subsection{Short rate dynamics}
+The one-period short rate is assumed to be an affine function of the full state vector, following the affine term structure specification of \citet{ang:piazzesi:2003}. Thus,
+\begin{equation}
+r_t
+=
+\delta_0
++
+\delta_1'X_t,
+\label{eq:short_rate}
+\end{equation}
+where $\delta_0$ is a constant and $\delta_1$ contains the loadings of the short rate on all state variables. Given $X_t\in\mathbb{R}^{13}$, the short-rate loading vector satisfies
+\[
+\delta_1\in\mathbb{R}^{13}.
+\]
+Under the partition of the state vector,
+\[
+\delta_1
+=
+\begin{pmatrix}
+\delta_{11}\\
+\delta_{12}
+\end{pmatrix},
+\qquad
+\delta_{11}\in\mathbb{R}^{10},
+\qquad
+\delta_{12}\in\mathbb{R}^{3}.
+\]
+Given the partition the short-rate equation can equivalently be written as
+\begin{equation}
+r_t
+=
+\delta_0
++
+\delta_{11}'X_t^o
++
+\delta_{12}'X_t^u.
+\label{eq:short_rate_partitioned}
+\end{equation}
+Because $X_t^o$ is the $10$-dimensional companion state, $\delta_{11}$ contains loadings on both the contemporaneous observable financial factors and their lagged values included in the state vector. Hence, both the observable financial-risk factors and the latent yield curve factors are allowed to contribute to movements in the short rate. The latent block captures the variation associated with the level, slope, and curvature of the yield curve while the observable block captures the remaining contribution of credit-risk and market-instability conditions. 
+
+\subsection{Market price of risk dynamics}
+
+The significant part of no-arbitrage pricing is ensuring the consistency between the two measures. Bond pricing is performed under the risk neutral measure $Q$ while the dynamics of state vector is specified under the physical measure. Generally, the researchers call it data generating process under measure $P$. Hence, there is a necessity for the transformation from empirically estimated state dynamics into no-arbitrage pricing framework. 
+
+Following \citet{ang:piazzesi:2003}, under the assumption of no arbitrage there exists an equivalent risk neutral measure $Q$ such that the price of an asset $V_t$ that pays no dividends between $t$ and $t+1$ satisfies
+\begin{equation}
+V_t
+=
+E_t^Q
+\left[
+e^{-r_t}V_{t+1}
+\right].
+\label{eq:risk_neutral_pricing}
+\end{equation}
+The Radon-Nikodym process $\xi_t$ links expectations under the risk neutral and physical measures. For any random variable $Z_{t+1}$,
+\begin{equation}
+E_t^Q[Z_{t+1}]
+=
+\frac{
+E_t^P[\xi_{t+1}Z_{t+1}]
+}{
+\xi_t
+}.
+\label{eq:rn_expectation_transform}
+\end{equation}As noted by \citet[~p.759]{ang:piazzesi:2003}, the existence of this change of measure "allows us to price any asset in the economy, in particular all nominal bond prices.'' Following their Gaussian affine specification, the one-period Radon-Nikodym increment is assumed to follow
+\begin{equation}
+\frac{\xi_{t+1}}{\xi_t}
+=
+\exp
+\left(
+-\frac{1}{2}\lambda_t'\lambda_t
+-
+\lambda_t'\varepsilon_{t+1}^{P}
+\right),
+\label{eq:radon_nikodym}
+\end{equation} 
+where $\lambda_t$ denotes the time-varying market price of risk associated with the underlying sources of uncertainty. The market price of risk is itself specified as an affine function of the state vector,
+\begin{equation}
+\lambda_t
+=
+\lambda_0
++
+\lambda_1X_t,
+\label{eq:market_price_risk}
+\end{equation} where $\lambda_0$ captures the constant component of risk compensation and $\lambda_1$ determines how the market price of risk varies with the current state variables. \citet{ang:piazzesi:2003} further distinguish the economic roles of
+$\lambda_0$ and $\lambda_1$ in the term structure model. The vector $\lambda_0$ affects the long-run mean of yields whereas the matrix $\lambda_1$ governs the time variation in risk premia by allowing the market price of risk to depend on the current state vector. Time varying risk premia is particularly important in light of the literature reviewed earlier, as empirical evidence suggests that term premia vary over time rather than remaining constant.
+
+The implication of Equation~\eqref{eq:radon_nikodym} for the innovation distribution follows from the Gaussian specification of the physical-measure state dynamics. As defined previously, the primitive state innovation satisfies
+\[
+\varepsilon_{t+1}^{P}
+\mid \mathcal{F}_t
+\sim
+N(0,I_K),
+\] 
+where in the present specification $K=5$, corresponding to the two observable and three latent primitive shocks. For a $K$-dimensional Gaussian random vector $x\sim N(\mu,\Sigma)$, the probability density is
+\[
+f(x) =
+\frac{1}
+{(2\pi)^{K/2}|\Sigma|^{1/2}}
+\exp
+\left(
+-\frac12
+(x-\mu)'
+\Sigma^{-1}
+(x-\mu)
+\right).
+\] 
+Since under the physical measure the innovation has zero mean and identity covariance,
+\[
+\mu=0,
+\qquad
+\Sigma=I_K,
+\] 
+its conditional density simplifies to
+\[
+f_P(\varepsilon_{t+1}^{P})
+=
+\frac{1}{(2\pi)^{K/2}}
+\exp
+\left(
+-\frac12
+{\varepsilon_{t+1}^{P}}'
+\varepsilon_{t+1}^{P}
+\right).
+\] 
+The change from the physical measure $P$ to the risk neutral measure $Q$ reweights the physical-measure density by the Radon-Nikodym increment in Equation \ref{eq:radon_nikodym}. Following from the change-of-measure relation in Equation \ref{eq:rn_expectation_transform}, and conditional on the information available at time $t$, the density of the physical-measure innovation under $Q$ can be written as
+\[
+f_Q(\varepsilon_{t+1}^{P})
+=
+f_P(\varepsilon_{t+1}^{P})
+\frac{\xi_{t+1}}{\xi_t}.
+\] 
+Substituting the physical-measure Gaussian density and the Radon-Nikodym increment gives
+\[
+f_Q(\varepsilon_{t+1}^{P})
+=
+\frac{1}{(2\pi)^{K/2}}
+\exp
+\left(
+-\frac12
+{\varepsilon_{t+1}^{P}}'
+\varepsilon_{t+1}^{P}
+-\frac12\lambda_t'\lambda_t
+-\lambda_t'\varepsilon_{t+1}^{P}
+\right).
+\] 
+The terms in the exponent can be collected by completing the square,
+\[
+{\varepsilon_{t+1}^{P}}'
+\varepsilon_{t+1}^{P}
++
+2\lambda_t'\varepsilon_{t+1}^{P}
++
+\lambda_t'\lambda_t
+=
+\left(
+\varepsilon_{t+1}^{P}
++
+\lambda_t
+\right)'
+\left(
+\varepsilon_{t+1}^{P}
++
+\lambda_t
+\right),
+\] 
+so that
+\[
+f_Q(\varepsilon_{t+1}^{P})
+=
+\frac{1}{(2\pi)^{K/2}}
+\exp
+\left[
+-\frac12
+\left(
+\varepsilon_{t+1}^{P}
++
+\lambda_t
+\right)'
+\left(
+\varepsilon_{t+1}^{P}
++
+\lambda_t
+\right)
+\right].
+\]
+This is the density of a Gaussian random vector with mean $-\lambda_t$ and identity covariance. Therefore,
+\[
+\varepsilon_{t+1}^{P}
+\mid\mathcal{F}_t
+\sim_Q
+N(-\lambda_t,I_K),
+\] 
+and consequently,
+\[
+E_t^Q
+\left[
+\varepsilon_{t+1}^{P}
+\right]
+=
+-\lambda_t.
+\] 
+A zero-mean innovation under the risk neutral measure can therefore be defined as
+\[
+\varepsilon_{t+1}^{Q}
+=
+\varepsilon_{t+1}^{P}
++
+\lambda_t.
+\] 
+Hence,
+\[
+E_t^Q
+\left[
+\varepsilon_{t+1}^{Q}
+\right]
+=
+E_t^Q
+\left[
+\varepsilon_{t+1}^{P}
+\right]
++
+\lambda_t
+=
+-\lambda_t+\lambda_t
+=
+0.
+\] 
+Equivalently,
+\[
+\varepsilon_{t+1}^{P}
+=
+\varepsilon_{t+1}^{Q}
+-
+\lambda_t.
+\]
+Recalling, the physical measure dynamics of the state vector from Equation \ref{eq:physical_state_companion} is
+\[
+X_{t+1}
+=
+\mu
++
+\Phi X_t
++
+\Sigma\varepsilon_{t+1}^{P}.
+\]
+Substituting the relation between the physical and risk neutral measure innovations gives
+\[
+X_{t+1}
+=
+\mu
++
+\Phi X_t
++
+\Sigma
+\left(
+\varepsilon_{t+1}^{Q}
+-
+\lambda_t
+\right),
+\] 
+which can be rearranged as
+\[
+X_{t+1}
+=
+\mu
++
+\Phi X_t
+-
+\Sigma\lambda_t
++
+\Sigma\varepsilon_{t+1}^{Q}.
+\] Substituting the affine market price of risk specification, \lambda_t=\lambda_0+\lambda_1X_t,
+\] 
+yields
+\[
+X_{t+1}
+=
+\mu
++
+\Phi X_t
+-
+\Sigma
+\left(
+\lambda_0+\lambda_1X_t
+\right)
++
+\Sigma\varepsilon_{t+1}^{Q}.
+\] 
+Collecting the constant and state-dependent terms gives the corresponding risk neutral state dynamics,
+\begin{equation}
+X_{t+1}
+=
+\left(
+\mu-\Sigma\lambda_0
+\right)
++
+\left(
+\Phi-\Sigma\lambda_1
+\right)X_t
++
+\Sigma\varepsilon_{t+1}^{Q}.
+\label{eq:risk_neutral_state_dynamics}
+\end{equation}
+Hence, defining
+\[
+\mu^Q
+=
+\mu-\Sigma\lambda_0,
+\qquad
+\Phi^Q
+=
+\Phi-\Sigma\lambda_1,
+\] 
+the risk neutral dynamics can be written compactly as
+\begin{equation}
+X_{t+1}
+=
+\mu^Q
++
+\Phi^QX_t
++
+\Sigma\varepsilon_{t+1}^{Q}.
+\label{eq:risk_neutral_state_dynamics_compact}
+\end{equation}
+
+The market price of risk specification therefore provides the link between the physical dynamics used to describe the empirical evolution of the state variables and the risk neutral dynamics required for no-arbitrage bond pricing. Importantly, the short-rate equation itself is not transformed. Rather, the change of measure alters the conditional distribution of future state variables, and thereby the distribution of future short rates entering the valuation of longer-maturity bonds. In the present specification, the state vector contains both latent yield curve factors and observable financial-risk factors. Consequently, the affine market price of risk specification allows both the changes in credit-risk conditions and market instability as well as the latent yield curve factors to contribute to the compensation investors require for bearing interest-rate risk. The precise parameterisation of $\lambda_0$ and $\lambda_1$, and the corresponding restrictions imposed for identification and parsimony, are discussed further. 
+
+\paragraph{Parametrization of market price of risk.}
+Recalling the observable-factor dynamics in Equation \ref{eq:financial_var}, the two observable financial factors are specified with five lagged observations. Hence, the observable companion-state block contains
+\(X_t^o \in \mathbb{R}^{K_1p}= \mathbb{R}^{2\cdot5} = \mathbb{R}^{10}\). 
+The latent yield curve factors follow the AR(1) process defined in Equation \ref{eq:latent_ar1}. Since the latent block contains three contemporaneous factors (namely level, slope, and curvature), 
+\(X_t^u \in \mathbb{R}^{3}\). 
+The complete state vector therefore has dimension
+\[
+X_t
+=
+\begin{pmatrix}
+X_t^o\\
+X_t^u
+\end{pmatrix}
+\in
+\mathbb{R}^{13}.
+\]
+Despite the full state vector contains 13 entries, only five new primitive shocks enter the system in each period: two shocks coming from observable financial factors and and three from the latent factors. Consequently, referring to earlier derived identify of Radon-Nikodym derivative in Equation \ref{eq:radon_nikodym}, the market price of risk vector should have the dimensions compatible with the primitive innovation vector. Thus, under \(\lambda_t=\lambda_0+\lambda_1X_t\), one has
+\[
+\lambda_t\in\mathbb{R}^{5},
+\qquad
+\lambda_0\in\mathbb{R}^{5},
+\qquad
+\lambda_1\in\mathbb{R}^{5\times13}.
+\]
+It is important to clarify the distinction between the dimensions of \(X_t\) and \(\lambda_t\). The five rows in matrix \(\lambda_1\) correspond to the five new contemporaneous shocks which translate the occurred new uncertainty to be priced at the time (t), while its 13 columns correspond to the state variables that may potentially determine the current state of those prices. In principle, those eight lagged observable state entries might contain information about the current risk environment and hence could be allowed to affect \(\lambda_t\). However, following the parameterisation of \citet{ang:piazzesi:2003}, the parameters corresponding to lagged observable factors are restricted to zero for parsimony. Despite this, their historical information is not disregarded as it remains incorporated in the physical dynamics of the observable factors through VAR(5) specification. With the state vector ordered as
+\[
+X_t
+=
+\begin{pmatrix}
+f_t^o\\
+f_{t-1}^o\\
+f_{t-2}^o\\
+f_{t-3}^o\\
+f_{t-4}^o\\
+f_t^u
+\end{pmatrix},
+\]
+and omitting the lagged observed factors, the vector $\lambda_0$ can be written as
+\[
+\lambda_0
+=
+\begin{pmatrix}
+\lambda_{0,o}\\
+\lambda_{0,u}
+\end{pmatrix},
+\]
+where
+\(
+\lambda_{0,o}\in\mathbb{R}^{2}, \lambda_{0,u}\in\mathbb{R}^{3}.
+\)
+Similarly, the matrix $\lambda_1$ can therefore be written as
+\[
+\lambda_1
+=
+\begin{pmatrix}
+\Lambda_{oo} & 0_{2\times8} & \Lambda_{ou}\\
+\Lambda_{uo} & 0_{3\times8} & \Lambda_{uu}
+\end{pmatrix}.
+\]
+The four potentially non-zero blocks are
+\[
+\Lambda_{oo}\in\mathbb R^{2\times2},
+\qquad
+\Lambda_{ou}\in\mathbb R^{2\times3},
+\qquad
+\Lambda_{uo}\in\mathbb R^{3\times2},
+\qquad
+\Lambda_{uu}\in\mathbb R^{3\times3}.
+\]
+The matrix $\Lambda_{oo}$ determines how the contemporaneous observable financial factors affect the market prices of risk associated with observable financial shocks. The matrix $\Lambda_{uu}$ analogously determines how the latent yield curve factors affect the market prices of risk associated with latent yield curve shocks. The cross-block matrix $\Lambda_{ou}$ allows latent yield curve factors to affect the compensation required for observable financial shocks, whereas $\Lambda_{uo}$ allows observable financial conditions to affect the compensation required for latent yield curve shocks. After restricting the lagged observable states from entering the market price of risk definition directly, the unrestricted contemporaneous parameterization therefore contains
+\[
+2^2+2(3)+3(2)+3^2
+=
+4+6+6+9
+=
+25
+\]
+freely estimated parameters in $\lambda_1$. In addition restriction stated earlier, following \citet{ang:piazzesi:2003}, an additional restriction is imposed to avoid overfitting and to preserve the orthogonal treatment of the observable and latent factor blocks. In particular, the cross-block market price of risk coefficients are restricted to zero,
+\[
+\Lambda_{ou}=0,
+\qquad
+\Lambda_{uo}=0.
+\]
+The matrix $\lambda_1$ therefore becomes
+\[
+\lambda_1
+=
+\begin{pmatrix}
+\Lambda_{oo} & 0_{2\times8} & 0_{2\times3}\\
+0_{3\times2} & 0_{3\times8} & \Lambda_{uu}
+\end{pmatrix}.
+\]
+Consequently, only the two diagonal blocks remain unrestricted. The number of freely estimated parameters in $\lambda_1$ is reduced from $25$ to
+\[
+2^2+3^2
+=
+4+9
+=
+13.
+\]
+The resulting market price of risk specification can be summarized using only the contemporaneous observable and latent factors as
+\[
+\begin{pmatrix}
+\lambda_t^o\\
+\lambda_t^u
+\end{pmatrix}
+=
+\begin{pmatrix}
+\lambda_{0,o}\\
+\lambda_{0,u}
+\end{pmatrix}
++
+\begin{pmatrix}
+\Lambda_{oo} & 0\\
+0 & \Lambda_{uu}
+\end{pmatrix}
+\begin{pmatrix}
+f_t^o\\
+f_t^u
+\end{pmatrix}.
+\]
+Here, $\Lambda_{oo}$ governs the state-dependent variation in the market prices of risk associated with the observable financial factors, whereas $\Lambda_{uu}$ governs the state-dependent variation in the market prices of risk associated with the latent yield curve factors.
+Therefore,
+\[
+\lambda_t^o
+=
+\lambda_{0,o}
++
+\Lambda_{oo}f_t^o,
+\]
+and
+\[
+\lambda_t^u
+=
+\lambda_{0,u}
++
+\Lambda_{uu}f_t^u.
+\]
+Under this specification, the compensation for observable financial shocks varies only with the contemporaneous observable financial state, while the compensation for latent yield curve shocks varies only with the latent yield curve state. The two blocks remain separately priced, while cross-block variation in risk compensation is excluded by construction.
+
+\subsubsection{Affine bond and yield}
+Coming back to definition in Equation \ref{eq:risk_neutral_pricing}, it can be rewritten under the physical measure using the previously defined Radon-Nikodym derivativefrom Equation \ref{eq:radon_nikodym}. The \(t+1\)-measurable random variable \(Z_{t+1}\) can be defined as 
+\[
+Z_{t+1}
+=
+e^{-r_t}V_{t+1}
+\]
+which then using Defintion \ref{eq:rn_expectation_transform} yields
+\[
+V_t
+=
+E_t^P
+\left[
+e^{-r_t}
+\frac{\xi_{t+1}}{\xi_t}
+V_{t+1}
+\right].
+\]
+Then \citet{ang:piazzesi:2003} define product of the one-period risk-free discount factor and the Radon-Nikodym derivative as the pricing kernel,
+\begin{equation}
+m_{t+1}
+=
+e^{-r_t}
+\frac{\xi_{t+1}}{\xi_t}.
+\label{eq:pricing_kernel}
+\end{equation}
+Consequently, the no-arbitrage pricing relation can be written entirely under the physical measure as
+\begin{equation}
+V_t
+=
+E_t^P
+\left[
+m_{t+1}V_{t+1}
+\right].
+\label{eq:physical_pricing_relation}
+\end{equation}
+The pricing kernel therefore combines two distinct components. The term $e^{-r_t}$ accounts for one-period discounting, while $\xi_{t+1}/\xi_t$ adjusts the probabilities of future states according to their priced risk. In this sense, the pricing kernel is the object
+through which the previously defined $P$-to-$Q$ transformation enters the valuation of bonds and other assets while allowing the expectation itself to be evaluated under the physical measure. 
+
+\citet{ang:piazzesi:2003} further show how this pricing kernel enters the price of zero-coupon bonds. Referring to the no-arbitrage pricing relation under the physical measure from \ref{eq:physical_pricing_relation}, the same relation can be applied to an $n$-period zero-coupon bond paying one unit at maturity. Denote its price at time $t$ by \(p_t^n\). For clarity, the bond's remaining time to maturity decreases as time passes, so that after one period an $(n+1)$-period bond becomes an $n$-period bond. Therefore,
+\[
+V_t=p_t^{n+1},
+\qquad
+V_{t+1}=p_{t+1}^{n}.
+\]
+Substituting these definitions into Equation~\eqref{eq:physical_pricing_relation} gives the recursive bond-pricing relation
+\begin{equation}
+p_t^{n+1}
+=
+E_t^P
+\left[
+m_{t+1}p_{t+1}^{n}
+\right].
+\label{eq:bond_pricing_recursion}
+\end{equation}
+For a one-period zero-coupon bond, the payoff of one unit at time $t+1$ is discounted by the one-period short rate. Hence,
+\[
+p_t^1=e^{-r_t}.
+\]
+Recalling that the short rate is specified as
+\[
+r_t
+=
+\delta_0+\delta_1'X_t,
+\]
+the one-period bond price becomes
+\[
+p_t^1
+=
+\exp
+\left[
+-\left(
+\delta_0+\delta_1'X_t
+\right)
+\right].
+\]
+Equivalently,
+\[
+p_t^1
+=
+\exp
+\left(
+-\delta_0-\delta_1'X_t
+\right).
+\]
+Defining
+\[
+\bar A_1=-\delta_0,
+\qquad
+\bar B_1=-\delta_1,
+\]
+the one-period bond price can be written in exponential-affine form as
+\begin{equation}
+p_t^1
+=
+\exp
+\left(
+\bar A_1+\bar B_1'X_t
+\right).
+\label{eq:one_period_bond_affine}
+\end{equation}
+
+We have now obtained the exponential-affine representation of the bond price for a given maturity. However, as noted earlier, the remaining time to maturity is not static: as one period passes, an $(n+1)$-period bond becomes an $n$-period bond. Hence, there is a natural need to derive the recursive relationship governing the bond price coefficients $\bar A_n$ and $\bar B_n$ across maturities.
+
+Consider an $(n+1)$-period bond. Using the equivalent risk-neutral pricing representation of Equation~\eqref{eq:bond_pricing_recursion},
+\[
+p_t^{n+1}
+=
+E_t^Q
+\left[
+e^{-r_t}p_{t+1}^{n}
+\right],
+\]
+and the exponential-affine bond-price representation for the $n$-period bond at time $t+1$,
+\[
+p_{t+1}^{n}
+=
+\exp
+\left(
+\bar A_n+\bar B_n'X_{t+1}
+\right),
+\]
+substitution gives
+\[
+p_t^{n+1}
+=
+E_t^Q
+\left[
+e^{-r_t}
+\exp
+\left(
+\bar A_n+\bar B_n'X_{t+1}
+\right)
+\right].
+\]  Since $r_t$ and $\bar A_n$ are known conditional on the information available at time $t$, they can be taken outside the conditional expectation,
+\[
+p_t^{n+1}
+=
+\exp
+\left(
+-r_t+\bar A_n
+\right)
+E_t^Q
+\left[
+\exp
+\left(
+\bar B_n'X_{t+1}
+\right)
+\right].
+\]
+Using the risk-neutral state dynamics from Equation~\eqref{eq:risk_neutral_state_dynamics_compact},
+\[
+X_{t+1}
+=
+\mu^Q+\Phi^QX_t+\Sigma\varepsilon_{t+1}^Q,
+\]
+we obtain
+\[
+\bar B_n'X_{t+1}
+=
+\bar B_n'\mu^Q
++
+\bar B_n'\Phi^QX_t
++
+\bar B_n'\Sigma\varepsilon_{t+1}^Q.
+\]
+Substituting this expression into the bond-pricing equation yields
+\[
+p_t^{n+1}
+=
+\exp
+\left(
+-r_t
++\bar A_n
++\bar B_n'\mu^Q
++\bar B_n'\Phi^QX_t
+\right)
+E_t^Q
+\left[
+\exp
+\left(
+\bar B_n'\Sigma\varepsilon_{t+1}^Q
+\right)
+\right].
+\]
+Since $\varepsilon_{t+1}^Q\sim N(0,I)$, define the scalar random variable
+\[
+Z_{t+1}
+=
+\bar B_n'\Sigma\varepsilon_{t+1}^Q.
+\]
+As a linear combination of Gaussian innovations, $Z_{t+1}$ is itself Gaussian. Its conditional mean is
+\[
+E_t^Q[Z_{t+1}]
+=
+\bar B_n'\Sigma
+E_t^Q[\varepsilon_{t+1}^Q]
+=
+0,
+\]
+while its conditional variance is
+\[
+\operatorname{Var}_t^Q(Z_{t+1})
+=
+\bar B_n'\Sigma
+\operatorname{Var}_t^Q(\varepsilon_{t+1}^Q)
+\Sigma'\bar B_n
+=
+\bar B_n'\Sigma\Sigma'\bar B_n.
+\]
+Hence,
+\[
+Z_{t+1}
+\sim
+N
+\left(
+0,
+\bar B_n'\Sigma\Sigma'\bar B_n
+\right).
+\]
+For a Gaussian random variable $Z\sim N(\mu,\sigma^2)$, its exponential moment is
+\[
+E[e^Z]
+=
+\exp
+\left(
+\mu+\frac12\sigma^2
+\right).
+\]
+Since $E_t^Q[Z_{t+1}]=0$, it follows that
+
+\[
+E_t^Q
+\left[
+\exp
+\left(
+\bar B_n'\Sigma\varepsilon_{t+1}^Q
+\right)
+\right]
+=
+\exp
+\left(
+\frac12
+\bar B_n'\Sigma\Sigma'\bar B_n
+\right).
+\]
+Substituting this result into the bond-pricing equation gives
+\[
+p_t^{n+1}
+=
+\exp
+\left(
+-r_t
++\bar A_n
++\bar B_n'\mu^Q
++\bar B_n'\Phi^QX_t
++
+\frac12
+\bar B_n'\Sigma\Sigma'\bar B_n
+\right).
+\]
+Using the affine short-rate specification
+\[
+r_t
+=
+\delta_0+\delta_1'X_t,
+\]
+the bond price can be rewritten as
+\[
+p_t^{n+1}
+=
+\exp
+\left[
+\bar A_n
++
+\bar B_n'\mu^Q
++
+\frac12
+\bar B_n'\Sigma\Sigma'\bar B_n
+-
+\delta_0
++
+\left(
+\bar B_n'\Phi^Q-\delta_1'
+\right)X_t
+\right].
+\]
+The $(n+1)$-period bond price must also satisfy the exponential-affine representation
+\[
+p_t^{n+1}
+=
+\exp
+\left(
+\bar A_{n+1}
++
+\bar B_{n+1}'X_t
+\right).
+\]
+Matching the constant terms and the coefficients multiplying $X_t$ therefore yields the recursive coefficients
+\[
+\bar A_{n+1}
+=
+\bar A_n
++
+\bar B_n'\mu^Q
++
+\frac12
+\bar B_n'\Sigma\Sigma'\bar B_n
+-
+\delta_0,
+\]
+and
+\[
+\bar B_{n+1}'
+=
+\bar B_n'\Phi^Q
+-
+\delta_1'.
+\]
+
+\subsection{Estimation sequence}
+
+\paragraph{Problem statement.}
+The previous sections have rigorously introduced the building blocks of the estimation procedure, whose main objective is to use the observed historical zero-coupon government yield curve together with observable financial-market variables to produce forecasts of the future yield curve. This section summarizes the estimation procedure and explains how the previously defined components are combined within the full estimation sequence. The current research estimation strategy relies on procedure employed in the reference framework of \citeo{ang:piazzesi:2003}.
+
+At this stage, it is useful to distinguish between observed and unobserved variables. Parameters that depend only on directly observable variables can first be estimated using standard statistical methods, whereas the latent factors and the remaining term structure parameters must be subsequently identified from the observed yield curve through the affine pricing system.Following the two-step logic of \citet{ang:piazzesi:2003}, the parameters that can be identified directly from observable variables are estimated first. These parameters are then held fixed while the remaining latent state and term structure parameters are estimated from the joint dynamics of the yield curve and the observable factors.
+
+Table~\ref{tab:estimation_sequence} summarizes the complete empirical procedure. Steps~1-2 constitute the first-stage estimation based only on observable variables. Steps~3-5 constitute the iterative second-stage maximum-likelihood procedure: for each candidate set of unobserved parameters, the affine pricing coefficients and latent states are recovered, a candidate yield curve is constructed, and the likelihood is evaluated. The parameter vector is repeatedly updated until the likelihood is maximized. Finally, Step~6 uses the estimated physical-measure state dynamics to forecast the state vector and maps the resulting state forecast into the future yield curve.
+
+
+\begin{landscape}
+\begin{table}[p]
+\centering
+\scriptsize
+\caption{Estimation and forecasting sequence}
+\label{tab:estimation_sequence}
+
+\renewcommand{\arraystretch}{1.20}
+\setlength{\tabcolsep}{4pt}
+
+\begin{tabularx}{\linewidth}{
+    >{\centering\arraybackslash}p{0.045\linewidth}
+    >{\raggedright\arraybackslash}X
+    >{\raggedright\arraybackslash}p{0.25\linewidth}
+    >{\raggedright\arraybackslash}p{0.25\linewidth}
+}
+\hline
+\textbf{Step}
+&
+\textbf{Estimation procedure}
+&
+\textbf{Expected output}
+&
+\textbf{Available input}
+\\
+\hline
+
+1
+&
+Estimate the VAR(5) dynamics of the observable financial factors from
+Equation~\eqref{eq:financial_var}.
+&
+Estimates of $\Phi_1^o,\ldots,\Phi_5^o$ and $\Omega$.
+&
+Historical observable financial factors $f_t^o$.
+\\
+\hline
+
+2
+&
+Estimate the observable component of the short-rate equation in
+Equation~\eqref{eq:short_rate_partitioned} by ordinary least squares,
+using the orthogonality between the observable and latent factor blocks.
+&
+Estimates of $\delta_0$ and $\delta_{11}$.
+&
+Observed short rate $r_t$ and observable state $X_t^o$.
+\\
+\hline
+
+3
+&
+Hold the first-stage estimates fixed and initialize a candidate
+second-stage parameter vector
+$\theta_2=\{\rho,\delta_{12},\lambda_0,\lambda_1\}$.
+For each candidate parameter set, construct the risk-neutral dynamics,
+complete the short-rate loading vector, derive the affine pricing
+coefficients, and recover the corresponding latent states $X_t^u$ by
+inverting the selected observed yields.
+&
+Candidate values of $\rho$, $\delta_{12}$, $\lambda_0$, and $\lambda_1$;
+candidate $A$, $B^o$, $B^u$; and inferred latent states $X_t^u$.
+&
+Observed yields $Y_t$, observable state $X_t^o$, and fixed first-stage
+estimates.
+\\
+\hline
+
+4
+&
+Construct the model-implied yield curve using
+$\widehat{Y}_t=A+B^oX_t^o+B^uX_t^u$.
+The yields not used directly for latent state inversion generate
+measurement errors.
+&
+Candidate fitted yield curve $\widehat{Y}_t$ and corresponding
+measurement errors.
+&
+Candidate affine coefficients and candidate complete state vector.
+\\
+\hline
+
+5
+&
+Evaluate the likelihood using the recovered latent state dynamics and
+the measurement errors of the remaining yields. Update $\theta_2$ and
+repeat Steps~3-5 until the likelihood is maximized.
+&
+Final maximum-likelihood estimates
+$\widehat{\rho}$, $\widehat{\delta}_{12}$,
+$\widehat{\lambda}_0$, $\widehat{\lambda}_1$,
+together with $\widehat{X}_t^u$ and the fitted yield curve.
+&
+Candidate second-stage parameters, latent states, observed yields, and
+model-implied yields.
+\\
+\hline
+
+6
+&
+Forecast the complete state vector under the physical measure to obtain
+$E_t^P[X_{t+h}]$, and map the forecast state into the future yield curve
+using
+$\widehat{Y}_{t+h|t}
+=
+\widehat{A}
++
+\widehat{B}E_t^P[X_{t+h}]$.
+&
+Forecast state vector and forecast zero-coupon yield curve
+$\widehat{Y}_{t+h|t}$.
+&
+Estimated current state, physical-measure dynamics, and affine pricing
+coefficients.
+\\
+\hline
+
+\end{tabularx}
+\end{table}
+\end{landscape}
+
+\paragraph{Observed items.}
+The first stage uses only quantities that are directly observable. The observable financial-factor dynamics are estimated from Equation \ref{eq:financial_var},
+\[
+f_t^o
+=
+c_o
++
+\Phi_1^of_{t-1}^o
++
+\Phi_2^of_{t-2}^o
++
+\Phi_3^of_{t-3}^o
++
+\Phi_4^of_{t-4}^o
++
+\Phi_5^of_{t-5}^o
++
+\Omega u_t^o,
+\qquad
+u_t^o \overset{iid}{\sim} N(0,I_2).
+\]
+For this equation,
+\[
+\begin{gathered}
+[\text{Observed: } f_t^o,f_{t-1}^o,\ldots,f_{t-5}^o] \\
+[\text{Unobserved: } u_t^o] \\
+[\text{Parameters to estimate: } \Phi_1^o,\ldots,\Phi_5^o,\Omega].
+\end{gathered}
+\]
+The estimated autoregressive coefficient matrices $ \Phi_1^o,\ldots,\Phi_5^o$ determine how the observable financial factors evolve under the physical measure. The estimated coefficients are subsequently embedded in the observable companion-state transition matrix $\Phi_o$, which forms the observable block of the full-state transition matrix $\Phi$ in Equation \ref{eq:physical_state_companion}. Hence, the first-stage VAR estimation provides the observable component of the physical state dynamics that is later combined with the latent-factor dynamics in the complete state-space system.
+
+Continuing with the parameters that can be identified directly from observed data, part of the short-rate equation can also be estimated before the latent factors are recovered. The complete short-rate equation from Equation~\eqref{eq:short_rate_partitioned} is
+\[
+r_t
+=
+\delta_0
++
+\delta_{11}'X_t^o
++
+\underbrace{\delta_{12}'X_t^u}_{\text{unobserved component}}.
+\]
+At this stage, the one-period short rate $r_t$ and the observable state vector $X_t^o$ are observed, whereas the latent state vector $X_t^u$ remains unobserved. Following \citet{ang:piazzesi:2003}, the orthogonality assumption between the observable and latent factor blocks makes it possible to estimate the observable part of the short-rate equation separately by ordinary least squares. From the perspective of this first-stage regression, define the unobserved contribution to the short rate as
+\[
+e_t
+=
+\delta_{12}'X_t^u.
+\]
+Then short-rate equation can be written for the first-stage estimation as
+\[
+r_t
+=
+\delta_0
++
+\delta_{11}'X_t^o
++
+e_t.
+\]
+The validity of this projection follows from the restrictions imposed on the latent factors by \citet[~p.765]{ang:piazzesi:2003}. In particular, the latent state vector is assumed to have zero mean,
+\(
+E[X_t^u]=0,
+\)
+which implies
+\[
+E[e_t]
+=
+E[\delta_{12}'X_t^u]
+=
+\delta_{12}'E[X_t^u]
+=
+0.
+\]
+Furthermore, the observable and latent factor blocks are assumed to be orthogonal. Hence,
+\(
+\operatorname{Cov}(X_t^o,X_t^u)=0,
+\)
+and therefore
+\[
+\operatorname{Cov}(X_t^o,e_t)
+=
+\operatorname{Cov}
+\left(
+X_t^o,\delta_{12}'X_t^u
+\right)
+=0.
+\]
+Consequently, the unobserved latent contribution can be absorbed into the residual of the first-stage OLS regression. This corresponds to the estimation strategy of \citet{ang:piazzesi:2003}, who estimate $\delta_0$ and $\delta_{11}$ by least squares in the first step and attribute the remaining orthogonal component of short-rate variation to the unobservable factors. To sum up, for the first-stage short-rate regression one has:s
+\[
+\begin{gathered}
+[\text{Observed: } r_t,X_t^o]\\[-0.4em]
+[\text{Unobserved: } X_t^u]\\[-0.4em]
+[\text{First-stage parameters: } \delta_0,\delta_{11}]\\[-0.4em]
+[\text{Second-stage parameter: } \delta_{12}].
+\end{gathered}
+\]
+\paragraph{Unobserved items.}
+Importantly, the first-stage estimation does not complete the specification of the model. After estimating the parameters that depend only on observable variables, several parameters associated with the latent state and the no-arbitrage pricing system remain unknown. First, the latent-factor transition equation,
+\[
+X_t^u
+=
+\rho X_{t-1}^u
++
+u_t^u,
+\]
+contains the unestimated latent transition matrix \(\rho\). Second, the complete short-rate equation,
+\[
+r_t
+=
+\widehat{\delta}_0
++
+\widehat{\delta}_{11}'X_t^o
++
+\delta_{12}'X_t^u,
+\]
+still contains the unestimated latent short-rate loading \(\delta_{12}.\) Finally, the affine market-price-of-risk specification,
+\[
+\lambda_t
+=
+\lambda_0
++
+\lambda_1X_t,
+\]
+contains the unestimated parameters \(\lambda_0\) and \( \lambda_1.\) The remaining second-stage parameter set can therefore be collected as
+\[
+\theta_2
+=
+\left\{
+\rho,
+\delta_{12},
+\lambda_0,
+\lambda_1
+\right\}.
+\]
+The difficulty is that these parameters cannot be estimated independently of the latent state vector $X_t^u$, because the latent factors enter both the short-rate equation and the term structure pricing equations. At the same time, $X_t^u$ is unobserved and therefore cannot be supplied directly from the data. The second-stage estimation must consequently identify the remaining model parameters and the latent factors jointly.
+
+\citet[~p.762]{ang:piazzesi:2003} address this problem with aid of relationship between yields and the state vector by stating that the yields "themselves are analytical functions of the state variables $X_t$, which allow us to infer the unobservable factors from the yields.'' Hence, the observed yield curve provides the information required to recover the latent state vector once the corresponding affine pricing coefficients are known. In Appendix B, \citet{ang:piazzesi:2003} write the yield system as
+\[
+Y_t
+=
+A
++
+BX_t,
+\]
+where $Y_t$ denotes the vector of observed zero-coupon yields, $A$ contains the affine yield intercepts, and $B$ contains the corresponding factor loadings. Partitioning the state vector into observable and latent components gives
+\[
+Y_t
+=
+A
++
+B^oX_t^o
++
+B^uX_t^u.
+\]
+The important link is that $A$, $B^o$, and $B^u$ are not independently estimated coefficients. Instead, they are implied by the structural parameters of the affine term structure model. In particular, for a given value of the remaining parameter set $\theta_2$, the complete physical-measure transition matrix $\Phi$ is obtained by combining the previously estimated observable-factor dynamics with the candidate latent transition matrix $\rho$. The market-price-of-risk parameters then determine the corresponding risk neutral dynamics through already familiar definitions from Equation \ref{eq:risk_neutral_state_dynamics}, in particular, 
+\[
+\mu^Q
+=
+\mu
+-
+\Sigma\lambda_0,
+\qquad
+\Phi^Q
+=
+\Phi
+-
+\Sigma\lambda_1.
+\]
+At the same time, the candidate value of $\delta_{12}$ completes the short-rate loading vector,
+\(
+\delta_1
+=
+\begin{pmatrix}
+\widehat{\delta}_{11}\\
+\delta_{12}
+\end{pmatrix}.
+\)
+Thus, the values in
+\(
+\theta_2
+=
+\left\{
+\rho,
+\delta_{12},
+\lambda_0,
+\lambda_1
+\right\}
+\)
+together with the first-stage parameter estimates determine the quantities
+\[
+\mu^Q,
+\qquad
+\Phi^Q,
+\qquad
+\delta_1.
+\]
+Under the Gaussian affine bond-pricing specification of \citet{ang:piazzesi:2003}, these quantities recursively determine the affine bond-pricing coefficients for each maturity and, consequently, the yield coefficients $A$ and $B$. Schematically,
+
+\[
+\left(
+\rho,
+\delta_{12},
+\lambda_0,
+\lambda_1
+\right)
+\longrightarrow
+\left(
+\mu^Q,
+\Phi^Q,
+\delta_1
+\right)
+\longrightarrow
+\left(
+A,B^o,B^u
+\right).
+\]
+Once $A$, $B^o$, and $B^u$ have been obtained for a particular parameter set, the latent factors can be inferred from the observed yields. Since the model contains three latent factors, three selected yields are treated as measured without error and are used to recover the three-dimensional latent state vector. Denoting these yields by $Y_t^{*}$,
+\[
+Y_t^{*}
+=
+A^{*}
++
+B^{o,*}X_t^o
++
+B^{u,*}X_t^u,
+\]
+which can be inverted as
+\[
+X_t^u
+=
+(B^{u,*})^{-1}
+\left(
+Y_t^{*}
+-
+A^{*}
+-
+B^{o,*}X_t^o
+\right),
+\]
+provided that $B^{u,*}$ is nonsingular. Hence, the latent state vector is not estimated before the remaining term structure parameters. Instead, for every particular value of the second-stage parameter set, the corresponding affine pricing coefficients are constructed and a corresponding time series of latent factors is recovered from the three selected yields.
+
+Following Appendix B of \citet{ang:piazzesi:2003}, the complete cross-section of yields is not used directly to invert the latent state vector. Because the model contains $K_2=3$ latent factors, three yields are used for the inversion, while the remaining $N-3$ yields are allowed to contain measurement error. The full yield system can therefore be written as
+\[
+Y_t
+=
+A
++
+B^oX_t^o
++
+B^uX_t^u
++
+B^m u_t^m,
+\]
+where $u_t^m$ contains the measurement errors associated with the yields that are not used directly for the inversion. These yields are therefore not discarded but instead contribute to the likelihood through the discrepancy between observed and model-implied yields.
+The second-stage estimation is implemented by maximum likelihood. The procedure begins from an initial trial value of the remaining parameter vector,
+\[
+\theta_2^{(0)}
+=
+\left\{
+\rho^{(0)},
+\delta_{12}^{(0)},
+\lambda_0^{(0)},
+\lambda_1^{(0)}
+\right\}.
+\]
+For this trial parameter set, the estimation proceeds as follows:
+\[
+\theta_2^{(0)}
+\longrightarrow
+\mu^{Q,(0)},\Phi^{Q,(0)},\delta_1^{(0)}
+\longrightarrow
+A^{(0)},B^{o,(0)},B^{u,(0)}
+\longrightarrow
+X_t^{u,(0)}
+\longrightarrow
+\mathcal{L}\left(\theta_2^{(0)}\right).
+\]
+The likelihood evaluates two components jointly. First, it evaluates whether the recovered latent-factor series is consistent with the assumed physical-measure latent dynamics,
+\[
+X_t^u
+=
+\rho X_{t-1}^u
++
+u_t^u.
+\]
+Second, it evaluates the measurement errors associated with the remaining $N-3$ yields, thereby assessing how closely the affine pricing model reproduces the rest of the observed yield curve. The numerical optimizer then changes the second-stage parameter vector,
+\[
+\theta_2^{(0)}
+\rightarrow
+\theta_2^{(1)}
+\rightarrow
+\theta_2^{(2)}
+\rightarrow
+\cdots,
+\]
+and the entire sequence is repeated. Each new parameter set produces new risk neutral dynamics, new affine pricing coefficients, a new inferred latent-factor series, and therefore a new value of the likelihood. The procedure continues until the likelihood is maximized,
+\[
+\widehat{\theta}_2
+=
+\arg\max_{\theta_2}
+\mathcal{L}(\theta_2).
+\]
+The final maximum-likelihood estimates are therefore
+\[
+\widehat{\rho},
+\qquad
+\widehat{\delta}_{12},
+\qquad
+\widehat{\lambda}_0,
+\qquad
+\widehat{\lambda}_1,
+\]
+together with the corresponding inferred latent-factor series
+\[
+\widehat{X}_t^u.
+\]
+For the second-stage estimation,
+\[
+\begin{gathered}
+[\text{Observed: } Y_t,X_t^o]\\[-0.4em]
+[\text{Unobserved: } X_t^u,u_t^m]\\[-0.4em]
+[\text{Fixed from first stage: } \rho_1,\ldots,\rho_5,\Omega,\delta_0,\delta_{11}]\\[-0.4em]
+[\text{Second-stage parameters: } \rho,\delta_{12},\lambda_0,\lambda_1]\\[-0.4em]
+[\text{Model-implied objects: } \mu^Q,\Phi^Q,A,B^o,B^u]\\[-0.4em]
+[\text{Estimation method: maximum likelihood}].
+\end{gathered}
+\]
+
+\Paragraph{Selection of Yields for inversion of latent factors}
+
+\paragraph{Yield curve fitting}
+
+At this stage, the estimation procedure has produced all components required to reconstruct the model-implied yield curve. From the first stage, the observable-factor dynamics $\widehat{\rho}_1,\ldots,\widehat{\rho}_5$ and $\widehat{\Omega}$, together with the observable short-rate coefficients $\widehat{\delta}_0$ and $\widehat{\delta}_{11}$, have been estimated and fixed. From the second-stage maximum-likelihood estimation, the latent transition matrix $\widehat{\rho}$, the latent short-rate loading $\widehat{\delta}_{12}$, and the market-price-of-risk parameters $\widehat{\lambda}_0$ and $\widehat{\lambda}_1$ have been obtained, together with the corresponding inferred latent factor vector $\widehat{X}_t^u$.
+
+The observable and latent states can therefore be combined into the estimated full state vector,
+
+\[
+\widehat{X}_t
+=
+\begin{pmatrix}
+X_t^o\\
+\widehat{X}_t^u
+\end{pmatrix}.
+\]
+
+The estimated observable and latent transition dynamics jointly determine the physical-measure transition matrix $\widehat{\Phi}$ and innovation matrix $\widehat{\Sigma}$. Together with the estimated market-price-of-risk parameters, these imply the corresponding risk neutral dynamics,
+
+\[
+\widehat{\mu}^{Q}
+=
+\widehat{\mu}
+-
+\widehat{\Sigma}\widehat{\lambda}_0,
+\qquad
+\widehat{\Phi}^{Q}
+=
+\widehat{\Phi}
+-
+\widehat{\Sigma}\widehat{\lambda}_1.
+\]
+
+Similarly, the complete short-rate loading vector is obtained by combining the first- and second-stage estimates,
+
+\[
+\widehat{\delta}_1
+=
+\begin{pmatrix}
+\widehat{\delta}_{11}\\
+\widehat{\delta}_{12}
+\end{pmatrix}.
+\]
+
+Hence, the estimated parameter set determines the objects required by the affine bond-pricing recursion,
+
+\[
+\left(
+\widehat{\mu}^{Q},
+\widehat{\Phi}^{Q},
+\widehat{\Sigma},
+\widehat{\delta}_0,
+\widehat{\delta}_1
+\right)
+\longrightarrow
+\left(
+\widehat{A}_n,\widehat{B}_n
+\right),
+\]
+
+where $\widehat{A}_n$ and $\widehat{B}_n$ denote the affine intercept and state-loading coefficients associated with maturity $n$. Stacking these maturity-specific coefficients across the maturities included in the yield curve gives the corresponding yield-system coefficients $\widehat{A}$ and $\widehat{B}$.
+
+The fitted zero-coupon yield curve at time $t$ is then obtained from the affine yield equation,
+
+\[
+\widehat{Y}_t
+=
+\widehat{A}
++
+\widehat{B}\widehat{X}_t.
+\]
+
+Equivalently, after partitioning the state vector into observable and latent components,
+
+\[
+\widehat{Y}_t
+=
+\widehat{A}
++
+\widehat{B}^{o}X_t^o
++
+\widehat{B}^{u}\widehat{X}_t^u.
+\]
+
+Thus, the fitted yield curve combines the contribution of the directly observed financial state with the contribution of the inferred latent yield-curve factors, while the mapping from the state vector into yields is disciplined by the estimated no-arbitrage pricing parameters. Comparing $\widehat{Y}_t$ with the observed yield vector $Y_t$ provides the in-sample assessment of how closely the estimated model reproduces the historical cross-section of zero-coupon yields.
+
+Hence, the empirical task can be separated into three broad objectives: first, estimate the dynamics that are directly identifiable from observable data. Second, infer the latent state and pricing parameters from the observed yield curve. Finally, third, propagate the estimated physical state dynamics forward and translate the resulting state forecasts into yield curve forecasts.
+
+\paragraph{Forecasting mechanics.}
+
+Once the model has been estimated and the historical yield curve has been fitted, the estimated physical-measure state dynamics are available from Equation~\eqref{eq:physical_state_dynamics}. Using the estimated parameters, these dynamics can be written as
+
+\[
+X_{t+1}
+=
+\widehat{\mu}
++
+\widehat{\Phi}X_t
++
+\widehat{\Sigma}\varepsilon_{t+1}^{P}.
+\]
+
+For forecasting purposes, the relevant object is the conditional expectation of the future state vector. Since the physical-measure innovation has conditional mean zero,
+
+\[
+E_t^P
+\left[
+\varepsilon_{t+1}^{P}
+\right]
+=
+0,
+\]
+
+the one-period-ahead conditional mean is
+
+\[
+E_t^P[X_{t+1}]
+=
+\widehat{\mu}
++
+\widehat{\Phi}X_t.
+\]
+
+The complete state vector contains both observable financial factors and inferred latent yield-curve factors,
+
+\[
+X_t
+=
+\begin{pmatrix}
+X_t^o\\
+X_t^u
+\end{pmatrix}.
+\]
+
+where the estimated transition matrix $\widehat{\Phi}$ combines the physical-measure dynamics of the observable and latent state blocks. Under the block-diagonal specification introduced earlier,
+
+\[
+\widehat{\Phi}
+=
+\begin{pmatrix}
+\widehat{\Phi}_o & 0_{10\times3}\\
+0_{3\times10} & \widehat{\rho}
+\end{pmatrix},
+\]
+
+where $\widehat{\Phi}_o$ is the $10\times10$ companion matrix constructed from the estimated VAR(5) coefficient matrices $\widehat{\rho}_1,\ldots,\widehat{\rho}_5$,
+
+\[
+\widehat{\Phi}_o
+=
+\begin{pmatrix}
+\widehat{\rho}_1 &
+\widehat{\rho}_2 &
+\widehat{\rho}_3 &
+\widehat{\rho}_4 &
+\widehat{\rho}_5\\
+I_2 & 0 & 0 & 0 & 0\\
+0 & I_2 & 0 & 0 & 0\\
+0 & 0 & I_2 & 0 & 0\\
+0 & 0 & 0 & I_2 & 0
+\end{pmatrix},
+\]
+
+and $\widehat{\rho}$ is the estimated $3\times3$ transition matrix governing the latent yield-curve factors. Hence, $\widehat{\Phi}$ contains the complete estimated physical-measure persistence and cross-dynamic structure required to propagate both the observable financial factors and the latent yield-curve factors forward through time.
+
+Consequently, the forecasts of the two state blocks can be obtained from their previously estimated physical-measure dynamics. For the observable financial factors, the forecast follows from the VAR(5) specification in Equation~\eqref{eq:observed_parameterization}. In conditional-expectation form,
+
+\[
+E_t^P[f_{t+1}^o]
+=
+\widehat{\rho}_1 f_t^o
++
+\widehat{\rho}_2 f_{t-1}^o
++
+\widehat{\rho}_3 f_{t-2}^o
++
+\widehat{\rho}_4 f_{t-3}^o
++
+\widehat{\rho}_5 f_{t-4}^o.
+\] For the latent yield-curve factors, the estimated AR(1) dynamics imply
+
+\[
+E_t^P[X_{t+1}^u]
+=
+\widehat{\rho}\,\widehat{X}_t^u.
+\] The two forecasts can therefore be combined into the forecast of the complete state vector,
+
+\[
+E_t^P[X_{t+1}]
+=
+\begin{pmatrix}
+E_t^P[X_{t+1}^o]\\
+E_t^P[X_{t+1}^u]
+\end{pmatrix}.
+\] Applying the estimated physical transition dynamics recursively provides the corresponding $h$-period-ahead state forecast,
+
+\[
+E_t^P[X_{t+h}].
+\]
+
+The state-vector forecast is, however, only the first component of the yield-curve forecasting procedure. The estimated affine term structure model provides the mapping from the state vector into yields. Once the model parameters have been estimated, the maturity-specific affine pricing coefficients are fixed and can be collected in $\widehat{A}$ and $\widehat{B}$. The expected $h$-period-ahead yield curve is therefore obtained as
+
+\[
+\widehat{Y}_{t+h|t}
+=
+\widehat{A}
++
+\widehat{B}
+E_t^P[X_{t+h}].
+\]
+
+Hence, forecasting separates naturally into two operations,
+
+\[
+X_t
+\longrightarrow
+E_t^P[X_{t+h}]
+\longrightarrow
+\widehat{Y}_{t+h|t}.
+\]
+
+The first operation uses the estimated physical-measure dynamics because the objective is to forecast the actual evolution of the state variables. The second operation uses the affine pricing coefficients obtained from the no-arbitrage term structure model. These coefficients incorporate the risk neutral pricing restrictions through the estimated $P$-to-$Q$ transformation but remain fixed when the estimated model is used for forecasting. Thus, future states are forecast under the physical measure $P$, while their mapping into the yield curve remains consistent with the risk neutral no-arbitrage pricing structure.
+
+
+\subsection{Hypothesis testing}
+
+Finally, once the full estimation framework has been established, the analysis proceeds to examine whether the inclusion of observable financial-risk factors provides incremental information for modelling and forecasting the yield curve. The empirical motivation is that financial-risk conditions, such as sovereign credit risk and broader market uncertainty, may contain information that is not fully captured by the latent yield-curve factors alone. Several complementary approaches can be used to assess this contribution.
+
+Following \citet{ang:piazzesi:2003}, one approach is to examine forecast-error variance decompositions. Future yields cannot be predicted perfectly because future shocks are unknown at the forecasting date. The resulting forecast error therefore has a conditional variance, which can be decomposed into the contributions of the different shocks in the model. This allows the analysis to identify how much of the forecast uncertainty for a particular yield maturity and forecast horizon is attributable to the observable financial factors relative to the latent yield-curve factors. In the present setting, such a decomposition can be used to examine whether shocks to the selected credit-risk and market-uncertainty variables account for a meaningful share of the forecast variance across different maturities.
+
+However, as emphasized by \citet{ang:piazzesi:2003}, variance decompositions are conditional on the estimated model and do not by themselves establish that the model provides superior forecasting performance in not yet observed data. A model may describe the in-sample dynamics well while still providing poor out-of-sample forecasts. Therefore, a more direct assessment of the incremental forecasting information contained in the financial factors is obtained by comparing out-of-sample forecast errors across competing model specifications.
+
+Following \citet{ang:piazzesi:2003}, the primary forecast-accuracy measures considered are the root mean squared error (RMSE) and the mean absolute deviation (MAD). For a given yield maturity $n$ and forecast horizon $h$, the RMSE is defined as
+
+\[
+\operatorname{RMSE}_{n,h}
+=
+\sqrt{
+\frac{1}{T_{\mathrm{OOS}}}
+\sum_{t=1}^{T_{\mathrm{OOS}}}
+\left(
+y_{t+h}^{(n)}
+-
+\widehat{y}_{t+h|t}^{(n)}
+\right)^2
+},
+\]
+
+where $y_{t+h}^{(n)}$ denotes the realized yield and
+$\widehat{y}_{t+h|t}^{(n)}$ denotes the corresponding out-of-sample forecast.
+
+The mean absolute deviation is defined as
+
+\[
+\operatorname{MAD}_{n,h}
+=
+\frac{1}{T_{\mathrm{OOS}}}
+\sum_{t=1}^{T_{\mathrm{OOS}}}
+\left|
+y_{t+h}^{(n)}
+-
+\widehat{y}_{t+h|t}^{(n)}
+\right|.
+\]
+
+Lower values of RMSE and MAD indicate greater out-of-sample forecast accuracy. The empirical comparison therefore evaluates whether the extended model containing observable financial-risk factors produces lower forecast errors than the benchmark latent-factor-only specification. Evidence of lower out-of-sample forecast errors would support the hypothesis that the observable financial-risk factors contain incremental predictive information for future yield-curve movements beyond that already captured by the latent factors.
+
+Having said this, the current research formulates the following null and alternative hypotheses for the out-of-sample forecast comparison.
+
+For the root mean squared error,
+\[
+H_{0,\mathrm{RMSE}}:
+\quad
+\operatorname{RMSE}_{\mathrm{extended}}
+\geq
+\operatorname{RMSE}_{\mathrm{latent}},
+\]
+\[
+H_{1,\mathrm{RMSE}}:
+\quad
+\operatorname{RMSE}_{\mathrm{extended}}
+<
+\operatorname{RMSE}_{\mathrm{latent}}.
+\]
+Thus, the null hypothesis states that the inclusion of observable financial-risk factors does not improve out-of-sample forecast accuracy relative to the latent-factor-only affine term structure model, whereas the alternative hypothesis states that the extended model produces lower forecast errors.
+
+Analogously, for the mean absolute deviation,
+
+\[
+H_{0,\mathrm{MAD}}:
+\quad
+\operatorname{MAD}_{\mathrm{extended}}
+\geq
+\operatorname{MAD}_{\mathrm{latent}},
+\]
+\[
+H_{1,\mathrm{MAD}}:
+\quad
+\operatorname{MAD}_{\mathrm{extended}}
+<
+\operatorname{MAD}_{\mathrm{latent}}.
+\]
+
+Here, the latent-factor-only specification serves as the benchmark model, while the extended specification additionally includes the observable financial-risk factors. For the future research purposes, it can be of the particular interest to construct the impulse response analysis for the selected financial factors to identify if their shocks are priced by the investors.
+
+\begin{comment}
+
+\section{Estimation Procedure}
+
+\section{Forecast Evaluation}
+
+\section{Model Comparison}
+
+\end{comment}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Results and discussion}\label{ch:results}
+
+\section{Descriptive Results}
+
+The plots are collected in the appendix. Figure~\ref{fig:yield curves-latest} compares the sovereign zero-coupon yield curves on 30 September 2026. Figures~\ref{fig:yield-surface-finland}-\ref{fig:yield-surface-italy} show the evolution of the yield curve across dates and maturities for Finland, Germany and Italy. Country-level yield distributions by maturity are provided in Figures~\ref{fig:yield-distributions-finland}-\ref{fig:yield-distributions-spain} in the appendix.
+
+Table~\ref{tab:yield_descriptive} reports descriptive statistics for the sovereign zero-coupon yield curves across countries and maturities. The yield series are expressed in percentage points.
+
+Table~\ref{tab:volatility_descriptive} reports descriptive statistics for the market volatility indices used in the analysis. Figures~\ref{fig:vix-daily} and~\ref{fig:vstoxx-daily} in the appendix show the corresponding daily series over their available samples.
+
+\begin{table}[htbp]
+\centering
+\caption{Descriptive statistics of market volatility indices}
+\label{tab:volatility_descriptive}
+
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\hline
+\textbf{Series} &
+\textbf{Obs.} &
+\textbf{Mean} &
+\textbf{Std. dev.} &
+\textbf{Min} &
+\textbf{Median} &
+\textbf{Max} &
+\textbf{Skewness} &
+\textbf{Excess kurtosis} \\
+\hline
+
+VIX EUR & 6738 & 17.07 & 7.67 & 7.58 & 14.60 & 74.10 & 1.792 & 4.867 \\
+VSTOXX  & 6809 & 22.99 & 9.21 & 10.68 & 20.77 & 87.51 & 1.900 & 5.168 \\
+
+\hline
+\end{tabular}%
+}
+\end{table}
+
+Table~\ref{tab:cds_descriptive} reports descriptive statistics for the sovereign 5-year CDS spreads used in the analysis. The CDS series are expressed in bias-ask spread basis points.
+\begin{table}[htbp]
+\centering
+\caption{Descriptive statistics of sovereign 5-year CDS spreads}
+\label{tab:cds_descriptive}
+
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\hline
+\textbf{Country} &
+\textbf{Obs.} &
+\textbf{Mean (bps)} &
+\textbf{Std. dev. (bps)} &
+\textbf{Min (bps)} &
+\textbf{Median (bps)} &
+\textbf{Max (bps)} &
+\textbf{Skewness} &
+\textbf{Excess kurtosis} \\
+\hline
+
+Finland     & 3574 & 48.03  & 30.58  & 15.13 & 55.77 & 149.62 & 0.413 & -0.734 \\
+Germany     & 3574 & 48.78  & 30.11  & 16.82 & 56.11 & 149.62 & 0.409 & -0.696 \\
+Ireland     & 3574 & 82.13  & 42.94  & 28.70 & 63.77 & 170.23 & 0.165 & -1.808 \\
+Netherlands & 3574 & 54.29  & 24.48  & 24.27 & 56.11 & 149.62 & 0.801 & 0.204 \\
+Portugal    & 3574 & 187.37 & 134.81 & 49.25 & 92.63 & 474.73 & 0.284 & -1.828 \\
+Spain       & 3574 & 144.31 & 87.62  & 49.25 & 90.75 & 251.00 & 0.278 & -1.850 \\
+
+\hline
+\end{tabular}%
+}
+\end{table}
+
+
+Table~\ref{tab:acf_sovereign} reports the autocorrelation coefficients of sovereign zero-coupon yield levels and their first differences at lags 1, 5, and 20. The yield levels exhibit very high persistence across countries and maturities, whereas the autocorrelation of yield changes is substantially lower.
+
+\begin{comment}
+\section{Model Estimation Results}
+
+\section{In-Sample Explanatory Performance}
+
+\section{Out-of-Sample Forecasting Performance}
+
+\section{Role of Credit Risk and Volatility Factors}
+\end{comment}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Conclusions}\label{ch:concl}
+
+Text Text Text Text Text Text Text Text Text  
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%bibliography
+\bibliographystyle{chicago}
+\addcontentsline{toc}{chapter}{Bibliography}
+\bibliography{References_Ruzhinskii}%see myreferences.bib
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\addcontentsline{toc}{chapter}{Appendix}
+\chapter*{Appendix: Additional descriptive statistics}%with an * to suppress numbering
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{A.\arabic{figure}}
+
+\clearpage  
+
+\end{document}

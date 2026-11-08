@@ -452,7 +452,7 @@ To summarize, the provided empirical evidence, it is contradictory across the ti
 
 %Newer evidence: Cochrane Piazzesi 2005, Diebold et al 2006
 
- \subsection{Statistical methods} \label{sec:statistics}%Nelson Siegel, DNS - then Transition towards AFNS
+ \section{Statistical methods} \label{sec:statistics}%Nelson Siegel, DNS - then Transition towards AFNS
 
 To begin with, the discount factors necessary for the cash flow pricing are naturally constructed from the zero-coupon curve, ie where the instruments do not pay any intermediate interest. However, the zero-coupon yield curve itself is non-observable market object  hence, the yields have to be directly implied from the market traded instruments. Generally, there is a scarcity of zero-coupon instruments on the market which complicates the task. The main challenge, however, is to construct the smooth curve to the observable instruments and fill in the missing gaps on the maturity curve for which no market traded instrument exists. For this purpose, conventional statistical methods like bootstrapping and interpolation may assist in recovering of the discount factors, but the resulting curve does not necessarily represent the market term structure shape. Instead, \citet{nelson:siegel:1987} approached this issue and suggested the parsimonious model which was able to replicate the real yield curve shape. The main benefit of the model is its simplicity and low number of parameters which made the operational aspect of model convenient while retaining the model's ability to replicate the economically sensible yield curve shape. The work by itself received a lot of attention and extensions, while the most notable one is by \citet{svensson:1994}. The corresponding model augmented its predecessor by adding two more parameters allowing for the fitting of the curve of more complex shapes, where the well-know mid maturity hump could be calibrated more rigorously. Despite the empirical success of both models, there still remained a question mark on their ability to dynamically model the curve, where the model would not require the constant calibration for each period, which is practically inconvenient.
 
@@ -699,7 +699,7 @@ Following the benchmark reform implemented on 2 October 2019, EONIA was calculat
 \Paragraph{Transition from EONIA to ESTR - implications} 
 he relation EONIA = €STR + 8.5 bps applies to the reformed EONIA methodology, not automatically to original EONIA before October 2019.
 
-\Paragraph{Bloomberg historical data indexing} According to Bloomberg Support, historical observations retrieved through `PX_LAST`, including the Excel `BDH` function, are indexed by the benchmark's effective or reference date rather than its publication timestamp. For example, the €STR fixing calculated from Monday's transactions is published on Tuesday morning but appears under Monday's date in the Bloomberg historical time series. Thus, the observation date identifies the period represented by the fixing, not necessarily the date on which the information became available to market participants.
+\Paragraph{Bloomberg historical data indexing} According to Bloomberg Support, historical observations retrieved through $PX_LAST$, including the Excel "BDH" function, are indexed by the benchmark's effective or reference date rather than its publication timestamp. For example, the €STR fixing calculated from Monday's transactions is published on Tuesday morning but appears under Monday's date in the Bloomberg historical time series. Thus, the observation date identifies the period represented by the fixing, not necessarily the date on which the information became available to market participants.
 
 \Paragraph{Implications for time-series alignment} Assuming a market valuation cutoff of approximately 17:30 CET the latest, neither the original EONIA fixing nor the €STR fixing for business day \(t\) would have been publicly available at the valuation time on that same day. Original EONIA was published at approximately 19:00 CET on day \(t\), while €STR and reformed EONIA were published on the following TARGET business day.
 
@@ -722,6 +722,7 @@ Whether both series have gaps, exceptional observations or revised fixings
 
 The market-wide risk variables provide substantially better temporal coverage than the sovereign CDS series. VSTOXX is available over the full sovereign yield curve sample from 2020-01-03 to 2026-10-30. Neither source series contains internal missing observations. Nevertheless, differences between the trading calendars produce 169 unmatched yield curve dates for VSTOXX and 219 within-sample unmatched dates for VIX. Constructing the final estimation sample will therefore require harmonising the trading-day indices with the government curve time series. This may involve removing non-common dates or carrying the most recently observed index value forward over market-calendar gaps. 
 
+\begin{comment}
 \begin{itemize}Sovereign yields
 \item Joined the two historical exports into one time series and sorted the dates.
 \item Converted Bloomberg error entries and nonnumeric values into missing values.
@@ -745,7 +746,57 @@ The market-wide risk variables provide substantially better temporal coverage th
 \item Did not interpolate or carry earlier values forward.
 \item For the correlations, I then kept only dates when every yield series, all seven merged CDS series, VIX and VSTOXX were observed. This gave 4,492 common dates, from 5 September 2008 to 1 September 2026. Correlations used the levels, not daily changes.
 \end{itemize}
+\end{comment}
 
+Unit consistency is essential for the bond-price recursion discussed in Section <>. Before the maximum-likelihood stage, the transformed short-rate proxy is expressed in percentage points per model period, while the sovereign yields are expressed as annualized percentage points. According to Bloomberg Support, the sovereign yields are already continuously compounded on an ACT/365 basis.
+
+The implementation of bond pricing recursion uses decimal rate units of the supplied data points. For that purpose the observed sovereign yields are divided by 100 without any further compounding transformation. The short-rate regression need not be re-estimated as its estimated intercept (\(\widehat{\delta}_0\)) and observable-factor loadings (\(\widehat{\delta}_{11}\))  are also divided by 100. For an unchanged sample and regressor matrix, dividing the OLS dependent variable by 100 divides its estimated intercept and slopes by 100. Converting the coefficients after estimation is therefore equivalent to estimating the regression using a decimal-valued dependent variable.
+
+The reason for using decimal rates is driven by bond-price equation. For a bond paying one unit at maturity, with an annualized continuously compounded yield \(Y_t\) and maturity \(\tau\) in years,
+$$
+P_t=\exp(-Y_t\tau).
+$$
+For a one-year maturity and a yield of 5\%, the appropriate input is \(Y_t=0.05\), giving
+$$
+P_t=e^{-0.05}\approx0.9512.
+$$
+Entering the percentage-point quotation \(5\) into the same formula would instead give
+$$
+P_t=e^{-5}\approx0.00674.
+$$
+This would incorrectly treat the annual yield as 500\% and substantially understate the bond price. Percentage-point inputs could be retained only if the pricing formulas explicitly incorporated the corresponding conversion.
+
+During second-stage estimation, each candidate parameter vector determines the risk-neutral dynamics through
+$$
+\mu^Q=\mu-\Sigma\lambda_0,
+\qquad
+\Phi^Q=\Phi-\Sigma\lambda_1.
+$$
+Thus, \(\lambda_0\) adjusts the transition intercept when moving from the physical to the risk-neutral measure, while \(\lambda_1\) adjusts the transition matrix. The candidate latent short-rate loadings, \(\delta_{12}\), complete the short-rate equation in decimal units per model period. These candidate parameters, together with the fixed first-stage estimates, determine the log bond-price coefficients \(\bar A_n\) and \(\bar B_n\) through the pricing recursion.
+Under the convention of 260 model periods per year, these coefficients are converted into annualized yield coefficients:
+$$
+A_n=-\frac{260}{n}\bar A_n,
+\qquad
+B_n=-\frac{260}{n}\bar B_n.
+$$
+At this point, only the yield coefficients have been calculated. Fitted yields cannot yet be obtained because the latent states remain unknown. No additional division by 100 is applied to these coefficients as they are by construction are already compatible with annualized decimal yields.
+The coefficients for the three selected inversion maturities are then combined with the observed yields and observable states to recover the latent states:
+$$
+X_t^u
+=
+(B^{u,*})^{-1}
+\left(Y_t^*-A^*-B^{o,*}X_t^o\right),
+$$
+provided that \(B^{u,*}\) is nonsingular and numerically well-conditioned. For that, the observed yields \(Y_t^*\) must be expressed in annualized continuously compounded decimals to match the yield coefficients. Then the recovered latent states retain their model normalization and do not require any additional conversion.
+Once the latent states have been recovered, the complete state vector is available, and fitted yields can be calculated:
+$$
+\widehat Y_t=A+B^oX_t^o+B^uX_t^u.
+$$
+The three inversion yields are reproduced exactly, subject to numerical precision. Differences between observed and fitted yields at the remaining maturities constitute measurement errors, expressed in annualized decimal yield units. 
+\begin{comment}
+These errors, together with the recovered latent-state innovations and the transformation Jacobian, enter the likelihood. The maximum-likelihood procedure repeats this sequence for each candidate structural parameter vector: pricing recursion, conversion to yield coefficients, latent-state recovery, yield fitting, and likelihood evaluation. It does not estimate \(A\), \(B\), or each latent-state observation as independent free parameters. At the optimum, the final structural parameters determine the pricing coefficients and recovered state series used to construct the fitted yield curve. 
+\end{comment}
+Fitted yields remain in annualized decimal units and may be multiplied by 100 for presentation in percentage points.
 
 \subsubsection{Descriptives}
 
@@ -1033,6 +1084,17 @@ the covariance matrix of the observable-factor innovations is
 \Omega\Omega'.
 \)
 The lower-triangular form of $\Omega$ provides an identified Cholesky-type parameterization of the contemporaneous innovation covariance matrix, following the normalization employed by \citet{ang:piazzesi:2003}. This restriction concerns the statistical identification of the shock-loading matrix and does not by itself require a structural causal interpretation of the ordering of the financial factors.
+
+\paragraph{Order of observed VAR}
+
+\begin{itemize}
+\item ACF
+\item Unit root test results
+\item Selection of the differences for italian CDS and observed values for VSTOXX. Show the count of 0-diff observations in the italian CDS time series.
+\item Lag selection - information criterion and Likelihood Ratio tests 
+\item Final VAR(5) residual tests and stability tests (VAR run with constant)
+\item VAR(6) - the individual residual autocorrelation LB tests are not rejected
+
 
 \subsubsection{Unobserved factors}
 Following the parsimonious latent-factor specification of \citet{ang:piazzesi:2003}, the latent yield curve factors are assumed to follow a first-order autoregressive process,
