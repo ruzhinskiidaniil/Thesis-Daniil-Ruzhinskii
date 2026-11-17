@@ -2,9 +2,9 @@
 
 # Shared sample boundaries, inclusive.
 training_sample_start_date = "2008-09-05"
-training_sample_end_date = "2025-10-30"
+training_sample_end_date = "2025-10-31"
 
-forecast_sample_start_date = "2025-10-31"
+forecast_sample_start_date = "2025-11-03"
 forecast_sample_end_date = "2026-10-30"
 
 # Standardized model clock.

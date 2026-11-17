@@ -12,35 +12,34 @@
 \contentsline {section}{\numberline {2.5}Macro term structure models}{21}{}%
 \contentsline {section}{\numberline {2.6}Credit and market uncertainty}{22}{}%
 \contentsline {chapter}{\numberline {3}Methodology}{27}{}%
-\contentsline {section}{\numberline {3.1}Motivation for the methodology}{27}{}%
-\contentsline {section}{\numberline {3.2}Data}{29}{}%
-\contentsline {subsection}{\numberline {3.2.1}Yield Curve Data}{29}{}%
-\contentsline {subsection}{\numberline {3.2.2}Credit Risk and Market Volatility variables}{31}{}%
-\contentsline {subsubsection}{Short Rate Proxy}{32}{}%
-\contentsline {subsubsection}{Data manipulations and time series alignment}{34}{}%
-\contentsline {subsubsection}{Descriptives}{36}{}%
-\contentsline {section}{\numberline {3.3}Empirical Model}{38}{}%
-\contentsline {subsection}{\numberline {3.3.1}Reference model - \citep {ang:piazzesi:2003} discrete-time Gaussian affine specification}{38}{}%
-\contentsline {paragraph}{One model period}{38}{}%
-\contentsline {subsection}{\numberline {3.3.2}State vector and factor dynamics}{39}{}%
-\contentsline {subsubsection}{State vector formulation}{39}{}%
-\contentsline {subsubsection}{Observed factors}{40}{}%
-\contentsline {paragraph}{Order of observed VAR}{41}{}%
-\contentsline {subsubsection}{Unobserved factors}{41}{}%
-\contentsline {subsubsection}{Joint dynamics of observed and unobserved vectors}{42}{}%
-\contentsline {subsection}{\numberline {3.3.3}Short rate dynamics}{45}{}%
-\contentsline {subsection}{\numberline {3.3.4}Market price of risk dynamics}{45}{}%
-\contentsline {paragraph}{Parametrization of market price of risk.}{49}{}%
-\contentsline {subsubsection}{Affine bond and yield}{51}{}%
-\contentsline {subsection}{\numberline {3.3.5}Estimation sequence}{55}{}%
-\contentsline {paragraph}{Problem statement.}{55}{}%
-\contentsline {paragraph}{Observed items.}{57}{}%
-\contentsline {paragraph}{Unobserved items.}{58}{}%
-\contentsline {paragraph}{Yield curve fitting}{61}{}%
-\contentsline {paragraph}{Forecasting mechanics.}{63}{}%
-\contentsline {subsection}{\numberline {3.3.6}Hypothesis testing}{65}{}%
-\contentsline {chapter}{\numberline {4}Results and discussion}{69}{}%
-\contentsline {section}{\numberline {4.1}Descriptive Results}{69}{}%
-\contentsline {chapter}{\numberline {5}Conclusions}{71}{}%
-\contentsline {chapter}{Bibliography}{71}{}%
-\contentsline {chapter}{Appendix}{75}{}%
+\contentsline {section}{\numberline {3.1}Data}{27}{}%
+\contentsline {subsection}{\numberline {3.1.1}Yield Curve Data}{27}{}%
+\contentsline {subsection}{\numberline {3.1.2}Credit Risk and Market Volatility variables}{28}{}%
+\contentsline {subsubsection}{Short Rate Proxy}{29}{}%
+\contentsline {subsubsection}{Data manipulations and time series alignment}{31}{}%
+\contentsline {section}{\numberline {3.2}Empirical Model}{33}{}%
+\contentsline {subsection}{\numberline {3.2.1}State vector and factor dynamics}{33}{}%
+\contentsline {subsubsection}{State vector formulation}{33}{}%
+\contentsline {subsubsection}{Observed factors}{35}{}%
+\contentsline {paragraph}{Order of observed VAR}{36}{}%
+\contentsline {subsubsection}{Unobserved factors}{36}{}%
+\contentsline {subsubsection}{Joint dynamics of observed and unobserved vectors}{37}{}%
+\contentsline {subsection}{\numberline {3.2.2}Short rate dynamics}{39}{}%
+\contentsline {subsection}{\numberline {3.2.3}Market price of risk dynamics}{39}{}%
+\contentsline {paragraph}{Parametrization of market price of risk.}{41}{}%
+\contentsline {subsubsection}{Affine bond and yield}{43}{}%
+\contentsline {subsection}{\numberline {3.2.4}Estimation sequence}{44}{}%
+\contentsline {paragraph}{Problem statement.}{44}{}%
+\contentsline {paragraph}{Observed items.}{47}{}%
+\contentsline {paragraph}{Unobserved items.}{48}{}%
+\contentsline {paragraph}{Yield curve fitting}{53}{}%
+\contentsline {paragraph}{Forecasting mechanics.}{54}{}%
+\contentsline {subsection}{\numberline {3.2.5}Hypothesis testing}{55}{}%
+\contentsline {chapter}{\numberline {4}Results and discussion}{59}{}%
+\contentsline {section}{\numberline {4.1}Descriptive Results}{59}{}%
+\contentsline {subsubsection}{Descriptives}{59}{}%
+\contentsline {chapter}{\numberline {5}Conclusions}{61}{}%
+\contentsline {chapter}{Bibliography}{61}{}%
+\contentsline {chapter}{Appendix}{65}{}%
+\contentsline {subsection}{\numberline {5.0.1}Derivation of Risk-neutral state vector dynamics}{67}{}%
+\contentsline {subsubsection}{Derivation of affine bond and yield}{70}{}%

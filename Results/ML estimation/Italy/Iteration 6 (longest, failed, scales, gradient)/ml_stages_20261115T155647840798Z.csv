@@ -1,0 +1,4 @@
+stage,optimizer_success,termination_message,iterations,optimizer_evaluations,tracked_evaluations,accepted_evaluations,rejected_evaluations,starting_negative_loglik,endpoint_negative_loglik,best_negative_loglik,elapsed_seconds
+1,False,Maximum number of function evaluations has been exceeded.,210,100000,100001,99340,661,15110493733443.97,-286755.57784750627,-286755.63465432473,4516.854193332838
+2,True,Optimization terminated successfully.,475,189004,189005,187451,1554,-286755.63465432473,-335779.94352051703,-335779.94352051703,8337.348087167135
+3,True,Optimization terminated successfully.,165,67842,67843,66799,1044,-335779.94352051703,-337036.7403216752,-337036.7403216752,3567.5637495000847

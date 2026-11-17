@@ -1,0 +1,12 @@
+,value
+optimizer_success,False
+termination_message,Maximum number of function evaluations has been exceeded.
+iterations,52
+optimizer_evaluations,20000
+tracked_evaluations,20001
+accepted_evaluations,19860
+rejected_evaluations,141
+starting_negative_loglik,-267602.0856809841
+endpoint_negative_loglik,-285848.94817796454
+best_negative_loglik,-285848.94818156963
+elapsed_seconds,948.3315602089278

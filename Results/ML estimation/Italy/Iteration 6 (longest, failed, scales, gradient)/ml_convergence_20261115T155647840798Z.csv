@@ -1,0 +1,4 @@
+stage,best_negative_loglik,powell_success,termination_message,nll_improvement_per_obs,nll_stable,gradient_per_obs,gradient_step_difference,gradient_acceptable,hessian_acceptable,se_relative_difference,convergence_verified
+1,-286755.63465432473,False,Maximum number of function evaluations has been exceeded.,0.0013944410212079767,False,389.6098776676727,124.46092706385492,False,False,,False
+2,-335779.94352051703,True,Optimization terminated successfully.,2.0027586736591916e-06,True,3.3820197550691606,2.2591791312843994,False,False,,False
+3,-337036.7403216752,True,Optimization terminated successfully.,4.5236024416234566e-07,True,2.432105659067395,1.279830966442494,False,False,,False

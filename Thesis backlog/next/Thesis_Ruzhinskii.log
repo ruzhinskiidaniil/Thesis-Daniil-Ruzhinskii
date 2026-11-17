@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.4.18)  8 NOV 2026 11:45
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.4.18)  15 NOV 2026 21:31
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -242,7 +242,27 @@ File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count295
 \l__pdf_internal_box=\box62
 )
-(./Thesis_Ruzhinskii.aux)
+(./Thesis_Ruzhinskii.aux
+
+LaTeX Warning: Label `eq:risk_neutral_pricing' multiply defined.
+
+
+LaTeX Warning: Label `eq:rn_expectation_transform' multiply defined.
+
+
+LaTeX Warning: Label `eq:radon_nikodym' multiply defined.
+
+
+LaTeX Warning: Label `eq:market_price_risk' multiply defined.
+
+
+LaTeX Warning: Label `eq:risk_neutral_state_dynamics_compact' multiply defined.
+
+
+
+LaTeX Warning: Label `eq:one_period_bond_affine' multiply defined.
+
+)
 \openout1 = `Thesis_Ruzhinskii.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 44.
@@ -259,8 +279,7 @@ LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 44.
 LaTeX Font Info:    ... okay on input line 44.
 LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 44.
 LaTeX Font Info:    ... okay on input line 44.
-
-(/usr/local/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+ (/usr/local/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count296
 \scratchdimen=\dimen174
@@ -454,75 +473,86 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 ]
 Chapter 3.
-
+Excluding 'comment' comment.
 
 [27]
-Underfull \vbox (badness 1281) has occurred while \output is active []
+Underfull \vbox (badness 5878) has occurred while \output is active []
 
 
 
 [28] Excluding 'comment' comment.
 
-[29]
-Underfull \vbox (badness 6542) has occurred while \output is active []
-
-
-
-[30]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
-
-[31] Excluding 'comment' comment. Excluding 'comment' comment.
-
-[32]
-./Thesis_Ruzhinskii.tex:693: Undefined control sequence.
-l.693 \Paragraph
+[29{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.en
+c}]
+./Thesis_Ruzhinskii.tex:660: Undefined control sequence.
+l.660 \Paragraph
                 {Historical publication conventions and rate availability.} ...
 
 ? 
-./Thesis_Ruzhinskii.tex:699: Undefined control sequence.
-l.699 \Paragraph
-                {Transition from EONIA to ESTR - implications}
-? 
-
-
-[33{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.en
-c}]
-./Thesis_Ruzhinskii.tex:702: Undefined control sequence.
-l.702 \Paragraph
+./Thesis_Ruzhinskii.tex:666: Undefined control sequence.
+l.666 \Paragraph
                 {Bloomberg historical data indexing} According to Bloomberg ...
 
 ? 
-./Thesis_Ruzhinskii.tex:704: Undefined control sequence.
-l.704 \Paragraph
+./Thesis_Ruzhinskii.tex:668: Undefined control sequence.
+l.668 \Paragraph
                 {Implications for time-series alignment} Assuming a market v...
 
 ? 
-Excluding 'comment' comment.
 
-[34] Excluding 'comment' comment.
 
-[35] Excluding 'comment' comment.
+[30] Excluding 'comment' comment. Excluding 'comment' comment.
+
+[31]
+
+[32] Excluding 'comment' comment.
+
+[33]
+
+[34]
+
+[35]
 
 [36]
 
-[37] Excluding 'comment' comment. Excluding 'comment' comment.
+[37]
 
 [38]
 
 [39]
 
 [40]
+Underfull \vbox (badness 1888) has occurred while \output is active []
+
+
 
 [41]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
 
 [42]
 
 [43]
+
+./Thesis_Ruzhinskii.tex:1400: LaTeX Error: \begin{document} ended by \end{itemi
+ze}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1400 \end{itemize}
+                    
+? 
+./Thesis_Ruzhinskii.tex:1400: Extra \endgroup.
+\end  ...end#1\endcsname \@checkend {#1}\endgroup 
+                                                  \UseHook {env/#1/after}\if...
+l.1400 \end{itemize}
+                    
+? 
+./Thesis_Ruzhinskii.tex:1405: Undefined control sequence.
+l.1405 ...yed in the reference framework of \citeo
+                                                  {ang:piazzesi:2003}.
+? 
+
 
 [44]
 
@@ -530,67 +560,15 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 [46]
 
-[47]
-./Thesis_Ruzhinskii.tex:1515: Missing $ inserted.
-<inserted text> 
-                $
-l.1515 ...ket price of risk specification, \lambda
-                                                  _t=\lambda_0+\lambda_1X_t,
-? 
-
-./Thesis_Ruzhinskii.tex:1516: LaTeX Error: \begin{itemize} on input line 1090 e
-nded by \end{equation*}.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.1516 \]
-         
-? 
-./Thesis_Ruzhinskii.tex:1516: Missing $ inserted.
-<inserted text> 
-                $
-l.1516 \]
-         
-? 
-
-
-[48]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
-
-[49]
-
-[50]
-
-[51]
-
-[52]
-
-[53]
-./Thesis_Ruzhinskii.tex:2034: Undefined control sequence.
-l.2034 ...yed in the reference framework of \citeo
-                                                  {ang:piazzesi:2003}.
-? 
-
-
-[54]
-
-[55]
-
-[56]
-
 Package amsmath Warning: Bracket group [\text {Observed: } f_t^o,f_{t-1}^o,\ldo
 ts ,f_{t-5}^o] at formula start!
 (amsmath)                It could be a misspelled positional argument.
 (amsmath)                If it belongs to the formula add a \relax in
-(amsmath)                front to hide it on input line 2186.
+(amsmath)                front to hide it on input line 1555.
 
 
 
-[57
+[47
 
 
 ]
@@ -599,124 +577,143 @@ Package amsmath Warning: Bracket group [\text {Observed: } r_t,X_t^o] at formul
 a start!
 (amsmath)                It could be a misspelled positional argument.
 (amsmath)                If it belongs to the formula add a \relax in
-(amsmath)                front to hide it on input line 2250.
+(amsmath)                front to hide it on input line 1619.
 
 
 
-[58]
+[48]
 
-[59]
+[49]
 
-[60]
+[50]
 
 Package amsmath Warning: Bracket group [\text {Observed: } Y_t,X_t^o] at formul
 a start!
 (amsmath)                It could be a misspelled positional argument.
 (amsmath)                If it belongs to the formula add a \relax in
-(amsmath)                front to hide it on input line 2479.
+(amsmath)                front to hide it on input line 1848.
 
-./Thesis_Ruzhinskii.tex:2488: Undefined control sequence.
-l.2488 \Paragraph
+./Thesis_Ruzhinskii.tex:1857: Undefined control sequence.
+l.1857 \Paragraph
                  {Selection of Yields for inversion of latent factors}
 ? 
 
 
-[61]
+[51]
 
-[62]
+[52] Excluding 'comment' comment.
 
-LaTeX Warning: Reference `eq:physical_state_dynamics' on page 63 undefined on i
-nput line 2578.
+[53]
 
-
-
-[63]
-
-LaTeX Warning: Reference `eq:observed_parameterization' on page 64 undefined on
- input line 2653.
+LaTeX Warning: Reference `eq:observed_parameterization' on page 54 undefined on
+ input line 2019.
 
 
 
-[64]
+[54]
 
-[65]
+[55]
 
-[66] Excluding 'comment' comment.
+[56] Excluding 'comment' comment.
 
-[67]
+[57]
 
-[68
+[58
 
 ]
 Chapter 4.
 
-LaTeX Warning: Reference `fig:yield curves-latest' on page 69 undefined on inpu
-t line 2808.
 
+[59]
 
-LaTeX Warning: Reference `fig:yield-surface-finland' on page 69 undefined on in
-put line 2808.
-
-
-LaTeX Warning: Reference `fig:yield-surface-italy' on page 69 undefined on inpu
-t line 2808.
-
-
-LaTeX Warning: Reference `fig:yield-distributions-finland' on page 69 undefined
- on input line 2808.
-
-
-LaTeX Warning: Reference `fig:yield-distributions-spain' on page 69 undefined o
-n input line 2808.
-
-
-LaTeX Warning: Reference `tab:yield_descriptive' on page 69 undefined on input 
-line 2810.
-
-
-LaTeX Warning: Reference `fig:vix-daily' on page 69 undefined on input line 281
-2.
-
-
-LaTeX Warning: Reference `fig:vstoxx-daily' on page 69 undefined on input line 
-2812.
-
-
-LaTeX Warning: Reference `tab:acf_sovereign' on page 69 undefined on input line
- 2874.
-
-Excluding 'comment' comment.
-
-[69]
-
-[70]
+[60]
 Chapter 5.
 (./Thesis_Ruzhinskii.bbl
 
-[71
+[61
 
 ]
 
-[72
+[62
 
 ]
 
-[73]
+[63]
 ./Thesis_Ruzhinskii.bbl:152: Undefined control sequence.
 l.152 \newblock \url
                     {https://chatgpt.com/}.
 ? 
 
 
-[74])
+[64])
 
-[75]
+[65]
 
-[76
+[66
 
 ]
 
-[77] (./Thesis_Ruzhinskii.aux)
+[67]
+
+[68]
+./Thesis_Ruzhinskii.tex:2463: Missing $ inserted.
+<inserted text> 
+                $
+l.2463 ...ket price of risk specification, \lambda
+                                                  _t=\lambda_0+\lambda_1X_t,
+? 
+
+./Thesis_Ruzhinskii.tex:2464: LaTeX Error: \begin{document} ended by \end{equat
+ion*}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.2464 \]
+         
+? 
+./Thesis_Ruzhinskii.tex:2464: Missing $ inserted.
+<inserted text> 
+                $
+l.2464 \]
+         
+? 
+./Thesis_Ruzhinskii.tex:2464: Extra \endgroup.
+<recently read> \endgroup 
+                          
+l.2464 \]
+         
+? 
+
+
+[69]
+
+[70]
+
+[71]
+
+[72]
+
+./Thesis_Ruzhinskii.tex:2840: LaTeX Error: \begin{document} ended by \end{itemi
+ze}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.2840 \end{itemize}
+                    
+? 
+./Thesis_Ruzhinskii.tex:2840: Extra \endgroup.
+\end  ...end#1\endcsname \@checkend {#1}\endgroup 
+                                                  \UseHook {env/#1/after}\if...
+l.2840 \end{itemize}
+                    
+? 
+
+
+[73] (./Thesis_Ruzhinskii.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
@@ -725,15 +722,18 @@ L3 programming layer <2025-01-18>
 
 LaTeX Warning: There were undefined references.
 
+
+LaTeX Warning: There were multiply-defined labels.
+
  ) 
 Here is how much of TeX's memory you used:
- 3867 strings out of 473190
- 59487 string characters out of 5715800
- 453815 words of memory out of 5000000
- 27052 multiletter control sequences out of 15000+600000
+ 3857 strings out of 473190
+ 59235 string characters out of 5715800
+ 454762 words of memory out of 5000000
+ 27042 multiletter control sequences out of 15000+600000
  568799 words of font info for 72 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 66i,13n,67p,3045b,405s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 66i,13n,67p,3045b,403s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb
 ></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb>
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx8.pfb></
@@ -755,10 +755,10 @@ texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/local/texlive/2025/t
 exmf-dist/fonts/type1/public/amsfonts/cm/cmti9.pfb></usr/local/texlive/2025/tex
 mf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive/2025
 /texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb>
-Output written on Thesis_Ruzhinskii.pdf (87 pages, 485055 bytes).
+Output written on Thesis_Ruzhinskii.pdf (83 pages, 477216 bytes).
 PDF statistics:
- 393 PDF objects out of 1000 (max. 8388607)
- 258 compressed objects within 3 object streams
+ 380 PDF objects out of 1000 (max. 8388607)
+ 249 compressed objects within 3 object streams
  0 named destinations out of 1000 (max. 500000)
  6 words of extra memory for PDF output out of 10000 (max. 10000000)
 

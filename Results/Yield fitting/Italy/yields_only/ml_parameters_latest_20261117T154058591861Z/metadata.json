@@ -1,0 +1,46 @@
+{
+  "country": "Italy",
+  "specification": "yields_only",
+  "source_ml_file": "/Users/nicetoMitchu/School/Hanken/Thesis/Thesis/Results/ML estimation/Italy/yields_only/ml_parameters_latest.npz",
+  "source_data_file": "/Users/nicetoMitchu/School/Hanken/Thesis/Thesis/Data/Cleansed_outputs/thesis_data.xlsx",
+  "optimizer_success": true,
+  "termination_message": "Optimization terminated successfully.",
+  "saved_negative_loglik": -355518.0772637336,
+  "model_type": "Three-factor yields-only ATSM",
+  "n_latent_states": 3,
+  "n_estimated_parameters": 21,
+  "model_periods_per_year": 260,
+  "state_names": [
+    "Unobs1",
+    "Unobs2",
+    "Unobs3"
+  ],
+  "inversion_maturities": [
+    "3M",
+    "2Y",
+    "10Y"
+  ],
+  "measurement_error_maturities": [
+    "6M",
+    "1Y",
+    "3Y",
+    "4Y",
+    "5Y",
+    "6Y",
+    "7Y",
+    "8Y",
+    "9Y",
+    "15Y",
+    "20Y",
+    "30Y"
+  ],
+  "conditioning_date": "2008-09-08T00:00:00",
+  "evaluation_start": "2008-09-09T00:00:00",
+  "evaluation_end": "2025-10-31T00:00:00",
+  "evaluation_observations": 4474,
+  "yield_units": "annualized continuously compounded decimals",
+  "short_rate_units": "decimals per model period",
+  "error_definition": "observed minus fitted",
+  "fit_type": "in-sample reconstruction using contemporaneous inversion yields",
+  "inversion_condition_number": 3.483595626261876
+}

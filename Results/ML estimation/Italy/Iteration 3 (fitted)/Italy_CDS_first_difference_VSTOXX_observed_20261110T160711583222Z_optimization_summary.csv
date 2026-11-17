@@ -1,0 +1,12 @@
+,value
+optimizer_success,True
+termination_message,Optimization terminated successfully.
+iterations,29
+optimizer_evaluations,11626
+tracked_evaluations,11627
+accepted_evaluations,11559
+rejected_evaluations,68
+starting_negative_loglik,-285848.94818156963
+endpoint_negative_loglik,-286676.73988012853
+best_negative_loglik,-286676.73988012853
+elapsed_seconds,517.9319695830345

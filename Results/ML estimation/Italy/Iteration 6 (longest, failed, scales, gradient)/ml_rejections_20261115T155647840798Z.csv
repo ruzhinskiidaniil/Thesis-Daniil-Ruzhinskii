@@ -1,0 +1,4 @@
+reason,count
+InvalidCandidateError: Latent states fail exact yield reconstruction.,2723
+InvalidCandidateError: Latent inversion matrix is singular or poorly conditioned.,531
+InvalidCandidateError: Numerical overflow or invalid arithmetic in pricing recursion.,5

@@ -1,0 +1,38 @@
+,value
+country,Italy
+specification,CDS_first_difference_VSTOXX_observed
+run_id,20261115T155647840798Z
+likelihood_start,2008-09-16T00:00:00
+likelihood_end,2025-10-31T00:00:00
+likelihood_observations,4469
+number_of_stages,3
+best_stage,3
+starting_negative_loglik,15110493733443.97
+best_negative_loglik,-337036.7403216752
+best_loglik,337036.7403216752
+final_stage_endpoint_nll,-337036.7403216752
+total_iterations,850
+total_evaluations,356849
+accepted_evaluations,353590
+rejected_evaluations,3259
+elapsed_seconds,16421.766030000057
+best_stage_success,True
+best_stage_termination,Optimization terminated successfully.
+final_stage_success,True
+final_stage_termination,Optimization terminated successfully.
+inference_method,Observed-information numerical Hessian
+inference_status,rejected
+inference_failure_reason,InferenceRejectedError: Observed information is not positive definite.
+hessian_condition_number,598329626657.7966
+hessian_min_eigenvalue,-24544.29343820542
+hessian_step,0.001
+significant_parameters_5pct,
+n_free_parameters,25
+lambda0_observed_restricted,True
+convergence_verified,False
+convergence_nll_stable,True
+convergence_gradient_acceptable,False
+convergence_hessian_acceptable,False
+promotion_approved,False
+parameters_archive,/Users/nicetoMitchu/School/Hanken/Thesis/Thesis/Results/ML estimation/Italy/CDS_first_difference_VSTOXX_observed/ml_parameters_20261115T155647840798Z.npz
+parameters_latest_updated,False
