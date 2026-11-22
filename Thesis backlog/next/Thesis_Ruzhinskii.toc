@@ -3,7 +3,7 @@
 \contentsline {section}{\numberline {1.1}Purpose}{4}{}%
 \contentsline {section}{\numberline {1.2}Contribution}{4}{}%
 \contentsline {section}{\numberline {1.3}Limitations}{4}{}%
-\contentsline {paragraph}{Structure}{5}{}%
+\contentsline {paragraph}{Structure.}{5}{}%
 \contentsline {chapter}{\numberline {2}Theory and prior research}{7}{}%
 \contentsline {section}{\numberline {2.1}Bond Prices and Interest Rates}{7}{}%
 \contentsline {section}{\numberline {2.2}Expectation hypothesis and premiums}{12}{}%
@@ -12,34 +12,57 @@
 \contentsline {section}{\numberline {2.5}Macro term structure models}{21}{}%
 \contentsline {section}{\numberline {2.6}Credit and market uncertainty}{22}{}%
 \contentsline {chapter}{\numberline {3}Methodology}{27}{}%
-\contentsline {section}{\numberline {3.1}Data}{27}{}%
-\contentsline {subsection}{\numberline {3.1.1}Yield Curve Data}{27}{}%
-\contentsline {subsection}{\numberline {3.1.2}Credit Risk and Market Volatility variables}{28}{}%
-\contentsline {subsubsection}{Short Rate Proxy}{29}{}%
-\contentsline {subsubsection}{Data manipulations and time series alignment}{31}{}%
-\contentsline {section}{\numberline {3.2}Empirical Model}{33}{}%
-\contentsline {subsection}{\numberline {3.2.1}State vector and factor dynamics}{33}{}%
-\contentsline {subsubsection}{State vector formulation}{33}{}%
-\contentsline {subsubsection}{Observed factors}{35}{}%
-\contentsline {paragraph}{Order of observed VAR}{36}{}%
-\contentsline {subsubsection}{Unobserved factors}{36}{}%
-\contentsline {subsubsection}{Joint dynamics of observed and unobserved vectors}{37}{}%
-\contentsline {subsection}{\numberline {3.2.2}Short rate dynamics}{39}{}%
-\contentsline {subsection}{\numberline {3.2.3}Market price of risk dynamics}{39}{}%
-\contentsline {paragraph}{Parametrization of market price of risk.}{41}{}%
-\contentsline {subsubsection}{Affine bond and yield}{43}{}%
-\contentsline {subsection}{\numberline {3.2.4}Estimation sequence}{44}{}%
-\contentsline {paragraph}{Problem statement.}{44}{}%
-\contentsline {paragraph}{Observed items.}{47}{}%
-\contentsline {paragraph}{Unobserved items.}{48}{}%
-\contentsline {paragraph}{Yield curve fitting}{53}{}%
-\contentsline {paragraph}{Forecasting mechanics.}{54}{}%
-\contentsline {subsection}{\numberline {3.2.5}Hypothesis testing}{55}{}%
-\contentsline {chapter}{\numberline {4}Results and discussion}{59}{}%
-\contentsline {section}{\numberline {4.1}Descriptive Results}{59}{}%
-\contentsline {subsubsection}{Descriptives}{59}{}%
-\contentsline {chapter}{\numberline {5}Conclusions}{61}{}%
-\contentsline {chapter}{Bibliography}{61}{}%
-\contentsline {chapter}{Appendix}{65}{}%
-\contentsline {subsection}{\numberline {5.0.1}Derivation of Risk-neutral state vector dynamics}{67}{}%
-\contentsline {subsubsection}{Derivation of affine bond and yield}{70}{}%
+\contentsline {section}{\numberline {3.1}Empirical Model}{27}{}%
+\contentsline {subsection}{\numberline {3.1.1}State vector and factor dynamics}{27}{}%
+\contentsline {subsubsection}{State vector formulation}{27}{}%
+\contentsline {subsubsection}{Observed factors}{28}{}%
+\contentsline {subsubsection}{Unobserved factors}{29}{}%
+\contentsline {subsubsection}{Joint dynamics of observed and unobserved vectors}{29}{}%
+\contentsline {subsection}{\numberline {3.1.2}Short rate dynamics}{32}{}%
+\contentsline {subsection}{\numberline {3.1.3}Market price of risk dynamics}{32}{}%
+\contentsline {paragraph}{Parametrization of market price of risk.}{33}{}%
+\contentsline {subsection}{\numberline {3.1.4}Affine bond and yield}{35}{}%
+\contentsline {section}{\numberline {3.2}Maximum Likelihood estimation sequence}{37}{}%
+\contentsline {subsection}{\numberline {3.2.1}Problem statement.}{37}{}%
+\contentsline {subsection}{\numberline {3.2.2}Observed items.}{40}{}%
+\contentsline {subsection}{\numberline {3.2.3}Maximum Likelihood objective}{43}{}%
+\contentsline {subsubsection}{State transition}{44}{}%
+\contentsline {subsubsection}{Measurement error}{45}{}%
+\contentsline {subsubsection}{Jacobian}{46}{}%
+\contentsline {section}{\numberline {3.3}Yield curve fitting}{47}{}%
+\contentsline {section}{\numberline {3.4}Forecasting mechanics}{48}{}%
+\contentsline {section}{\numberline {3.5}Hypothesis testing}{50}{}%
+\contentsline {section}{\numberline {3.6}Data}{52}{}%
+\contentsline {subsection}{\numberline {3.6.1}Yield Curve Data}{52}{}%
+\contentsline {subsection}{\numberline {3.6.2}Credit Risk and Market Volatility variables}{52}{}%
+\contentsline {subsubsection}{Short Rate Proxy}{53}{}%
+\contentsline {subsection}{\numberline {3.6.3}Data manipulations and time series alignment}{54}{}%
+\contentsline {paragraph}{Short rate.}{55}{}%
+\contentsline {paragraph}{Model unit consistency.}{55}{}%
+\contentsline {subsection}{\numberline {3.6.4}Descriptives and Correlations}{56}{}%
+\contentsline {chapter}{\numberline {4}Results}{61}{}%
+\contentsline {section}{\numberline {4.1}Observed VAR}{61}{}%
+\contentsline {paragraph}{Serial dependence of observed factors.}{61}{}%
+\contentsline {paragraph}{Unit root test results.}{61}{}%
+\contentsline {paragraph}{Selection of observed time series.}{61}{}%
+\contentsline {paragraph}{Order of observed VAR.}{61}{}%
+\contentsline {paragraph}{Estimated VAR(6).}{61}{}%
+\contentsline {section}{\numberline {4.2}Short Rate}{62}{}%
+\contentsline {section}{\numberline {4.3}Maximum Likelihood}{62}{}%
+\contentsline {section}{\numberline {4.4}Fitted Yields}{62}{}%
+\contentsline {section}{\numberline {4.5}Yield Forecast}{62}{}%
+\contentsline {chapter}{\numberline {5}Discussion}{65}{}%
+\contentsline {chapter}{\numberline {6}Conclusions}{67}{}%
+\contentsline {chapter}{Bibliography}{67}{}%
+\contentsline {chapter}{Appendix}{71}{}%
+\contentsline {section}{\numberline {6.1}Market price of risk}{73}{}%
+\contentsline {section}{\numberline {6.2}Affine bond price and yield recursion}{75}{}%
+\contentsline {subsection}{\numberline {6.2.1}Maximum Likelihood objective function}{79}{}%
+\contentsline {subsubsection}{State transition}{80}{}%
+\contentsline {paragraph}{Observed.}{80}{}%
+\contentsline {paragraph}{Unobserved.}{81}{}%
+\contentsline {subsubsection}{Measurement error}{83}{}%
+\contentsline {subsubsection}{Jacobian}{84}{}%
+\contentsline {subsubsection}{Complete likelihood}{87}{}%
+\contentsline {section}{\numberline {6.3}Numerical conditioning during maximum likelihood estimation}{89}{}%
+\contentsline {subsubsection}{Methods used for empirical estimation}{90}{}%

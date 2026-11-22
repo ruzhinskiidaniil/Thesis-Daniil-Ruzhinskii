@@ -26,6 +26,14 @@ Bekaert, G., R.~J. Hodrick, and D.~A. Marshall (1997).
   structure of interest rates.
 \newblock {\em Journal of Financial Economics\/}~{\em 44\/}(3), 309--348.
 
+\bibitem[\protect\citeauthoryear{{Bloomberg Finance L.P.}}{{Bloomberg Finance
+  L.P.}}{2026}]{bloomberg:data}
+{Bloomberg Finance L.P.} (2026).
+\newblock Bloomberg terminal.
+\newblock Bloomberg Professional Services.
+\newblock Financial market data retrieved from Bloomberg Terminal, accessed in
+  2026.
+
 \bibitem[\protect\citeauthoryear{Buraschi and Whelan}{Buraschi and
   Whelan}{2016}]{buraschi:whelan:2016}
 Buraschi, A. and P.~Whelan (2016).
@@ -113,6 +121,17 @@ Froot, K.~A. (1989).
   interest rates.
 \newblock {\em The Journal of Finance\/}~{\em 44\/}(2), 283--305.
 
+\bibitem[\protect\citeauthoryear{Harris, Millman, van~der Walt, et~al.}{Harris
+  et~al.}{2020}]{harris:etal:2020}
+Harris, C.~R., K.~J. Millman, S.~J. van~der Walt, et~al. (2020).
+\newblock Array programming with {NumPy}.
+\newblock {\em Nature\/}~{\em 585}, 357--362.
+
+\bibitem[\protect\citeauthoryear{Hunter}{Hunter}{2007}]{hunter:2007}
+Hunter, J.~D. (2007).
+\newblock Matplotlib: A 2d graphics environment.
+\newblock {\em Computing in Science \& Engineering\/}~{\em 9\/}(3), 90--95.
+
 \bibitem[\protect\citeauthoryear{Jeanneret}{Jeanneret}{2015}]{jeanneret:2015}
 Jeanneret, A. (2015).
 \newblock The dynamics of sovereign credit risk.
@@ -133,6 +152,12 @@ Longstaff, F.~A., J.~Pan, L.~H. Pedersen, and K.~J. Singleton (2011).
 \newblock How sovereign is sovereign credit risk?
 \newblock {\em American Economic Journal: Macroeconomics\/}~{\em 3\/}(2),
   75--103.
+
+\bibitem[\protect\citeauthoryear{McKinney}{McKinney}{2010}]{mckinney:2010}
+McKinney, W. (2010).
+\newblock Data structures for statistical computing in python.
+\newblock In {\em Proceedings of the 9th Python in Science Conference}, pp.\
+  56--61.
 
 \bibitem[\protect\citeauthoryear{Moench and Soofi-Siavash}{Moench and
   Soofi-Siavash}{2022}]{moench:soofi:siavash:2022}
@@ -173,6 +198,12 @@ Sarno, L., D.~L. Thornton, and G.~Valente (2007).
 \newblock {\em Journal of Financial and Quantitative Analysis\/}~{\em 42\/}(1),
   81--100.
 
+\bibitem[\protect\citeauthoryear{Seabold and Perktold}{Seabold and
+  Perktold}{2010}]{seabold:perktold:2010}
+Seabold, S. and J.~Perktold (2010).
+\newblock statsmodels: Econometric and statistical modeling with python.
+\newblock In {\em Proceedings of the 9th Python in Science Conference}.
+
 \bibitem[\protect\citeauthoryear{Svensson}{Svensson}{1994}]{svensson:1994}
 Svensson, L. E.~O. (1994, September).
 \newblock Estimating and interpreting forward interest rates: Sweden
@@ -184,5 +215,12 @@ Svensson, L. E.~O. (1994, September).
 Vayanos, D. and J.-L. Vila (2021).
 \newblock A preferred-habitat model of the term structure of interest rates.
 \newblock {\em Econometrica\/}~{\em 89\/}(1), 77--112.
+
+\bibitem[\protect\citeauthoryear{Virtanen, Gommers, Oliphant, et~al.}{Virtanen
+  et~al.}{2020}]{virtanen:etal:2020}
+Virtanen, P., R.~Gommers, T.~E. Oliphant, et~al. (2020).
+\newblock {SciPy} 1.0: Fundamental algorithms for scientific computing in
+  python.
+\newblock {\em Nature Methods\/}~{\em 17}, 261--272.
 
 \end{thebibliography}
