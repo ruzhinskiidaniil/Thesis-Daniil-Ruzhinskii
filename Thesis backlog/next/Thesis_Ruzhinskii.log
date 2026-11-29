@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.4.18)  22 NOV 2026 19:03
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.4.18)  28 NOV 2026 13:19
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -246,6 +246,9 @@ File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
 
 LaTeX Warning: Label `eq:app_gaussian_quadratic_expansion' multiply defined.
 
+
+LaTeX Warning: Label `app:observed_var_diagnostics' multiply defined.
+
 )
 \openout1 = `Thesis_Ruzhinskii.aux'.
 
@@ -321,6 +324,16 @@ Underfull \hbox (badness 10000) in paragraph at lines 107--126
 
 
 [2]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[3]
+Underfull \vbox (badness 5175) has occurred while \output is active []
+
+
+
+[4] Excluding 'comment' comment.
 
 [1]
 
@@ -328,23 +341,27 @@ Underfull \hbox (badness 10000) in paragraph at lines 107--126
 
 ] (./Thesis_Ruzhinskii.toc
 
-[3])
+[3]
+
+[4])
 \tf@toc=\write4
 \openout4 = `Thesis_Ruzhinskii.toc'.
 
 
 
-[4] (./Thesis_Ruzhinskii.lot)
+[5]
+
+[6
+
+] (./Thesis_Ruzhinskii.lot)
 \tf@lot=\write5
 \openout5 = `Thesis_Ruzhinskii.lot'.
 
 
 
-[5
+[7]
 
-]
-
-[6
+[8
 
 ] (./Thesis_Ruzhinskii.lof)
 \tf@lof=\write6
@@ -352,9 +369,9 @@ Underfull \hbox (badness 10000) in paragraph at lines 107--126
 
 
 
-[7]
+[9]
 
-[8
+[10
 
 ]
 Chapter 1.
@@ -373,8 +390,11 @@ Underfull \vbox (badness 1281) has occurred while \output is active []
 [3] Excluding 'comment' comment.
 
 [4]
+Underfull \vbox (badness 4328) has occurred while \output is active []
 
-[5]
+
+
+[5] Excluding 'comment' comment.
 
 [6]
 Chapter 2.
@@ -389,18 +409,18 @@ Chapter 2.
 [9]
 
 [10]
-./Thesis_Ruzhinskii.tex:369: Misplaced alignment tab character &.
-l.369 ={}&
+./Thesis_Ruzhinskii.tex:414: Misplaced alignment tab character &.
+l.414 ={}&
           r_{t+1}^f +(N-2)\mathbb{E}_{t+1}^{\mathbb{P}}
 ? 
-./Thesis_Ruzhinskii.tex:370: Undefined control sequence.
-l.370 \left[y_{t+2}^{(N-2)}\right]\+
+./Thesis_Ruzhinskii.tex:415: Undefined control sequence.
+l.415 \left[y_{t+2}^{(N-2)}\right]\+
                                     \mathbb{E}_{t+1}^{\mathbb{P}}
 ? 
-./Thesis_Ruzhinskii.tex:380: Missing } inserted.
+./Thesis_Ruzhinskii.tex:425: Missing } inserted.
 <inserted text> 
                 }
-l.380 \end{aligned}
+l.425 \end{aligned}
                    
 ? 
 
@@ -420,13 +440,13 @@ Underfull \vbox (badness 7433) has occurred while \output is active []
 
 
 [15] Excluding 'comment' comment. Excluding 'comment' comment.
-Underfull \vbox (badness 3323) has occurred while \output is active []
-
-
 
 [16]
 
 [17]
+Underfull \vbox (badness 4328) has occurred while \output is active []
+
+
 
 [18]
 Underfull \vbox (badness 4328) has occurred while \output is active []
@@ -444,12 +464,12 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[23]
+[23] Excluding 'comment' comment.
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[24] Excluding 'comment' comment.
+[24]
 
 [25]
 
@@ -481,16 +501,16 @@ Underfull \vbox (badness 5460) has occurred while \output is active []
 [35]
 
 [36]
-./Thesis_Ruzhinskii.tex:1105: Double superscript.
+./Thesis_Ruzhinskii.tex:1143: Double superscript.
 <recently read> ^
                  
-l.1105 {\bar B_n^o}'
+l.1143 {\bar B_n^o}'
                     X_t^o
 ? 
-./Thesis_Ruzhinskii.tex:1107: Double superscript.
+./Thesis_Ruzhinskii.tex:1145: Double superscript.
 <recently read> ^
                  
-l.1107 {\bar B_n^u}'
+l.1145 {\bar B_n^u}'
                     X_t^u
 ? 
 
@@ -505,15 +525,10 @@ l.1107 {\bar B_n^u}'
 
 
 ]
-./Thesis_Ruzhinskii.tex:1310: Undefined control sequence.
-l.1310 \subsub
-              {Unobserved items.}
-? 
 
+[41]
 
-[41] Excluding 'comment' comment.
-
-[42]
+[42] Excluding 'comment' comment.
 
 [43{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.en
 c}]
@@ -530,78 +545,152 @@ c}]
 
 [49]
 
-[50] Excluding 'comment' comment.
+[50]
 
-[51]
+[51] Excluding 'comment' comment.
 
-[52] Excluding 'comment' comment.
+[52]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
 
 [53] Excluding 'comment' comment.
 
-[54]
+[54] Excluding 'comment' comment.
 
 [55] Excluding 'comment' comment.
 
 [56]
+Underfull \vbox (badness 1281) has occurred while \output is active []
+
+
 
 [57]
-Underfull \vbox (badness 4328) has occurred while \output is active []
-
-
 
 [58]
 
 [59]
 
-[60
-
-]
+[60]
 Chapter 4.
 
-Underfull \vbox (badness 1783) has occurred while \output is active []
 
+[61
 
-
-[61]
+]
 
 [62]
 
 [63]
 
-[64
-
-]
-Chapter 5.
-
+[64]
 
 [65]
 
-[66
+[66]
 
-]
-Chapter 6.
-(./Thesis_Ruzhinskii.bbl
+LaTeX Warning: Float too large for page by 3.05649pt on input line 2716.
+
+
 
 [67]
 
-[68
+[68]
+./Thesis_Ruzhinskii.tex:2750: Extra alignment tab has been changed to \cr.
+<recently read> \endtemplate 
+                             
+l.2750 & & &
+             \\
+? 
 
-]
+LaTeX Warning: Float too large for page by 10.0774pt on input line 2911.
+
+
+LaTeX Warning: Reference `fig:observed_fitted_yields_only' on page 69 undefined
+ on input line 2924.
+
+
+LaTeX Warning: Reference `fig:observed_fitted_extended' on page 69 undefined on
+ input line 2924.
+
+
 
 [69]
 
 [70]
-./Thesis_Ruzhinskii.bbl:177: Undefined control sequence.
-l.177 \newblock \url
-                    {https://chatgpt.com/}.
+
+LaTeX Warning: Reference `fig:observed_fitted_extended' on page 71 undefined on
+ input line 2926.
+
+./Thesis_Ruzhinskii.tex:3052: Extra }, or forgotten \endgroup.
+\@endfloatbox ...pagefalse \outer@nobreak \egroup 
+                                                  \color@endbox 
+l.3052 \end{table}
+                  
 ? 
-)
+./Thesis_Ruzhinskii.tex:3052: Too many }'s.
+\color@endbox ->\color@endgroup \egroup 
+                                        
+l.3052 \end{table}
+                  
+? 
+
+./Thesis_Ruzhinskii.tex:3052: LaTeX Error: \begin{document} ended by \end{table
+}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3052 \end{table}
+                  
+? 
+./Thesis_Ruzhinskii.tex:3052: Extra \endgroup.
+\end  ...end#1\endcsname \@checkend {#1}\endgroup 
+                                                  \UseHook {env/#1/after}\if...
+l.3052 \end{table}
+                  
+? 
+./Thesis_Ruzhinskii.tex:3181: Too many }'s.
+\@endfloatbox ...pagefalse \outer@nobreak \egroup 
+                                                  \color@endbox 
+l.3181 \end{table}
+                  
+? 
+./Thesis_Ruzhinskii.tex:3181: Extra \endgroup.
+\color@endgroup ->\endgraf \@endpefalse \endgroup 
+                                                  
+l.3181 \end{table}
+                  
+? 
+./Thesis_Ruzhinskii.tex:3181: Too many }'s.
+\color@endbox ->\color@endgroup \egroup 
+                                        
+l.3181 \end{table}
+                  
+? 
+
+./Thesis_Ruzhinskii.tex:3181: LaTeX Error: \begin{document} ended by \end{table
+}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3181 \end{table}
+                  
+? 
+./Thesis_Ruzhinskii.tex:3181: Extra \endgroup.
+\end  ...end#1\endcsname \@checkend {#1}\endgroup 
+                                                  \UseHook {env/#1/after}\if...
+l.3181 \end{table}
+                  
+? 
+
 
 [71]
 
-[72
-
-]
+[72]
 
 [73]
 
@@ -609,9 +698,66 @@ l.177 \newblock \url
 
 [75]
 
-[76]
+[76
 
-./Thesis_Ruzhinskii.tex:2898: Package amsmath Error: Erroneous nesting of equat
+]
+Chapter 5.
+
+Underfull \vbox (badness 5077) has occurred while \output is active []
+
+
+
+[77]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[78]
+Underfull \vbox (badness 4328) has occurred while \output is active []
+
+
+
+[79]
+
+[80]
+Chapter 6.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[81
+
+] (./Thesis_Ruzhinskii.bbl
+
+[82]
+
+[83
+
+]
+
+[84]
+./Thesis_Ruzhinskii.bbl:177: Undefined control sequence.
+l.177 \newblock \url
+                    {https://chatgpt.com/}.
+? 
+)
+
+[85]
+
+[86
+
+]
+
+[87]
+
+[88]
+
+[89]
+
+[90]
+
+./Thesis_Ruzhinskii.tex:3824: Package amsmath Error: Erroneous nesting of equat
 ion structures;
 (amsmath)                trying to recover with `aligned'.
 
@@ -619,49 +765,49 @@ See the amsmath package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.2898 \end{align}
+l.3824 \end{align}
                   
 ? 
-./Thesis_Ruzhinskii.tex:2898: Extra }, or forgotten \right.
+./Thesis_Ruzhinskii.tex:3824: Extra }, or forgotten \right.
 <template> }
             $\endtemplate 
-l.2898 \end{align}
+l.3824 \end{align}
                   
 ? 
-./Thesis_Ruzhinskii.tex:2898: Missing \right. inserted.
+./Thesis_Ruzhinskii.tex:3824: Missing \right. inserted.
 <inserted text> 
                 \right .
-l.2898 \end{align}
+l.3824 \end{align}
                   
 ? 
-./Thesis_Ruzhinskii.tex:2898: Missing } inserted.
+./Thesis_Ruzhinskii.tex:3824: Missing } inserted.
 <inserted text> 
                 }
-l.2898 \end{align}
+l.3824 \end{align}
                   
 ? 
 
 
-[77]
+[91]
 
-[78]
+[92]
 
-[79]
+[93]
 
-[80]
+[94]
 
-[81]
+[95]
 
-[82]
+[96]
 
-[83]
+[97]
 
-[84]
+[98]
 
-[85]
+[99]
 
-[86]
-Overfull \hbox (29.41843pt too wide) detected at line 3930
+[100]
+Overfull \hbox (29.41843pt too wide) detected at line 4856
 \OML/cmm/m/it/10.95 `[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 ^^R\OT1/cmr/m/n/
 10.95 ) = \OMS/cmsy/m/n/10.95 ^^@ [] j [] \OML/cmm/m/it/10.95 J\OMS/cmsy/m/n/10
 .95 j ^^@ [] []\OT1/cmr/m/n/10.95 (2\OML/cmm/m/it/10.95 ^^Y\OT1/cmr/m/n/10.95 )
@@ -676,8 +822,8 @@ m/n/10.95 ^^@ [] [] []\OML/cmm/m/it/10.95 :
 
 
 
-[87]
-Overfull \hbox (21.64893pt too wide) detected at line 4013
+[101]
+Overfull \hbox (21.64893pt too wide) detected at line 4939
 [] \OMS/cmsy/m/n/10.95 L\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 ^^R\OT1/cmr/m/n
 /10.95 ) = \OMS/cmsy/m/n/10.95 ^^@\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 T \OM
 S/cmsy/m/n/10.95 ^^@ \OT1/cmr/m/n/10.95 1) [] \OMS/cmsy/m/n/10.95 j [] \OML/cmm
@@ -687,75 +833,78 @@ MS/cmsy/m/n/10.95 ^^@ [] [] [][] \OT1/cmr/m/n/10.95 (^^F^^F[])[] []
 
 
 
-[88]
+[102]
 
-[89]
+[103]
 
-[90]
+[104]
 
-./Thesis_Ruzhinskii.tex:4100: LaTeX Error: \begin{equation*} on input line 1761
- ended by \end{document}.
+[105]
 
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.4100 \end{document}
-                     
-? 
-(./Thesis_Ruzhinskii.aux)
+[106]
+
+[107]
+
+[108]
+
+[109]
+
+[110] (./Thesis_Ruzhinskii.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
  ***********
 
 
+LaTeX Warning: There were undefined references.
+
+
 LaTeX Warning: There were multiply-defined labels.
 
- )
-(\end occurred inside a group at level 1)
-
-### semi simple group (level 1) entered at line 1761 (\begingroup)
-### bottom level 
+ ) 
 Here is how much of TeX's memory you used:
- 3984 strings out of 473190
- 62758 string characters out of 5715800
- 474806 words of memory out of 5000000
- 27162 multiletter control sequences out of 15000+600000
- 572123 words of font info for 86 fonts, out of 8000000 for 9000
+ 4011 strings out of 473190
+ 63447 string characters out of 5715800
+ 475890 words of memory out of 5000000
+ 27188 multiletter control sequences out of 15000+600000
+ 573113 words of font info for 90 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  66i,13n,67p,3045b,405s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts
-/cm/cmbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/
-cm/cmbx12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/c
-m/cmbx8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/
-cmex10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cmex
-tra/cmex8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/c
-m/cmmi10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm
-/cmmi6.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/c
-mmi8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmm
-i9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10
-.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.p
-fb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb
-></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></
-usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr
-/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/lo
-cal/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/loc
-al/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local
-/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/t
-exlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/tex
-live/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/local/texl
-ive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmti8.pfb></usr/local/texliv
-e/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmti9.pfb></usr/local/texlive/
-2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive/2
-025/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt9.pfb></usr/local/texlive/202
-5/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive
-/2025/texmf-dist/fonts/type1/public/cm-super/sfrm0900.pfb></usr/local/texlive/2
-025/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb>
-Output written on Thesis_Ruzhinskii.pdf (100 pages, 578354 bytes).
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb
+></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb>
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx8.pfb></
+usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></u
+sr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex8.pfb>
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.p
+fb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pf
+b></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb>
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></
+usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></us
+r/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/
+local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/lo
+cal/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/loca
+l/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/local/
+texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/local/tex
+live/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texliv
+e/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/local/texlive/2
+025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2025
+/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2025/
+texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive/2025/te
+xmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2025/texm
+f-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/texlive/2025/texmf-
+dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/local/texlive/2025/texmf-di
+st/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/local/texlive/2025/texmf-dis
+t/fonts/type1/public/amsfonts/cm/cmti8.pfb></usr/local/texlive/2025/texmf-dist/
+fonts/type1/public/amsfonts/cm/cmti9.pfb></usr/local/texlive/2025/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive/2025/texmf-dist/fon
+ts/type1/public/amsfonts/cm/cmtt9.pfb></usr/local/texlive/2025/texmf-dist/fonts
+/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive/2025/texmf-dist/f
+onts/type1/public/cm-super/sfrm0900.pfb></usr/local/texlive/2025/texmf-dist/fon
+ts/type1/public/cm-super/sfrm1095.pfb>
+Output written on Thesis_Ruzhinskii.pdf (124 pages, 684332 bytes).
 PDF statistics:
- 465 PDF objects out of 1000 (max. 8388607)
- 304 compressed objects within 4 object streams
+ 562 PDF objects out of 1000 (max. 8388607)
+ 369 compressed objects within 4 object streams
  0 named destinations out of 1000 (max. 500000)
  6 words of extra memory for PDF output out of 10000 (max. 10000000)
 
