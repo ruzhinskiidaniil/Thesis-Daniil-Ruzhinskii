@@ -1,226 +1,2903 @@
-\begin{thebibliography}{}
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
 
-\bibitem[\protect\citeauthoryear{Ang and Longstaff}{Ang and
-  Longstaff}{2013}]{ang:longstaff:2013}
-Ang, A. and F.~A. Longstaff (2013).
-\newblock Systemic sovereign credit risk: Lessons from the u.s. and europe.
-\newblock {\em Journal of Monetary Economics\/}~{\em 60\/}(5), 493--510.
 
-\bibitem[\protect\citeauthoryear{Ang and Piazzesi}{Ang and
-  Piazzesi}{2003}]{ang:piazzesi:2003}
-Ang, A. and M.~Piazzesi (2003).
-\newblock A no-arbitrage vector autoregression of term structure dynamics with
-  macroeconomic and latent variables.
-\newblock {\em Journal of Monetary Economics\/}~{\em 50\/}(4), 745--787.
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{ang:longstaff:2013}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=fdb83eec8db55fcc1e2e23e3c32dc62f}{%
+           family={Ang},
+           familyi={A\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e71b38b1dda4825d90c876ccee823376}{%
+           family={Longstaff},
+           familyi={L\bibinitperiod},
+           given={Francis\bibnamedelima A.},
+           giveni={F\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ce503432a8949172d7ab5f7c8056e1b3}
+      \strng{fullhash}{ce503432a8949172d7ab5f7c8056e1b3}
+      \strng{fullhashraw}{ce503432a8949172d7ab5f7c8056e1b3}
+      \strng{bibnamehash}{ce503432a8949172d7ab5f7c8056e1b3}
+      \strng{authorbibnamehash}{ce503432a8949172d7ab5f7c8056e1b3}
+      \strng{authornamehash}{ce503432a8949172d7ab5f7c8056e1b3}
+      \strng{authorfullhash}{ce503432a8949172d7ab5f7c8056e1b3}
+      \strng{authorfullhashraw}{ce503432a8949172d7ab5f7c8056e1b3}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Monetary Economics}
+      \field{number}{5}
+      \field{title}{Systemic Sovereign Credit Risk: Lessons from the U.S. and Europe}
+      \field{volume}{60}
+      \field{year}{2013}
+      \field{pages}{493\bibrangedash 510}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1016/j.jmoneco.2013.04.009
+      \endverb
+    \endentry
+    \entry{ang:piazzesi:2003}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=fdb83eec8db55fcc1e2e23e3c32dc62f}{%
+           family={Ang},
+           familyi={A\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bf7df76b8a9f8a96600649e066f5ab70}{%
+           family={Piazzesi},
+           familyi={P\bibinitperiod},
+           given={Monika},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f02b327ca74e34526810d50b147b67f7}
+      \strng{fullhash}{f02b327ca74e34526810d50b147b67f7}
+      \strng{fullhashraw}{f02b327ca74e34526810d50b147b67f7}
+      \strng{bibnamehash}{f02b327ca74e34526810d50b147b67f7}
+      \strng{authorbibnamehash}{f02b327ca74e34526810d50b147b67f7}
+      \strng{authornamehash}{f02b327ca74e34526810d50b147b67f7}
+      \strng{authorfullhash}{f02b327ca74e34526810d50b147b67f7}
+      \strng{authorfullhashraw}{f02b327ca74e34526810d50b147b67f7}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Monetary Economics}
+      \field{number}{4}
+      \field{title}{A No-Arbitrage Vector Autoregression of Term Structure Dynamics with Macroeconomic and Latent Variables}
+      \field{volume}{50}
+      \field{year}{2003}
+      \field{pages}{745\bibrangedash 787}
+      \range{pages}{43}
+      \verb{doi}
+      \verb 10.1016/S0304-3932(03)00032-1
+      \endverb
+    \endentry
+    \entry{bekaert:hodrick:2001}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=5f02243009236b8ee0fdd66fc193586e}{%
+           family={Bekaert},
+           familyi={B\bibinitperiod},
+           given={Geert},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7fa301742147e211d87cd4907cf0f336}{%
+           family={Hodrick},
+           familyi={H\bibinitperiod},
+           given={Robert\bibnamedelima J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7b0cdddbeed4871f90800ba39ea84a81}
+      \strng{fullhash}{7b0cdddbeed4871f90800ba39ea84a81}
+      \strng{fullhashraw}{7b0cdddbeed4871f90800ba39ea84a81}
+      \strng{bibnamehash}{7b0cdddbeed4871f90800ba39ea84a81}
+      \strng{authorbibnamehash}{7b0cdddbeed4871f90800ba39ea84a81}
+      \strng{authornamehash}{7b0cdddbeed4871f90800ba39ea84a81}
+      \strng{authorfullhash}{7b0cdddbeed4871f90800ba39ea84a81}
+      \strng{authorfullhashraw}{7b0cdddbeed4871f90800ba39ea84a81}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of Finance}
+      \field{number}{4}
+      \field{title}{Expectations Hypotheses Tests}
+      \field{volume}{56}
+      \field{year}{2001}
+      \field{pages}{1357\bibrangedash 1394}
+      \range{pages}{38}
+      \verb{doi}
+      \verb 10.1111/0022-1082.00371
+      \endverb
+    \endentry
+    \entry{bekaert:hodrick:marshall:1997}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5f02243009236b8ee0fdd66fc193586e}{%
+           family={Bekaert},
+           familyi={B\bibinitperiod},
+           given={Geert},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7fa301742147e211d87cd4907cf0f336}{%
+           family={Hodrick},
+           familyi={H\bibinitperiod},
+           given={Robert\bibnamedelima J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f01da4376e526012962d261a8b7fcf00}{%
+           family={Marshall},
+           familyi={M\bibinitperiod},
+           given={David\bibnamedelima A.},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{361d31399ba91cf5a0bf3c89c17774de}
+      \strng{fullhash}{cb28c03de6d4c766441646794cd37a1a}
+      \strng{fullhashraw}{cb28c03de6d4c766441646794cd37a1a}
+      \strng{bibnamehash}{cb28c03de6d4c766441646794cd37a1a}
+      \strng{authorbibnamehash}{cb28c03de6d4c766441646794cd37a1a}
+      \strng{authornamehash}{361d31399ba91cf5a0bf3c89c17774de}
+      \strng{authorfullhash}{cb28c03de6d4c766441646794cd37a1a}
+      \strng{authorfullhashraw}{cb28c03de6d4c766441646794cd37a1a}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Financial Economics}
+      \field{number}{3}
+      \field{title}{On Biases in Tests of the Expectations Hypothesis of the Term Structure of Interest Rates}
+      \field{volume}{44}
+      \field{year}{1997}
+      \field{pages}{309\bibrangedash 348}
+      \range{pages}{40}
+      \verb{doi}
+      \verb 10.1016/S0304-405X(97)00007-X
+      \endverb
+    \endentry
+    \entry{bloomberg:data}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4e1d376666eac23d7cacfb3ac163dda9}{%
+           family={{Bloomberg Finance L.P.}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{4e1d376666eac23d7cacfb3ac163dda9}
+      \strng{fullhash}{4e1d376666eac23d7cacfb3ac163dda9}
+      \strng{fullhashraw}{4e1d376666eac23d7cacfb3ac163dda9}
+      \strng{bibnamehash}{4e1d376666eac23d7cacfb3ac163dda9}
+      \strng{authorbibnamehash}{4e1d376666eac23d7cacfb3ac163dda9}
+      \strng{authornamehash}{4e1d376666eac23d7cacfb3ac163dda9}
+      \strng{authorfullhash}{4e1d376666eac23d7cacfb3ac163dda9}
+      \strng{authorfullhashraw}{4e1d376666eac23d7cacfb3ac163dda9}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Bloomberg Professional Services}
+      \field{note}{Financial market data retrieved from Bloomberg Terminal, accessed in 2026}
+      \field{title}{Bloomberg Terminal}
+      \field{year}{2026}
+    \endentry
+    \entry{buraschi:whelan:2016}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=67592c41047bff38ceed7d376280030e}{%
+           family={Buraschi},
+           familyi={B\bibinitperiod},
+           given={Andrea},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=277476d80d715a8169c71eede7a8865c}{%
+           family={Whelan},
+           familyi={W\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=fe1ab971d5c8e3b83f7b36b6511a6186}{%
+           family={Veronesi},
+           familyi={V\bibinitperiod},
+           given={Pietro},
+           giveni={P\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {John Wiley \& Sons}%
+      }
+      \strng{namehash}{d73a22d1cdf5693f2bec48a7543f7210}
+      \strng{fullhash}{d73a22d1cdf5693f2bec48a7543f7210}
+      \strng{fullhashraw}{d73a22d1cdf5693f2bec48a7543f7210}
+      \strng{bibnamehash}{d73a22d1cdf5693f2bec48a7543f7210}
+      \strng{authorbibnamehash}{d73a22d1cdf5693f2bec48a7543f7210}
+      \strng{authornamehash}{d73a22d1cdf5693f2bec48a7543f7210}
+      \strng{authorfullhash}{d73a22d1cdf5693f2bec48a7543f7210}
+      \strng{authorfullhashraw}{d73a22d1cdf5693f2bec48a7543f7210}
+      \strng{editorbibnamehash}{fe1ab971d5c8e3b83f7b36b6511a6186}
+      \strng{editornamehash}{fe1ab971d5c8e3b83f7b36b6511a6186}
+      \strng{editorfullhash}{fe1ab971d5c8e3b83f7b36b6511a6186}
+      \strng{editorfullhashraw}{fe1ab971d5c8e3b83f7b36b6511a6186}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Handbook of Fixed-Income Securities}
+      \field{title}{Bond Markets and Unconventional Monetary Policy}
+      \field{year}{2016}
+      \verb{doi}
+      \verb 10.1002/9781118709207.ch6
+      \endverb
+    \endentry
+    \entry{campbell:shiller:1991}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=b7ec0e33525f8b94af88e38cc709b02d}{%
+           family={Campbell},
+           familyi={C\bibinitperiod},
+           given={John\bibnamedelima Y.},
+           giveni={J\bibinitperiod\bibinitdelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9d82a77d715bb25ddd61e8456f95a4f4}{%
+           family={Shiller},
+           familyi={S\bibinitperiod},
+           given={Robert\bibnamedelima J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a934c98d8e322dc37118557f9af6426d}
+      \strng{fullhash}{a934c98d8e322dc37118557f9af6426d}
+      \strng{fullhashraw}{a934c98d8e322dc37118557f9af6426d}
+      \strng{bibnamehash}{a934c98d8e322dc37118557f9af6426d}
+      \strng{authorbibnamehash}{a934c98d8e322dc37118557f9af6426d}
+      \strng{authornamehash}{a934c98d8e322dc37118557f9af6426d}
+      \strng{authorfullhash}{a934c98d8e322dc37118557f9af6426d}
+      \strng{authorfullhashraw}{a934c98d8e322dc37118557f9af6426d}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Review of Economic Studies}
+      \field{number}{3}
+      \field{title}{Yield Spreads and Interest Rate Movements: A Bird's Eye View}
+      \field{volume}{58}
+      \field{year}{1991}
+      \field{pages}{495\bibrangedash 514}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.2307/2298008
+      \endverb
+    \endentry
+    \entry{christensen:diebold:rudebusch:2011}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=39e7ffc290e718cbf734d36d171dc918}{%
+           family={Christensen},
+           familyi={C\bibinitperiod},
+           given={Jens\bibnamedelimb H.\bibnamedelimi E.},
+           giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=15cc2e3b52b5ea2d3045be532376a348}{%
+           family={Diebold},
+           familyi={D\bibinitperiod},
+           given={Francis\bibnamedelima X.},
+           giveni={F\bibinitperiod\bibinitdelim X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb141fc12492e5c288adce13d9da5468}{%
+           family={Rudebusch},
+           familyi={R\bibinitperiod},
+           given={Glenn\bibnamedelima D.},
+           giveni={G\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7d30c88e2d408411e07892453c6d972a}
+      \strng{fullhash}{540e25ad630879a545daad6ac78f879b}
+      \strng{fullhashraw}{540e25ad630879a545daad6ac78f879b}
+      \strng{bibnamehash}{540e25ad630879a545daad6ac78f879b}
+      \strng{authorbibnamehash}{540e25ad630879a545daad6ac78f879b}
+      \strng{authornamehash}{7d30c88e2d408411e07892453c6d972a}
+      \strng{authorfullhash}{540e25ad630879a545daad6ac78f879b}
+      \strng{authorfullhashraw}{540e25ad630879a545daad6ac78f879b}
+      \field{extraname}{1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Econometrics}
+      \field{number}{1}
+      \field{title}{The Affine Arbitrage-Free Class of Nelson--Siegel Term Structure Models}
+      \field{volume}{164}
+      \field{year}{2011}
+      \field{pages}{4\bibrangedash 20}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1016/j.jeconom.2011.02.011
+      \endverb
+    \endentry
+    \entry{christensen:lopez:rudebusch:2016}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=39e7ffc290e718cbf734d36d171dc918}{%
+           family={Christensen},
+           familyi={C\bibinitperiod},
+           given={Jens\bibnamedelimb H.\bibnamedelimi E.},
+           giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d3cdcea1ba6cf3d3e2cf807059322bfa}{%
+           family={Lopez},
+           familyi={L\bibinitperiod},
+           given={Jose\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb141fc12492e5c288adce13d9da5468}{%
+           family={Rudebusch},
+           familyi={R\bibinitperiod},
+           given={Glenn\bibnamedelima D.},
+           giveni={G\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7d30c88e2d408411e07892453c6d972a}
+      \strng{fullhash}{b09be2fd578a2690b3122631da2a30f4}
+      \strng{fullhashraw}{b09be2fd578a2690b3122631da2a30f4}
+      \strng{bibnamehash}{b09be2fd578a2690b3122631da2a30f4}
+      \strng{authorbibnamehash}{b09be2fd578a2690b3122631da2a30f4}
+      \strng{authornamehash}{7d30c88e2d408411e07892453c6d972a}
+      \strng{authorfullhash}{b09be2fd578a2690b3122631da2a30f4}
+      \strng{authorfullhashraw}{b09be2fd578a2690b3122631da2a30f4}
+      \field{extraname}{2}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Review of Finance}
+      \field{number}{3}
+      \field{title}{Pricing Deflation Risk with US Treasury Yields}
+      \field{volume}{20}
+      \field{year}{2016}
+      \field{pages}{1107\bibrangedash 1152}
+      \range{pages}{46}
+      \verb{doi}
+      \verb 10.1093/rof/rfv029
+      \endverb
+    \endentry
+    \entry{cochrane:2005}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5216f32f51594226af2f7becb287a5d1}{%
+           family={Cochrane},
+           familyi={C\bibinitperiod},
+           given={John\bibnamedelima H.},
+           giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Princeton University Press}%
+      }
+      \strng{namehash}{5216f32f51594226af2f7becb287a5d1}
+      \strng{fullhash}{5216f32f51594226af2f7becb287a5d1}
+      \strng{fullhashraw}{5216f32f51594226af2f7becb287a5d1}
+      \strng{bibnamehash}{5216f32f51594226af2f7becb287a5d1}
+      \strng{authorbibnamehash}{5216f32f51594226af2f7becb287a5d1}
+      \strng{authornamehash}{5216f32f51594226af2f7becb287a5d1}
+      \strng{authorfullhash}{5216f32f51594226af2f7becb287a5d1}
+      \strng{authorfullhashraw}{5216f32f51594226af2f7becb287a5d1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Revised Edition}
+      \field{isbn}{9780691121376}
+      \field{title}{Asset Pricing}
+      \field{year}{2005}
+    \endentry
+    \entry{costain:nuno:thomas:2025}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=b8c31391759bf9825aafa942a5a7bdcc}{%
+           family={Costain},
+           familyi={C\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=60ef2740d0b7592f0e43209d9e8fad14}{%
+           family={Nuño},
+           familyi={N\bibinitperiod},
+           given={Galo},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ecb4f83af973af2b2ccc86f74cc8e9ab}{%
+           family={Thomas},
+           familyi={T\bibinitperiod},
+           given={Carlos},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{be0d7be8b33fe935182ddd4299a6a109}
+      \strng{fullhash}{4e03e9a25a19fc9203de0da2cdc4e28f}
+      \strng{fullhashraw}{4e03e9a25a19fc9203de0da2cdc4e28f}
+      \strng{bibnamehash}{4e03e9a25a19fc9203de0da2cdc4e28f}
+      \strng{authorbibnamehash}{4e03e9a25a19fc9203de0da2cdc4e28f}
+      \strng{authornamehash}{be0d7be8b33fe935182ddd4299a6a109}
+      \strng{authorfullhash}{4e03e9a25a19fc9203de0da2cdc4e28f}
+      \strng{authorfullhashraw}{4e03e9a25a19fc9203de0da2cdc4e28f}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of Finance}
+      \field{number}{4}
+      \field{title}{The Term Structure of Interest Rates in a Heterogeneous Monetary Union}
+      \field{volume}{80}
+      \field{year}{2025}
+      \field{pages}{2389\bibrangedash 2434}
+      \range{pages}{46}
+      \verb{doi}
+      \verb 10.1111/jofi.13463
+      \endverb
+    \endentry
+    \entry{dai:singleton:2000}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=174614b2b571a4bd6304014161d98acd}{%
+           family={Dai},
+           familyi={D\bibinitperiod},
+           given={Qiang},
+           giveni={Q\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5bd41af694b4ec070a5c14d9d08b42de}{%
+           family={Singleton},
+           familyi={S\bibinitperiod},
+           given={Kenneth\bibnamedelima J.},
+           giveni={K\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7c512642fa4b4b42d147f8a333bd674e}
+      \strng{fullhash}{7c512642fa4b4b42d147f8a333bd674e}
+      \strng{fullhashraw}{7c512642fa4b4b42d147f8a333bd674e}
+      \strng{bibnamehash}{7c512642fa4b4b42d147f8a333bd674e}
+      \strng{authorbibnamehash}{7c512642fa4b4b42d147f8a333bd674e}
+      \strng{authornamehash}{7c512642fa4b4b42d147f8a333bd674e}
+      \strng{authorfullhash}{7c512642fa4b4b42d147f8a333bd674e}
+      \strng{authorfullhashraw}{7c512642fa4b4b42d147f8a333bd674e}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of Finance}
+      \field{number}{5}
+      \field{title}{Specification Analysis of Affine Term Structure Models}
+      \field{volume}{55}
+      \field{year}{2000}
+      \field{pages}{1943\bibrangedash 1978}
+      \range{pages}{36}
+      \verb{doi}
+      \verb 10.1111/0022-1082.00278
+      \endverb
+    \endentry
+    \entry{diebold:li:2006}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=15cc2e3b52b5ea2d3045be532376a348}{%
+           family={Diebold},
+           familyi={D\bibinitperiod},
+           given={Francis\bibnamedelima X.},
+           giveni={F\bibinitperiod\bibinitdelim X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=16584b90d4f027d35ef43935df2770b8}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Canlin},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6da3b4a2e9eedc30155de616ae3ed953}
+      \strng{fullhash}{6da3b4a2e9eedc30155de616ae3ed953}
+      \strng{fullhashraw}{6da3b4a2e9eedc30155de616ae3ed953}
+      \strng{bibnamehash}{6da3b4a2e9eedc30155de616ae3ed953}
+      \strng{authorbibnamehash}{6da3b4a2e9eedc30155de616ae3ed953}
+      \strng{authornamehash}{6da3b4a2e9eedc30155de616ae3ed953}
+      \strng{authorfullhash}{6da3b4a2e9eedc30155de616ae3ed953}
+      \strng{authorfullhashraw}{6da3b4a2e9eedc30155de616ae3ed953}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Econometrics}
+      \field{number}{2}
+      \field{title}{Forecasting the Term Structure of Government Bond Yields}
+      \field{volume}{130}
+      \field{year}{2006}
+      \field{pages}{337\bibrangedash 364}
+      \range{pages}{28}
+      \verb{doi}
+      \verb 10.1016/j.jeconom.2005.03.005
+      \endverb
+    \endentry
+    \entry{diebold:rudebusch:2013}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=15cc2e3b52b5ea2d3045be532376a348}{%
+           family={Diebold},
+           familyi={D\bibinitperiod},
+           given={Francis\bibnamedelima X.},
+           giveni={F\bibinitperiod\bibinitdelim X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb141fc12492e5c288adce13d9da5468}{%
+           family={Rudebusch},
+           familyi={R\bibinitperiod},
+           given={Glenn\bibnamedelima D.},
+           giveni={G\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Princeton University Press}%
+      }
+      \strng{namehash}{70afedf97b3de9477170b4f0a27df888}
+      \strng{fullhash}{70afedf97b3de9477170b4f0a27df888}
+      \strng{fullhashraw}{70afedf97b3de9477170b4f0a27df888}
+      \strng{bibnamehash}{70afedf97b3de9477170b4f0a27df888}
+      \strng{authorbibnamehash}{70afedf97b3de9477170b4f0a27df888}
+      \strng{authornamehash}{70afedf97b3de9477170b4f0a27df888}
+      \strng{authorfullhash}{70afedf97b3de9477170b4f0a27df888}
+      \strng{authorfullhashraw}{70afedf97b3de9477170b4f0a27df888}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{series}{The Econometric and Tinbergen Institutes Lectures}
+      \field{title}{Yield Curve Modeling and Forecasting: The Dynamic Nelson-Siegel Approach}
+      \field{year}{2013}
+      \verb{urlraw}
+      \verb https://www.jstor.org/stable/j.ctt1r2dc4
+      \endverb
+      \verb{url}
+      \verb https://www.jstor.org/stable/j.ctt1r2dc4
+      \endverb
+    \endentry
+    \entry{diebold:rudebusch:aruoba:2006}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=15cc2e3b52b5ea2d3045be532376a348}{%
+           family={Diebold},
+           familyi={D\bibinitperiod},
+           given={Francis\bibnamedelima X.},
+           giveni={F\bibinitperiod\bibinitdelim X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb141fc12492e5c288adce13d9da5468}{%
+           family={Rudebusch},
+           familyi={R\bibinitperiod},
+           given={Glenn\bibnamedelima D.},
+           giveni={G\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6b535ea5cf7e94ff678d4880f426e71e}{%
+           family={Aruoba},
+           familyi={A\bibinitperiod},
+           given={S.\bibnamedelimi Borağan},
+           giveni={S\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{84fc477754d602b4061c083937d75e6a}
+      \strng{fullhash}{74d38aac0c31ea606166d1bd286d4771}
+      \strng{fullhashraw}{74d38aac0c31ea606166d1bd286d4771}
+      \strng{bibnamehash}{74d38aac0c31ea606166d1bd286d4771}
+      \strng{authorbibnamehash}{74d38aac0c31ea606166d1bd286d4771}
+      \strng{authornamehash}{84fc477754d602b4061c083937d75e6a}
+      \strng{authorfullhash}{74d38aac0c31ea606166d1bd286d4771}
+      \strng{authorfullhashraw}{74d38aac0c31ea606166d1bd286d4771}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Econometrics}
+      \field{number}{1--2}
+      \field{title}{The Macroeconomy and the Yield Curve: A Dynamic Latent Factor Approach}
+      \field{volume}{131}
+      \field{year}{2006}
+      \field{pages}{309\bibrangedash 338}
+      \range{pages}{30}
+      \verb{doi}
+      \verb 10.1016/j.jeconom.2005.01.011
+      \endverb
+    \endentry
+    \entry{duffee:2002}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=af882ca1beaae38937eb70d936600505}{%
+           family={Duffee},
+           familyi={D\bibinitperiod},
+           given={Gregory\bibnamedelima R.},
+           giveni={G\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{af882ca1beaae38937eb70d936600505}
+      \strng{fullhash}{af882ca1beaae38937eb70d936600505}
+      \strng{fullhashraw}{af882ca1beaae38937eb70d936600505}
+      \strng{bibnamehash}{af882ca1beaae38937eb70d936600505}
+      \strng{authorbibnamehash}{af882ca1beaae38937eb70d936600505}
+      \strng{authornamehash}{af882ca1beaae38937eb70d936600505}
+      \strng{authorfullhash}{af882ca1beaae38937eb70d936600505}
+      \strng{authorfullhashraw}{af882ca1beaae38937eb70d936600505}
+      \field{extraname}{1}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of Finance}
+      \field{number}{1}
+      \field{title}{Term Premia and Interest Rate Forecasts in Affine Models}
+      \field{volume}{57}
+      \field{year}{2002}
+      \field{pages}{405\bibrangedash 443}
+      \range{pages}{39}
+      \verb{doi}
+      \verb 10.1111/1540-6261.00426
+      \endverb
+    \endentry
+    \entry{duffee:2011}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=af882ca1beaae38937eb70d936600505}{%
+           family={Duffee},
+           familyi={D\bibinitperiod},
+           given={Gregory\bibnamedelima R.},
+           giveni={G\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{af882ca1beaae38937eb70d936600505}
+      \strng{fullhash}{af882ca1beaae38937eb70d936600505}
+      \strng{fullhashraw}{af882ca1beaae38937eb70d936600505}
+      \strng{bibnamehash}{af882ca1beaae38937eb70d936600505}
+      \strng{authorbibnamehash}{af882ca1beaae38937eb70d936600505}
+      \strng{authornamehash}{af882ca1beaae38937eb70d936600505}
+      \strng{authorfullhash}{af882ca1beaae38937eb70d936600505}
+      \strng{authorfullhashraw}{af882ca1beaae38937eb70d936600505}
+      \field{extraname}{2}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Review of Financial Studies}
+      \field{number}{9}
+      \field{title}{Information in (and not in) the Term Structure}
+      \field{volume}{24}
+      \field{year}{2011}
+      \field{pages}{2895\bibrangedash 2934}
+      \range{pages}{40}
+      \verb{doi}
+      \verb 10.1093/rfs/hhr033
+      \endverb
+    \endentry
+    \entry{duffie:kan:1996}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=41e57cb33fe261e63fff879cbd1d79c1}{%
+           family={Duffie},
+           familyi={D\bibinitperiod},
+           given={Darrell},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7dfdafdf3af25eec93284ec187f1ab5d}{%
+           family={Kan},
+           familyi={K\bibinitperiod},
+           given={Rui},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e31463c7d2c830e8b3fd64454fb96c25}
+      \strng{fullhash}{e31463c7d2c830e8b3fd64454fb96c25}
+      \strng{fullhashraw}{e31463c7d2c830e8b3fd64454fb96c25}
+      \strng{bibnamehash}{e31463c7d2c830e8b3fd64454fb96c25}
+      \strng{authorbibnamehash}{e31463c7d2c830e8b3fd64454fb96c25}
+      \strng{authornamehash}{e31463c7d2c830e8b3fd64454fb96c25}
+      \strng{authorfullhash}{e31463c7d2c830e8b3fd64454fb96c25}
+      \strng{authorfullhashraw}{e31463c7d2c830e8b3fd64454fb96c25}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mathematical Finance}
+      \field{number}{4}
+      \field{title}{A Yield-Factor Model of Interest Rates}
+      \field{volume}{6}
+      \field{year}{1996}
+      \field{pages}{379\bibrangedash 406}
+      \range{pages}{28}
+      \verb{doi}
+      \verb 10.1111/j.1467-9965.1996.tb00123.x
+      \endverb
+    \endentry
+    \entry{froot:1989}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0d306ea69aed0b69615aafa3809cb56b}{%
+           family={Froot},
+           familyi={F\bibinitperiod},
+           given={Kenneth\bibnamedelima A.},
+           giveni={K\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0d306ea69aed0b69615aafa3809cb56b}
+      \strng{fullhash}{0d306ea69aed0b69615aafa3809cb56b}
+      \strng{fullhashraw}{0d306ea69aed0b69615aafa3809cb56b}
+      \strng{bibnamehash}{0d306ea69aed0b69615aafa3809cb56b}
+      \strng{authorbibnamehash}{0d306ea69aed0b69615aafa3809cb56b}
+      \strng{authornamehash}{0d306ea69aed0b69615aafa3809cb56b}
+      \strng{authorfullhash}{0d306ea69aed0b69615aafa3809cb56b}
+      \strng{authorfullhashraw}{0d306ea69aed0b69615aafa3809cb56b}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of Finance}
+      \field{number}{2}
+      \field{title}{New Hope for the Expectations Hypothesis of the Term Structure of Interest Rates}
+      \field{volume}{44}
+      \field{year}{1989}
+      \field{pages}{283\bibrangedash 305}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1111/j.1540-6261.1989.tb05058.x
+      \endverb
+    \endentry
+    \entry{harris:etal:2020}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=db2b4761cc46be347b418e68660c9554}{%
+           family={Harris},
+           familyi={H\bibinitperiod},
+           given={Charles\bibnamedelima R.},
+           giveni={C\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b053969d2c6a9ec8689980fb6463cd56}{%
+           family={Millman},
+           familyi={M\bibinitperiod},
+           given={K.\bibnamedelimi Jarrod},
+           giveni={K\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9a5a65a789013a8d1e8035ec28df9b6e}{%
+           family={Walt},
+           familyi={W\bibinitperiod},
+           given={Stéfan\bibnamedelima J.},
+           giveni={S\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0,
+           prefix={van\bibnamedelima der},
+           prefixi={v\bibinitperiod\bibinitdelim d\bibinitperiod}}}%
+      }
+      \strng{namehash}{754b3dec5e203c19b9a5798bbb902222}
+      \strng{fullhash}{6689ecc3c9e295b778f29b8693fbf88e}
+      \strng{fullhashraw}{6689ecc3c9e295b778f29b8693fbf88e}
+      \strng{bibnamehash}{6689ecc3c9e295b778f29b8693fbf88e}
+      \strng{authorbibnamehash}{6689ecc3c9e295b778f29b8693fbf88e}
+      \strng{authornamehash}{754b3dec5e203c19b9a5798bbb902222}
+      \strng{authorfullhash}{6689ecc3c9e295b778f29b8693fbf88e}
+      \strng{authorfullhashraw}{6689ecc3c9e295b778f29b8693fbf88e}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{title}{Array Programming with {NumPy}}
+      \field{volume}{585}
+      \field{year}{2020}
+      \field{pages}{357\bibrangedash 362}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1038/s41586-020-2649-2
+      \endverb
+    \endentry
+    \entry{hunter:2007}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a2f53dcc6bb05a06b8ad94176f80fe26}{%
+           family={Hunter},
+           familyi={H\bibinitperiod},
+           given={John\bibnamedelima D.},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a2f53dcc6bb05a06b8ad94176f80fe26}
+      \strng{fullhash}{a2f53dcc6bb05a06b8ad94176f80fe26}
+      \strng{fullhashraw}{a2f53dcc6bb05a06b8ad94176f80fe26}
+      \strng{bibnamehash}{a2f53dcc6bb05a06b8ad94176f80fe26}
+      \strng{authorbibnamehash}{a2f53dcc6bb05a06b8ad94176f80fe26}
+      \strng{authornamehash}{a2f53dcc6bb05a06b8ad94176f80fe26}
+      \strng{authorfullhash}{a2f53dcc6bb05a06b8ad94176f80fe26}
+      \strng{authorfullhashraw}{a2f53dcc6bb05a06b8ad94176f80fe26}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computing in Science \& Engineering}
+      \field{number}{3}
+      \field{title}{Matplotlib: A 2D Graphics Environment}
+      \field{volume}{9}
+      \field{year}{2007}
+      \field{pages}{90\bibrangedash 95}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/MCSE.2007.55
+      \endverb
+    \endentry
+    \entry{jeanneret:2015}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e641e9e8923b92bc37bb503e255b3d98}{%
+           family={Jeanneret},
+           familyi={J\bibinitperiod},
+           given={Alexandre},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e641e9e8923b92bc37bb503e255b3d98}
+      \strng{fullhash}{e641e9e8923b92bc37bb503e255b3d98}
+      \strng{fullhashraw}{e641e9e8923b92bc37bb503e255b3d98}
+      \strng{bibnamehash}{e641e9e8923b92bc37bb503e255b3d98}
+      \strng{authorbibnamehash}{e641e9e8923b92bc37bb503e255b3d98}
+      \strng{authornamehash}{e641e9e8923b92bc37bb503e255b3d98}
+      \strng{authorfullhash}{e641e9e8923b92bc37bb503e255b3d98}
+      \strng{authorfullhashraw}{e641e9e8923b92bc37bb503e255b3d98}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Financial and Quantitative Analysis}
+      \field{number}{5}
+      \field{title}{The Dynamics of Sovereign Credit Risk}
+      \field{volume}{50}
+      \field{year}{2015}
+      \field{pages}{963\bibrangedash 985}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1017/S002210901500040X
+      \endverb
+    \endentry
+    \entry{krishnamurthy:nagel:vissingjorgensen:2018}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=04f860aabbcc66922143c48686ffbd89}{%
+           family={Krishnamurthy},
+           familyi={K\bibinitperiod},
+           given={Arvind},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3e3b96d363a3296b8845dc3004816b5a}{%
+           family={Nagel},
+           familyi={N\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3df3967607bfc8dd780da05b8ff2c734}{%
+           family={Vissing-Jorgensen},
+           familyi={V\bibinithyphendelim J\bibinitperiod},
+           given={Annette},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3460ac36352261d90f581d3dd2f824c8}
+      \strng{fullhash}{d4d949a5ba77216a6f0a4b46468efff5}
+      \strng{fullhashraw}{d4d949a5ba77216a6f0a4b46468efff5}
+      \strng{bibnamehash}{d4d949a5ba77216a6f0a4b46468efff5}
+      \strng{authorbibnamehash}{d4d949a5ba77216a6f0a4b46468efff5}
+      \strng{authornamehash}{3460ac36352261d90f581d3dd2f824c8}
+      \strng{authorfullhash}{d4d949a5ba77216a6f0a4b46468efff5}
+      \strng{authorfullhashraw}{d4d949a5ba77216a6f0a4b46468efff5}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Review of Finance}
+      \field{number}{1}
+      \field{title}{ECB Policies Involving Government Bond Purchases: Impact and Channels}
+      \field{volume}{22}
+      \field{year}{2018}
+      \field{pages}{1\bibrangedash 44}
+      \range{pages}{44}
+      \verb{doi}
+      \verb 10.1093/rof/rfx053
+      \endverb
+    \endentry
+    \entry{longstaff:pan:pedersen:singleton:2011}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=e71b38b1dda4825d90c876ccee823376}{%
+           family={Longstaff},
+           familyi={L\bibinitperiod},
+           given={Francis\bibnamedelima A.},
+           giveni={F\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2e5307efc6d7cb25cfbb8a92b5ac58a6}{%
+           family={Pan},
+           familyi={P\bibinitperiod},
+           given={Jun},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ccc750eba6fe79019166a6084a8d6acf}{%
+           family={Pedersen},
+           familyi={P\bibinitperiod},
+           given={Lasse\bibnamedelima H.},
+           giveni={L\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5bd41af694b4ec070a5c14d9d08b42de}{%
+           family={Singleton},
+           familyi={S\bibinitperiod},
+           given={Kenneth\bibnamedelima J.},
+           giveni={K\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{916b1383771c287f8d339b21ff716959}
+      \strng{fullhash}{2cfa7a117e7b8d042f7063ce21c8d3c6}
+      \strng{fullhashraw}{2cfa7a117e7b8d042f7063ce21c8d3c6}
+      \strng{bibnamehash}{2cfa7a117e7b8d042f7063ce21c8d3c6}
+      \strng{authorbibnamehash}{2cfa7a117e7b8d042f7063ce21c8d3c6}
+      \strng{authornamehash}{916b1383771c287f8d339b21ff716959}
+      \strng{authorfullhash}{2cfa7a117e7b8d042f7063ce21c8d3c6}
+      \strng{authorfullhashraw}{2cfa7a117e7b8d042f7063ce21c8d3c6}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{American Economic Journal: Macroeconomics}
+      \field{number}{2}
+      \field{title}{How Sovereign Is Sovereign Credit Risk?}
+      \field{volume}{3}
+      \field{year}{2011}
+      \field{pages}{75\bibrangedash 103}
+      \range{pages}{29}
+      \verb{doi}
+      \verb 10.1257/mac.3.2.75
+      \endverb
+    \endentry
+    \entry{mckinney:2010}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=27ca77940a5e8c07c5d89d0f3fb11d75}{%
+           family={McKinney},
+           familyi={M\bibinitperiod},
+           given={Wes},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{fullhash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{fullhashraw}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{bibnamehash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{authorbibnamehash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{authornamehash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{authorfullhash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{authorfullhashraw}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 9th Python in Science Conference}
+      \field{title}{Data Structures for Statistical Computing in Python}
+      \field{year}{2010}
+      \field{pages}{56\bibrangedash 61}
+      \range{pages}{6}
+    \endentry
+    \entry{moench:soofi:siavash:2022}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=6073212e4bde0743ef1e6058ae1b8bc6}{%
+           family={Moench},
+           familyi={M\bibinitperiod},
+           given={Emanuel},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6b893e2cc9a3327f2657cf28d1736475}{%
+           family={Soofi-Siavash},
+           familyi={S\bibinithyphendelim S\bibinitperiod},
+           given={Soroosh},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{84aba2385f29de2ea14426f3d14deb9a}
+      \strng{fullhash}{84aba2385f29de2ea14426f3d14deb9a}
+      \strng{fullhashraw}{84aba2385f29de2ea14426f3d14deb9a}
+      \strng{bibnamehash}{84aba2385f29de2ea14426f3d14deb9a}
+      \strng{authorbibnamehash}{84aba2385f29de2ea14426f3d14deb9a}
+      \strng{authornamehash}{84aba2385f29de2ea14426f3d14deb9a}
+      \strng{authorfullhash}{84aba2385f29de2ea14426f3d14deb9a}
+      \strng{authorfullhashraw}{84aba2385f29de2ea14426f3d14deb9a}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Financial Economics}
+      \field{number}{3}
+      \field{title}{What Moves Treasury Yields?}
+      \field{volume}{146}
+      \field{year}{2022}
+      \field{pages}{1016\bibrangedash 1043}
+      \range{pages}{28}
+      \verb{doi}
+      \verb 10.1016/j.jfineco.2022.04.001
+      \endverb
+    \endentry
+    \entry{nelson:siegel:1987}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9733acb14bd6e601bdaa41f7950ea01f}{%
+           family={Nelson},
+           familyi={N\bibinitperiod},
+           given={Charles\bibnamedelima R.},
+           giveni={C\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b37f99a9e0f4a830cec3bf99315aab7f}{%
+           family={Siegel},
+           familyi={S\bibinitperiod},
+           given={Andrew\bibnamedelima F.},
+           giveni={A\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4c1b98a859d9f34aaa2312f1fb4102dc}
+      \strng{fullhash}{4c1b98a859d9f34aaa2312f1fb4102dc}
+      \strng{fullhashraw}{4c1b98a859d9f34aaa2312f1fb4102dc}
+      \strng{bibnamehash}{4c1b98a859d9f34aaa2312f1fb4102dc}
+      \strng{authorbibnamehash}{4c1b98a859d9f34aaa2312f1fb4102dc}
+      \strng{authornamehash}{4c1b98a859d9f34aaa2312f1fb4102dc}
+      \strng{authorfullhash}{4c1b98a859d9f34aaa2312f1fb4102dc}
+      \strng{authorfullhashraw}{4c1b98a859d9f34aaa2312f1fb4102dc}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of Business}
+      \field{number}{4}
+      \field{title}{Parsimonious Modeling of Yield Curves}
+      \field{volume}{60}
+      \field{year}{1987}
+      \field{pages}{473\bibrangedash 489}
+      \range{pages}{17}
+      \verb{urlraw}
+      \verb https://www.jstor.org/stable/2352957
+      \endverb
+      \verb{url}
+      \verb https://www.jstor.org/stable/2352957
+      \endverb
+    \endentry
+    \entry{openai:chatgpt:2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0523b13262b12c215d8009938f5c14f1}{%
+           family={{OpenAI}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{fullhash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{fullhashraw}{0523b13262b12c215d8009938f5c14f1}
+      \strng{bibnamehash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{authorbibnamehash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{authornamehash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{authorfullhash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{authorfullhashraw}{0523b13262b12c215d8009938f5c14f1}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://chatgpt.com/}}
+      \field{note}{Large language model and AI assistant, accessed October 2026}
+      \field{title}{ChatGPT}
+      \field{year}{2026}
+    \endentry
+    \entry{pan:singleton:2008}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2e5307efc6d7cb25cfbb8a92b5ac58a6}{%
+           family={Pan},
+           familyi={P\bibinitperiod},
+           given={Jun},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5bd41af694b4ec070a5c14d9d08b42de}{%
+           family={Singleton},
+           familyi={S\bibinitperiod},
+           given={Kenneth\bibnamedelima J.},
+           giveni={K\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{25c21782a2e516b74afa1c558023f406}
+      \strng{fullhash}{25c21782a2e516b74afa1c558023f406}
+      \strng{fullhashraw}{25c21782a2e516b74afa1c558023f406}
+      \strng{bibnamehash}{25c21782a2e516b74afa1c558023f406}
+      \strng{authorbibnamehash}{25c21782a2e516b74afa1c558023f406}
+      \strng{authornamehash}{25c21782a2e516b74afa1c558023f406}
+      \strng{authorfullhash}{25c21782a2e516b74afa1c558023f406}
+      \strng{authorfullhashraw}{25c21782a2e516b74afa1c558023f406}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of Finance}
+      \field{number}{5}
+      \field{title}{Default and Recovery Implicit in the Term Structure of Sovereign CDS Spreads}
+      \field{volume}{63}
+      \field{year}{2008}
+      \field{pages}{2345\bibrangedash 2384}
+      \range{pages}{40}
+      \verb{doi}
+      \verb 10.1111/j.1540-6261.2008.01399.x
+      \endverb
+    \endentry
+    \entry{rebonato:2016}{inbook}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=97ac04c59cb2232ff66b5c201b536369}{%
+           family={Rebonato},
+           familyi={R\bibinitperiod},
+           given={Riccardo},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=fe1ab971d5c8e3b83f7b36b6511a6186}{%
+           family={Veronesi},
+           familyi={V\bibinitperiod},
+           given={Pietro},
+           giveni={P\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {John Wiley \& Sons}%
+      }
+      \strng{namehash}{97ac04c59cb2232ff66b5c201b536369}
+      \strng{fullhash}{97ac04c59cb2232ff66b5c201b536369}
+      \strng{fullhashraw}{97ac04c59cb2232ff66b5c201b536369}
+      \strng{bibnamehash}{97ac04c59cb2232ff66b5c201b536369}
+      \strng{authorbibnamehash}{97ac04c59cb2232ff66b5c201b536369}
+      \strng{authornamehash}{97ac04c59cb2232ff66b5c201b536369}
+      \strng{authorfullhash}{97ac04c59cb2232ff66b5c201b536369}
+      \strng{authorfullhashraw}{97ac04c59cb2232ff66b5c201b536369}
+      \strng{editorbibnamehash}{fe1ab971d5c8e3b83f7b36b6511a6186}
+      \strng{editornamehash}{fe1ab971d5c8e3b83f7b36b6511a6186}
+      \strng{editorfullhash}{fe1ab971d5c8e3b83f7b36b6511a6186}
+      \strng{editorfullhashraw}{fe1ab971d5c8e3b83f7b36b6511a6186}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Handbook of Fixed-Income Securities}
+      \field{title}{Structural Affine Models for Yield Curve Modeling}
+      \field{year}{2016}
+      \field{pages}{239\bibrangedash 264}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1002/9781118709207.ch12
+      \endverb
+    \endentry
+    \entry{sarno:thornton:valente:2007}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=3b297b635f73e7969c64fb25f0c739b4}{%
+           family={Sarno},
+           familyi={S\bibinitperiod},
+           given={Lucio},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=920fb8fa21b15f231db1af1fc0be631d}{%
+           family={Thornton},
+           familyi={T\bibinitperiod},
+           given={Daniel\bibnamedelima L.},
+           giveni={D\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c0d16ff43b8a1229d48a461b0fbfa67d}{%
+           family={Valente},
+           familyi={V\bibinitperiod},
+           given={Giorgio},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f0a5aa1ac7860aa2508dc97ebaf11e73}
+      \strng{fullhash}{9ea3662bf8e3c0163ff71cf5b7e28340}
+      \strng{fullhashraw}{9ea3662bf8e3c0163ff71cf5b7e28340}
+      \strng{bibnamehash}{9ea3662bf8e3c0163ff71cf5b7e28340}
+      \strng{authorbibnamehash}{9ea3662bf8e3c0163ff71cf5b7e28340}
+      \strng{authornamehash}{f0a5aa1ac7860aa2508dc97ebaf11e73}
+      \strng{authorfullhash}{9ea3662bf8e3c0163ff71cf5b7e28340}
+      \strng{authorfullhashraw}{9ea3662bf8e3c0163ff71cf5b7e28340}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Financial and Quantitative Analysis}
+      \field{number}{1}
+      \field{title}{The Empirical Failure of the Expectations Hypothesis of the Term Structure of Bond Yields}
+      \field{volume}{42}
+      \field{year}{2007}
+      \field{pages}{81\bibrangedash 100}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1017/S0022109000002192
+      \endverb
+    \endentry
+    \entry{seabold:perktold:2010}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=d1d252dd6b4a79206fc21966d6b35923}{%
+           family={Seabold},
+           familyi={S\bibinitperiod},
+           given={Skipper},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=85242652d69220e83cf71ceb8d90a8cb}{%
+           family={Perktold},
+           familyi={P\bibinitperiod},
+           given={Josef},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{19d153e6550396b93fff809b2f89d7e6}
+      \strng{fullhash}{19d153e6550396b93fff809b2f89d7e6}
+      \strng{fullhashraw}{19d153e6550396b93fff809b2f89d7e6}
+      \strng{bibnamehash}{19d153e6550396b93fff809b2f89d7e6}
+      \strng{authorbibnamehash}{19d153e6550396b93fff809b2f89d7e6}
+      \strng{authornamehash}{19d153e6550396b93fff809b2f89d7e6}
+      \strng{authorfullhash}{19d153e6550396b93fff809b2f89d7e6}
+      \strng{authorfullhashraw}{19d153e6550396b93fff809b2f89d7e6}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 9th Python in Science Conference}
+      \field{title}{statsmodels: Econometric and Statistical Modeling with Python}
+      \field{year}{2010}
+    \endentry
+    \entry{svensson:1994}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c7ed2f6dc52325974f771adfbb5d4e57}{%
+           family={Svensson},
+           familyi={S\bibinitperiod},
+           given={Lars\bibnamedelimb E.\bibnamedelimi O.},
+           giveni={L\bibinitperiod\bibinitdelim E\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {National Bureau of Economic Research}%
+      }
+      \strng{namehash}{c7ed2f6dc52325974f771adfbb5d4e57}
+      \strng{fullhash}{c7ed2f6dc52325974f771adfbb5d4e57}
+      \strng{fullhashraw}{c7ed2f6dc52325974f771adfbb5d4e57}
+      \strng{bibnamehash}{c7ed2f6dc52325974f771adfbb5d4e57}
+      \strng{authorbibnamehash}{c7ed2f6dc52325974f771adfbb5d4e57}
+      \strng{authornamehash}{c7ed2f6dc52325974f771adfbb5d4e57}
+      \strng{authorfullhash}{c7ed2f6dc52325974f771adfbb5d4e57}
+      \strng{authorfullhashraw}{c7ed2f6dc52325974f771adfbb5d4e57}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{9}
+      \field{number}{4871}
+      \field{title}{Estimating and Interpreting Forward Interest Rates: Sweden 1992--1994}
+      \field{type}{NBER Working Paper}
+      \field{year}{1994}
+      \verb{doi}
+      \verb 10.3386/w4871
+      \endverb
+    \endentry
+    \entry{vayanos:vila:2021}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f0329bb72c0fab7abfc4229fb15da61e}{%
+           family={Vayanos},
+           familyi={V\bibinitperiod},
+           given={Dimitri},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cfdca3887c8bb8a17d887137aff3cbea}{%
+           family={Vila},
+           familyi={V\bibinitperiod},
+           given={Jean-Luc},
+           giveni={J\bibinithyphendelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f3efa29963f6d5e8948df9ec557dd2ec}
+      \strng{fullhash}{f3efa29963f6d5e8948df9ec557dd2ec}
+      \strng{fullhashraw}{f3efa29963f6d5e8948df9ec557dd2ec}
+      \strng{bibnamehash}{f3efa29963f6d5e8948df9ec557dd2ec}
+      \strng{authorbibnamehash}{f3efa29963f6d5e8948df9ec557dd2ec}
+      \strng{authornamehash}{f3efa29963f6d5e8948df9ec557dd2ec}
+      \strng{authorfullhash}{f3efa29963f6d5e8948df9ec557dd2ec}
+      \strng{authorfullhashraw}{f3efa29963f6d5e8948df9ec557dd2ec}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Econometrica}
+      \field{number}{1}
+      \field{title}{A Preferred-Habitat Model of the Term Structure of Interest Rates}
+      \field{volume}{89}
+      \field{year}{2021}
+      \field{pages}{77\bibrangedash 112}
+      \range{pages}{36}
+      \verb{doi}
+      \verb 10.3982/ECTA17440
+      \endverb
+    \endentry
+    \entry{virtanen:etal:2020}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=18703a2bb6a62484483c193a212da2f8}{%
+           family={Virtanen},
+           familyi={V\bibinitperiod},
+           given={Pauli},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=646fbfe08374cc41c2f9bd971d8c4725}{%
+           family={Gommers},
+           familyi={G\bibinitperiod},
+           given={Ralf},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d500f4849030f34359cdb3e1513acf83}{%
+           family={Oliphant},
+           familyi={O\bibinitperiod},
+           given={Travis\bibnamedelima E.},
+           giveni={T\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f252038edd7f112d75da3bf0c1edecbc}
+      \strng{fullhash}{2614ea043823efadef6a201c96446be0}
+      \strng{fullhashraw}{2614ea043823efadef6a201c96446be0}
+      \strng{bibnamehash}{2614ea043823efadef6a201c96446be0}
+      \strng{authorbibnamehash}{2614ea043823efadef6a201c96446be0}
+      \strng{authornamehash}{f252038edd7f112d75da3bf0c1edecbc}
+      \strng{authorfullhash}{2614ea043823efadef6a201c96446be0}
+      \strng{authorfullhashraw}{2614ea043823efadef6a201c96446be0}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Methods}
+      \field{title}{{SciPy} 1.0: Fundamental Algorithms for Scientific Computing in Python}
+      \field{volume}{17}
+      \field{year}{2020}
+      \field{pages}{261\bibrangedash 272}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1038/s41592-019-0686-2
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{ang:longstaff:2013}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=fdb83eec8db55fcc1e2e23e3c32dc62f}{%
+           family={Ang},
+           familyi={A\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e71b38b1dda4825d90c876ccee823376}{%
+           family={Longstaff},
+           familyi={L\bibinitperiod},
+           given={Francis\bibnamedelima A.},
+           giveni={F\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ce503432a8949172d7ab5f7c8056e1b3}
+      \strng{fullhash}{ce503432a8949172d7ab5f7c8056e1b3}
+      \strng{fullhashraw}{ce503432a8949172d7ab5f7c8056e1b3}
+      \strng{bibnamehash}{ce503432a8949172d7ab5f7c8056e1b3}
+      \strng{authorbibnamehash}{ce503432a8949172d7ab5f7c8056e1b3}
+      \strng{authornamehash}{ce503432a8949172d7ab5f7c8056e1b3}
+      \strng{authorfullhash}{ce503432a8949172d7ab5f7c8056e1b3}
+      \strng{authorfullhashraw}{ce503432a8949172d7ab5f7c8056e1b3}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Monetary Economics}
+      \field{number}{5}
+      \field{title}{Systemic Sovereign Credit Risk: Lessons from the U.S. and Europe}
+      \field{volume}{60}
+      \field{year}{2013}
+      \field{pages}{493\bibrangedash 510}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1016/j.jmoneco.2013.04.009
+      \endverb
+    \endentry
+    \entry{ang:piazzesi:2003}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=fdb83eec8db55fcc1e2e23e3c32dc62f}{%
+           family={Ang},
+           familyi={A\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bf7df76b8a9f8a96600649e066f5ab70}{%
+           family={Piazzesi},
+           familyi={P\bibinitperiod},
+           given={Monika},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f02b327ca74e34526810d50b147b67f7}
+      \strng{fullhash}{f02b327ca74e34526810d50b147b67f7}
+      \strng{fullhashraw}{f02b327ca74e34526810d50b147b67f7}
+      \strng{bibnamehash}{f02b327ca74e34526810d50b147b67f7}
+      \strng{authorbibnamehash}{f02b327ca74e34526810d50b147b67f7}
+      \strng{authornamehash}{f02b327ca74e34526810d50b147b67f7}
+      \strng{authorfullhash}{f02b327ca74e34526810d50b147b67f7}
+      \strng{authorfullhashraw}{f02b327ca74e34526810d50b147b67f7}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Monetary Economics}
+      \field{number}{4}
+      \field{title}{A No-Arbitrage Vector Autoregression of Term Structure Dynamics with Macroeconomic and Latent Variables}
+      \field{volume}{50}
+      \field{year}{2003}
+      \field{pages}{745\bibrangedash 787}
+      \range{pages}{43}
+      \verb{doi}
+      \verb 10.1016/S0304-3932(03)00032-1
+      \endverb
+    \endentry
+    \entry{bekaert:hodrick:2001}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=5f02243009236b8ee0fdd66fc193586e}{%
+           family={Bekaert},
+           familyi={B\bibinitperiod},
+           given={Geert},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7fa301742147e211d87cd4907cf0f336}{%
+           family={Hodrick},
+           familyi={H\bibinitperiod},
+           given={Robert\bibnamedelima J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7b0cdddbeed4871f90800ba39ea84a81}
+      \strng{fullhash}{7b0cdddbeed4871f90800ba39ea84a81}
+      \strng{fullhashraw}{7b0cdddbeed4871f90800ba39ea84a81}
+      \strng{bibnamehash}{7b0cdddbeed4871f90800ba39ea84a81}
+      \strng{authorbibnamehash}{7b0cdddbeed4871f90800ba39ea84a81}
+      \strng{authornamehash}{7b0cdddbeed4871f90800ba39ea84a81}
+      \strng{authorfullhash}{7b0cdddbeed4871f90800ba39ea84a81}
+      \strng{authorfullhashraw}{7b0cdddbeed4871f90800ba39ea84a81}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of Finance}
+      \field{number}{4}
+      \field{title}{Expectations Hypotheses Tests}
+      \field{volume}{56}
+      \field{year}{2001}
+      \field{pages}{1357\bibrangedash 1394}
+      \range{pages}{38}
+      \verb{doi}
+      \verb 10.1111/0022-1082.00371
+      \endverb
+    \endentry
+    \entry{bekaert:hodrick:marshall:1997}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5f02243009236b8ee0fdd66fc193586e}{%
+           family={Bekaert},
+           familyi={B\bibinitperiod},
+           given={Geert},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7fa301742147e211d87cd4907cf0f336}{%
+           family={Hodrick},
+           familyi={H\bibinitperiod},
+           given={Robert\bibnamedelima J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f01da4376e526012962d261a8b7fcf00}{%
+           family={Marshall},
+           familyi={M\bibinitperiod},
+           given={David\bibnamedelima A.},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{361d31399ba91cf5a0bf3c89c17774de}
+      \strng{fullhash}{cb28c03de6d4c766441646794cd37a1a}
+      \strng{fullhashraw}{cb28c03de6d4c766441646794cd37a1a}
+      \strng{bibnamehash}{cb28c03de6d4c766441646794cd37a1a}
+      \strng{authorbibnamehash}{cb28c03de6d4c766441646794cd37a1a}
+      \strng{authornamehash}{361d31399ba91cf5a0bf3c89c17774de}
+      \strng{authorfullhash}{cb28c03de6d4c766441646794cd37a1a}
+      \strng{authorfullhashraw}{cb28c03de6d4c766441646794cd37a1a}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Financial Economics}
+      \field{number}{3}
+      \field{title}{On Biases in Tests of the Expectations Hypothesis of the Term Structure of Interest Rates}
+      \field{volume}{44}
+      \field{year}{1997}
+      \field{pages}{309\bibrangedash 348}
+      \range{pages}{40}
+      \verb{doi}
+      \verb 10.1016/S0304-405X(97)00007-X
+      \endverb
+    \endentry
+    \entry{bloomberg:data}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4e1d376666eac23d7cacfb3ac163dda9}{%
+           family={{Bloomberg Finance L.P.}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{4e1d376666eac23d7cacfb3ac163dda9}
+      \strng{fullhash}{4e1d376666eac23d7cacfb3ac163dda9}
+      \strng{fullhashraw}{4e1d376666eac23d7cacfb3ac163dda9}
+      \strng{bibnamehash}{4e1d376666eac23d7cacfb3ac163dda9}
+      \strng{authorbibnamehash}{4e1d376666eac23d7cacfb3ac163dda9}
+      \strng{authornamehash}{4e1d376666eac23d7cacfb3ac163dda9}
+      \strng{authorfullhash}{4e1d376666eac23d7cacfb3ac163dda9}
+      \strng{authorfullhashraw}{4e1d376666eac23d7cacfb3ac163dda9}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Bloomberg Professional Services}
+      \field{note}{Financial market data retrieved from Bloomberg Terminal, accessed in 2026}
+      \field{title}{Bloomberg Terminal}
+      \field{year}{2026}
+    \endentry
+    \entry{buraschi:whelan:2016}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=67592c41047bff38ceed7d376280030e}{%
+           family={Buraschi},
+           familyi={B\bibinitperiod},
+           given={Andrea},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=277476d80d715a8169c71eede7a8865c}{%
+           family={Whelan},
+           familyi={W\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=fe1ab971d5c8e3b83f7b36b6511a6186}{%
+           family={Veronesi},
+           familyi={V\bibinitperiod},
+           given={Pietro},
+           giveni={P\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {John Wiley \& Sons}%
+      }
+      \strng{namehash}{d73a22d1cdf5693f2bec48a7543f7210}
+      \strng{fullhash}{d73a22d1cdf5693f2bec48a7543f7210}
+      \strng{fullhashraw}{d73a22d1cdf5693f2bec48a7543f7210}
+      \strng{bibnamehash}{d73a22d1cdf5693f2bec48a7543f7210}
+      \strng{authorbibnamehash}{d73a22d1cdf5693f2bec48a7543f7210}
+      \strng{authornamehash}{d73a22d1cdf5693f2bec48a7543f7210}
+      \strng{authorfullhash}{d73a22d1cdf5693f2bec48a7543f7210}
+      \strng{authorfullhashraw}{d73a22d1cdf5693f2bec48a7543f7210}
+      \strng{editorbibnamehash}{fe1ab971d5c8e3b83f7b36b6511a6186}
+      \strng{editornamehash}{fe1ab971d5c8e3b83f7b36b6511a6186}
+      \strng{editorfullhash}{fe1ab971d5c8e3b83f7b36b6511a6186}
+      \strng{editorfullhashraw}{fe1ab971d5c8e3b83f7b36b6511a6186}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Handbook of Fixed-Income Securities}
+      \field{title}{Bond Markets and Unconventional Monetary Policy}
+      \field{year}{2016}
+      \verb{doi}
+      \verb 10.1002/9781118709207.ch6
+      \endverb
+    \endentry
+    \entry{campbell:shiller:1991}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=b7ec0e33525f8b94af88e38cc709b02d}{%
+           family={Campbell},
+           familyi={C\bibinitperiod},
+           given={John\bibnamedelima Y.},
+           giveni={J\bibinitperiod\bibinitdelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9d82a77d715bb25ddd61e8456f95a4f4}{%
+           family={Shiller},
+           familyi={S\bibinitperiod},
+           given={Robert\bibnamedelima J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a934c98d8e322dc37118557f9af6426d}
+      \strng{fullhash}{a934c98d8e322dc37118557f9af6426d}
+      \strng{fullhashraw}{a934c98d8e322dc37118557f9af6426d}
+      \strng{bibnamehash}{a934c98d8e322dc37118557f9af6426d}
+      \strng{authorbibnamehash}{a934c98d8e322dc37118557f9af6426d}
+      \strng{authornamehash}{a934c98d8e322dc37118557f9af6426d}
+      \strng{authorfullhash}{a934c98d8e322dc37118557f9af6426d}
+      \strng{authorfullhashraw}{a934c98d8e322dc37118557f9af6426d}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Review of Economic Studies}
+      \field{number}{3}
+      \field{title}{Yield Spreads and Interest Rate Movements: A Bird's Eye View}
+      \field{volume}{58}
+      \field{year}{1991}
+      \field{pages}{495\bibrangedash 514}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.2307/2298008
+      \endverb
+    \endentry
+    \entry{christensen:diebold:rudebusch:2011}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=39e7ffc290e718cbf734d36d171dc918}{%
+           family={Christensen},
+           familyi={C\bibinitperiod},
+           given={Jens\bibnamedelimb H.\bibnamedelimi E.},
+           giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=15cc2e3b52b5ea2d3045be532376a348}{%
+           family={Diebold},
+           familyi={D\bibinitperiod},
+           given={Francis\bibnamedelima X.},
+           giveni={F\bibinitperiod\bibinitdelim X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb141fc12492e5c288adce13d9da5468}{%
+           family={Rudebusch},
+           familyi={R\bibinitperiod},
+           given={Glenn\bibnamedelima D.},
+           giveni={G\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7d30c88e2d408411e07892453c6d972a}
+      \strng{fullhash}{540e25ad630879a545daad6ac78f879b}
+      \strng{fullhashraw}{540e25ad630879a545daad6ac78f879b}
+      \strng{bibnamehash}{540e25ad630879a545daad6ac78f879b}
+      \strng{authorbibnamehash}{540e25ad630879a545daad6ac78f879b}
+      \strng{authornamehash}{7d30c88e2d408411e07892453c6d972a}
+      \strng{authorfullhash}{540e25ad630879a545daad6ac78f879b}
+      \strng{authorfullhashraw}{540e25ad630879a545daad6ac78f879b}
+      \field{extraname}{1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Econometrics}
+      \field{number}{1}
+      \field{title}{The Affine Arbitrage-Free Class of Nelson--Siegel Term Structure Models}
+      \field{volume}{164}
+      \field{year}{2011}
+      \field{pages}{4\bibrangedash 20}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1016/j.jeconom.2011.02.011
+      \endverb
+    \endentry
+    \entry{christensen:lopez:rudebusch:2016}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=39e7ffc290e718cbf734d36d171dc918}{%
+           family={Christensen},
+           familyi={C\bibinitperiod},
+           given={Jens\bibnamedelimb H.\bibnamedelimi E.},
+           giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d3cdcea1ba6cf3d3e2cf807059322bfa}{%
+           family={Lopez},
+           familyi={L\bibinitperiod},
+           given={Jose\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb141fc12492e5c288adce13d9da5468}{%
+           family={Rudebusch},
+           familyi={R\bibinitperiod},
+           given={Glenn\bibnamedelima D.},
+           giveni={G\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7d30c88e2d408411e07892453c6d972a}
+      \strng{fullhash}{b09be2fd578a2690b3122631da2a30f4}
+      \strng{fullhashraw}{b09be2fd578a2690b3122631da2a30f4}
+      \strng{bibnamehash}{b09be2fd578a2690b3122631da2a30f4}
+      \strng{authorbibnamehash}{b09be2fd578a2690b3122631da2a30f4}
+      \strng{authornamehash}{7d30c88e2d408411e07892453c6d972a}
+      \strng{authorfullhash}{b09be2fd578a2690b3122631da2a30f4}
+      \strng{authorfullhashraw}{b09be2fd578a2690b3122631da2a30f4}
+      \field{extraname}{2}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Review of Finance}
+      \field{number}{3}
+      \field{title}{Pricing Deflation Risk with US Treasury Yields}
+      \field{volume}{20}
+      \field{year}{2016}
+      \field{pages}{1107\bibrangedash 1152}
+      \range{pages}{46}
+      \verb{doi}
+      \verb 10.1093/rof/rfv029
+      \endverb
+    \endentry
+    \entry{cochrane:2005}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5216f32f51594226af2f7becb287a5d1}{%
+           family={Cochrane},
+           familyi={C\bibinitperiod},
+           given={John\bibnamedelima H.},
+           giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Princeton University Press}%
+      }
+      \strng{namehash}{5216f32f51594226af2f7becb287a5d1}
+      \strng{fullhash}{5216f32f51594226af2f7becb287a5d1}
+      \strng{fullhashraw}{5216f32f51594226af2f7becb287a5d1}
+      \strng{bibnamehash}{5216f32f51594226af2f7becb287a5d1}
+      \strng{authorbibnamehash}{5216f32f51594226af2f7becb287a5d1}
+      \strng{authornamehash}{5216f32f51594226af2f7becb287a5d1}
+      \strng{authorfullhash}{5216f32f51594226af2f7becb287a5d1}
+      \strng{authorfullhashraw}{5216f32f51594226af2f7becb287a5d1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Revised Edition}
+      \field{isbn}{9780691121376}
+      \field{title}{Asset Pricing}
+      \field{year}{2005}
+    \endentry
+    \entry{costain:nuno:thomas:2025}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=b8c31391759bf9825aafa942a5a7bdcc}{%
+           family={Costain},
+           familyi={C\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=60ef2740d0b7592f0e43209d9e8fad14}{%
+           family={Nuño},
+           familyi={N\bibinitperiod},
+           given={Galo},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ecb4f83af973af2b2ccc86f74cc8e9ab}{%
+           family={Thomas},
+           familyi={T\bibinitperiod},
+           given={Carlos},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{be0d7be8b33fe935182ddd4299a6a109}
+      \strng{fullhash}{4e03e9a25a19fc9203de0da2cdc4e28f}
+      \strng{fullhashraw}{4e03e9a25a19fc9203de0da2cdc4e28f}
+      \strng{bibnamehash}{4e03e9a25a19fc9203de0da2cdc4e28f}
+      \strng{authorbibnamehash}{4e03e9a25a19fc9203de0da2cdc4e28f}
+      \strng{authornamehash}{be0d7be8b33fe935182ddd4299a6a109}
+      \strng{authorfullhash}{4e03e9a25a19fc9203de0da2cdc4e28f}
+      \strng{authorfullhashraw}{4e03e9a25a19fc9203de0da2cdc4e28f}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of Finance}
+      \field{number}{4}
+      \field{title}{The Term Structure of Interest Rates in a Heterogeneous Monetary Union}
+      \field{volume}{80}
+      \field{year}{2025}
+      \field{pages}{2389\bibrangedash 2434}
+      \range{pages}{46}
+      \verb{doi}
+      \verb 10.1111/jofi.13463
+      \endverb
+    \endentry
+    \entry{dai:singleton:2000}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=174614b2b571a4bd6304014161d98acd}{%
+           family={Dai},
+           familyi={D\bibinitperiod},
+           given={Qiang},
+           giveni={Q\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5bd41af694b4ec070a5c14d9d08b42de}{%
+           family={Singleton},
+           familyi={S\bibinitperiod},
+           given={Kenneth\bibnamedelima J.},
+           giveni={K\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7c512642fa4b4b42d147f8a333bd674e}
+      \strng{fullhash}{7c512642fa4b4b42d147f8a333bd674e}
+      \strng{fullhashraw}{7c512642fa4b4b42d147f8a333bd674e}
+      \strng{bibnamehash}{7c512642fa4b4b42d147f8a333bd674e}
+      \strng{authorbibnamehash}{7c512642fa4b4b42d147f8a333bd674e}
+      \strng{authornamehash}{7c512642fa4b4b42d147f8a333bd674e}
+      \strng{authorfullhash}{7c512642fa4b4b42d147f8a333bd674e}
+      \strng{authorfullhashraw}{7c512642fa4b4b42d147f8a333bd674e}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of Finance}
+      \field{number}{5}
+      \field{title}{Specification Analysis of Affine Term Structure Models}
+      \field{volume}{55}
+      \field{year}{2000}
+      \field{pages}{1943\bibrangedash 1978}
+      \range{pages}{36}
+      \verb{doi}
+      \verb 10.1111/0022-1082.00278
+      \endverb
+    \endentry
+    \entry{diebold:li:2006}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=15cc2e3b52b5ea2d3045be532376a348}{%
+           family={Diebold},
+           familyi={D\bibinitperiod},
+           given={Francis\bibnamedelima X.},
+           giveni={F\bibinitperiod\bibinitdelim X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=16584b90d4f027d35ef43935df2770b8}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Canlin},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6da3b4a2e9eedc30155de616ae3ed953}
+      \strng{fullhash}{6da3b4a2e9eedc30155de616ae3ed953}
+      \strng{fullhashraw}{6da3b4a2e9eedc30155de616ae3ed953}
+      \strng{bibnamehash}{6da3b4a2e9eedc30155de616ae3ed953}
+      \strng{authorbibnamehash}{6da3b4a2e9eedc30155de616ae3ed953}
+      \strng{authornamehash}{6da3b4a2e9eedc30155de616ae3ed953}
+      \strng{authorfullhash}{6da3b4a2e9eedc30155de616ae3ed953}
+      \strng{authorfullhashraw}{6da3b4a2e9eedc30155de616ae3ed953}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Econometrics}
+      \field{number}{2}
+      \field{title}{Forecasting the Term Structure of Government Bond Yields}
+      \field{volume}{130}
+      \field{year}{2006}
+      \field{pages}{337\bibrangedash 364}
+      \range{pages}{28}
+      \verb{doi}
+      \verb 10.1016/j.jeconom.2005.03.005
+      \endverb
+    \endentry
+    \entry{diebold:rudebusch:2013}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=15cc2e3b52b5ea2d3045be532376a348}{%
+           family={Diebold},
+           familyi={D\bibinitperiod},
+           given={Francis\bibnamedelima X.},
+           giveni={F\bibinitperiod\bibinitdelim X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb141fc12492e5c288adce13d9da5468}{%
+           family={Rudebusch},
+           familyi={R\bibinitperiod},
+           given={Glenn\bibnamedelima D.},
+           giveni={G\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Princeton University Press}%
+      }
+      \strng{namehash}{70afedf97b3de9477170b4f0a27df888}
+      \strng{fullhash}{70afedf97b3de9477170b4f0a27df888}
+      \strng{fullhashraw}{70afedf97b3de9477170b4f0a27df888}
+      \strng{bibnamehash}{70afedf97b3de9477170b4f0a27df888}
+      \strng{authorbibnamehash}{70afedf97b3de9477170b4f0a27df888}
+      \strng{authornamehash}{70afedf97b3de9477170b4f0a27df888}
+      \strng{authorfullhash}{70afedf97b3de9477170b4f0a27df888}
+      \strng{authorfullhashraw}{70afedf97b3de9477170b4f0a27df888}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{series}{The Econometric and Tinbergen Institutes Lectures}
+      \field{title}{Yield Curve Modeling and Forecasting: The Dynamic Nelson-Siegel Approach}
+      \field{year}{2013}
+      \verb{urlraw}
+      \verb https://www.jstor.org/stable/j.ctt1r2dc4
+      \endverb
+      \verb{url}
+      \verb https://www.jstor.org/stable/j.ctt1r2dc4
+      \endverb
+    \endentry
+    \entry{diebold:rudebusch:aruoba:2006}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=15cc2e3b52b5ea2d3045be532376a348}{%
+           family={Diebold},
+           familyi={D\bibinitperiod},
+           given={Francis\bibnamedelima X.},
+           giveni={F\bibinitperiod\bibinitdelim X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb141fc12492e5c288adce13d9da5468}{%
+           family={Rudebusch},
+           familyi={R\bibinitperiod},
+           given={Glenn\bibnamedelima D.},
+           giveni={G\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6b535ea5cf7e94ff678d4880f426e71e}{%
+           family={Aruoba},
+           familyi={A\bibinitperiod},
+           given={S.\bibnamedelimi Borağan},
+           giveni={S\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{84fc477754d602b4061c083937d75e6a}
+      \strng{fullhash}{74d38aac0c31ea606166d1bd286d4771}
+      \strng{fullhashraw}{74d38aac0c31ea606166d1bd286d4771}
+      \strng{bibnamehash}{74d38aac0c31ea606166d1bd286d4771}
+      \strng{authorbibnamehash}{74d38aac0c31ea606166d1bd286d4771}
+      \strng{authornamehash}{84fc477754d602b4061c083937d75e6a}
+      \strng{authorfullhash}{74d38aac0c31ea606166d1bd286d4771}
+      \strng{authorfullhashraw}{74d38aac0c31ea606166d1bd286d4771}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Econometrics}
+      \field{number}{1--2}
+      \field{title}{The Macroeconomy and the Yield Curve: A Dynamic Latent Factor Approach}
+      \field{volume}{131}
+      \field{year}{2006}
+      \field{pages}{309\bibrangedash 338}
+      \range{pages}{30}
+      \verb{doi}
+      \verb 10.1016/j.jeconom.2005.01.011
+      \endverb
+    \endentry
+    \entry{duffee:2002}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=af882ca1beaae38937eb70d936600505}{%
+           family={Duffee},
+           familyi={D\bibinitperiod},
+           given={Gregory\bibnamedelima R.},
+           giveni={G\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{af882ca1beaae38937eb70d936600505}
+      \strng{fullhash}{af882ca1beaae38937eb70d936600505}
+      \strng{fullhashraw}{af882ca1beaae38937eb70d936600505}
+      \strng{bibnamehash}{af882ca1beaae38937eb70d936600505}
+      \strng{authorbibnamehash}{af882ca1beaae38937eb70d936600505}
+      \strng{authornamehash}{af882ca1beaae38937eb70d936600505}
+      \strng{authorfullhash}{af882ca1beaae38937eb70d936600505}
+      \strng{authorfullhashraw}{af882ca1beaae38937eb70d936600505}
+      \field{extraname}{1}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of Finance}
+      \field{number}{1}
+      \field{title}{Term Premia and Interest Rate Forecasts in Affine Models}
+      \field{volume}{57}
+      \field{year}{2002}
+      \field{pages}{405\bibrangedash 443}
+      \range{pages}{39}
+      \verb{doi}
+      \verb 10.1111/1540-6261.00426
+      \endverb
+    \endentry
+    \entry{duffee:2011}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=af882ca1beaae38937eb70d936600505}{%
+           family={Duffee},
+           familyi={D\bibinitperiod},
+           given={Gregory\bibnamedelima R.},
+           giveni={G\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{af882ca1beaae38937eb70d936600505}
+      \strng{fullhash}{af882ca1beaae38937eb70d936600505}
+      \strng{fullhashraw}{af882ca1beaae38937eb70d936600505}
+      \strng{bibnamehash}{af882ca1beaae38937eb70d936600505}
+      \strng{authorbibnamehash}{af882ca1beaae38937eb70d936600505}
+      \strng{authornamehash}{af882ca1beaae38937eb70d936600505}
+      \strng{authorfullhash}{af882ca1beaae38937eb70d936600505}
+      \strng{authorfullhashraw}{af882ca1beaae38937eb70d936600505}
+      \field{extraname}{2}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Review of Financial Studies}
+      \field{number}{9}
+      \field{title}{Information in (and not in) the Term Structure}
+      \field{volume}{24}
+      \field{year}{2011}
+      \field{pages}{2895\bibrangedash 2934}
+      \range{pages}{40}
+      \verb{doi}
+      \verb 10.1093/rfs/hhr033
+      \endverb
+    \endentry
+    \entry{duffie:kan:1996}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=41e57cb33fe261e63fff879cbd1d79c1}{%
+           family={Duffie},
+           familyi={D\bibinitperiod},
+           given={Darrell},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7dfdafdf3af25eec93284ec187f1ab5d}{%
+           family={Kan},
+           familyi={K\bibinitperiod},
+           given={Rui},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e31463c7d2c830e8b3fd64454fb96c25}
+      \strng{fullhash}{e31463c7d2c830e8b3fd64454fb96c25}
+      \strng{fullhashraw}{e31463c7d2c830e8b3fd64454fb96c25}
+      \strng{bibnamehash}{e31463c7d2c830e8b3fd64454fb96c25}
+      \strng{authorbibnamehash}{e31463c7d2c830e8b3fd64454fb96c25}
+      \strng{authornamehash}{e31463c7d2c830e8b3fd64454fb96c25}
+      \strng{authorfullhash}{e31463c7d2c830e8b3fd64454fb96c25}
+      \strng{authorfullhashraw}{e31463c7d2c830e8b3fd64454fb96c25}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mathematical Finance}
+      \field{number}{4}
+      \field{title}{A Yield-Factor Model of Interest Rates}
+      \field{volume}{6}
+      \field{year}{1996}
+      \field{pages}{379\bibrangedash 406}
+      \range{pages}{28}
+      \verb{doi}
+      \verb 10.1111/j.1467-9965.1996.tb00123.x
+      \endverb
+    \endentry
+    \entry{froot:1989}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0d306ea69aed0b69615aafa3809cb56b}{%
+           family={Froot},
+           familyi={F\bibinitperiod},
+           given={Kenneth\bibnamedelima A.},
+           giveni={K\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0d306ea69aed0b69615aafa3809cb56b}
+      \strng{fullhash}{0d306ea69aed0b69615aafa3809cb56b}
+      \strng{fullhashraw}{0d306ea69aed0b69615aafa3809cb56b}
+      \strng{bibnamehash}{0d306ea69aed0b69615aafa3809cb56b}
+      \strng{authorbibnamehash}{0d306ea69aed0b69615aafa3809cb56b}
+      \strng{authornamehash}{0d306ea69aed0b69615aafa3809cb56b}
+      \strng{authorfullhash}{0d306ea69aed0b69615aafa3809cb56b}
+      \strng{authorfullhashraw}{0d306ea69aed0b69615aafa3809cb56b}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of Finance}
+      \field{number}{2}
+      \field{title}{New Hope for the Expectations Hypothesis of the Term Structure of Interest Rates}
+      \field{volume}{44}
+      \field{year}{1989}
+      \field{pages}{283\bibrangedash 305}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1111/j.1540-6261.1989.tb05058.x
+      \endverb
+    \endentry
+    \entry{harris:etal:2020}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=db2b4761cc46be347b418e68660c9554}{%
+           family={Harris},
+           familyi={H\bibinitperiod},
+           given={Charles\bibnamedelima R.},
+           giveni={C\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b053969d2c6a9ec8689980fb6463cd56}{%
+           family={Millman},
+           familyi={M\bibinitperiod},
+           given={K.\bibnamedelimi Jarrod},
+           giveni={K\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9a5a65a789013a8d1e8035ec28df9b6e}{%
+           family={Walt},
+           familyi={W\bibinitperiod},
+           given={Stéfan\bibnamedelima J.},
+           giveni={S\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0,
+           prefix={van\bibnamedelima der},
+           prefixi={v\bibinitperiod\bibinitdelim d\bibinitperiod}}}%
+      }
+      \strng{namehash}{754b3dec5e203c19b9a5798bbb902222}
+      \strng{fullhash}{6689ecc3c9e295b778f29b8693fbf88e}
+      \strng{fullhashraw}{6689ecc3c9e295b778f29b8693fbf88e}
+      \strng{bibnamehash}{6689ecc3c9e295b778f29b8693fbf88e}
+      \strng{authorbibnamehash}{6689ecc3c9e295b778f29b8693fbf88e}
+      \strng{authornamehash}{754b3dec5e203c19b9a5798bbb902222}
+      \strng{authorfullhash}{6689ecc3c9e295b778f29b8693fbf88e}
+      \strng{authorfullhashraw}{6689ecc3c9e295b778f29b8693fbf88e}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{title}{Array Programming with {NumPy}}
+      \field{volume}{585}
+      \field{year}{2020}
+      \field{pages}{357\bibrangedash 362}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1038/s41586-020-2649-2
+      \endverb
+    \endentry
+    \entry{hunter:2007}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a2f53dcc6bb05a06b8ad94176f80fe26}{%
+           family={Hunter},
+           familyi={H\bibinitperiod},
+           given={John\bibnamedelima D.},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a2f53dcc6bb05a06b8ad94176f80fe26}
+      \strng{fullhash}{a2f53dcc6bb05a06b8ad94176f80fe26}
+      \strng{fullhashraw}{a2f53dcc6bb05a06b8ad94176f80fe26}
+      \strng{bibnamehash}{a2f53dcc6bb05a06b8ad94176f80fe26}
+      \strng{authorbibnamehash}{a2f53dcc6bb05a06b8ad94176f80fe26}
+      \strng{authornamehash}{a2f53dcc6bb05a06b8ad94176f80fe26}
+      \strng{authorfullhash}{a2f53dcc6bb05a06b8ad94176f80fe26}
+      \strng{authorfullhashraw}{a2f53dcc6bb05a06b8ad94176f80fe26}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computing in Science \& Engineering}
+      \field{number}{3}
+      \field{title}{Matplotlib: A 2D Graphics Environment}
+      \field{volume}{9}
+      \field{year}{2007}
+      \field{pages}{90\bibrangedash 95}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/MCSE.2007.55
+      \endverb
+    \endentry
+    \entry{jeanneret:2015}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e641e9e8923b92bc37bb503e255b3d98}{%
+           family={Jeanneret},
+           familyi={J\bibinitperiod},
+           given={Alexandre},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e641e9e8923b92bc37bb503e255b3d98}
+      \strng{fullhash}{e641e9e8923b92bc37bb503e255b3d98}
+      \strng{fullhashraw}{e641e9e8923b92bc37bb503e255b3d98}
+      \strng{bibnamehash}{e641e9e8923b92bc37bb503e255b3d98}
+      \strng{authorbibnamehash}{e641e9e8923b92bc37bb503e255b3d98}
+      \strng{authornamehash}{e641e9e8923b92bc37bb503e255b3d98}
+      \strng{authorfullhash}{e641e9e8923b92bc37bb503e255b3d98}
+      \strng{authorfullhashraw}{e641e9e8923b92bc37bb503e255b3d98}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Financial and Quantitative Analysis}
+      \field{number}{5}
+      \field{title}{The Dynamics of Sovereign Credit Risk}
+      \field{volume}{50}
+      \field{year}{2015}
+      \field{pages}{963\bibrangedash 985}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1017/S002210901500040X
+      \endverb
+    \endentry
+    \entry{krishnamurthy:nagel:vissingjorgensen:2018}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=04f860aabbcc66922143c48686ffbd89}{%
+           family={Krishnamurthy},
+           familyi={K\bibinitperiod},
+           given={Arvind},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3e3b96d363a3296b8845dc3004816b5a}{%
+           family={Nagel},
+           familyi={N\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3df3967607bfc8dd780da05b8ff2c734}{%
+           family={Vissing-Jorgensen},
+           familyi={V\bibinithyphendelim J\bibinitperiod},
+           given={Annette},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3460ac36352261d90f581d3dd2f824c8}
+      \strng{fullhash}{d4d949a5ba77216a6f0a4b46468efff5}
+      \strng{fullhashraw}{d4d949a5ba77216a6f0a4b46468efff5}
+      \strng{bibnamehash}{d4d949a5ba77216a6f0a4b46468efff5}
+      \strng{authorbibnamehash}{d4d949a5ba77216a6f0a4b46468efff5}
+      \strng{authornamehash}{3460ac36352261d90f581d3dd2f824c8}
+      \strng{authorfullhash}{d4d949a5ba77216a6f0a4b46468efff5}
+      \strng{authorfullhashraw}{d4d949a5ba77216a6f0a4b46468efff5}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Review of Finance}
+      \field{number}{1}
+      \field{title}{ECB Policies Involving Government Bond Purchases: Impact and Channels}
+      \field{volume}{22}
+      \field{year}{2018}
+      \field{pages}{1\bibrangedash 44}
+      \range{pages}{44}
+      \verb{doi}
+      \verb 10.1093/rof/rfx053
+      \endverb
+    \endentry
+    \entry{longstaff:pan:pedersen:singleton:2011}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=e71b38b1dda4825d90c876ccee823376}{%
+           family={Longstaff},
+           familyi={L\bibinitperiod},
+           given={Francis\bibnamedelima A.},
+           giveni={F\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2e5307efc6d7cb25cfbb8a92b5ac58a6}{%
+           family={Pan},
+           familyi={P\bibinitperiod},
+           given={Jun},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ccc750eba6fe79019166a6084a8d6acf}{%
+           family={Pedersen},
+           familyi={P\bibinitperiod},
+           given={Lasse\bibnamedelima H.},
+           giveni={L\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5bd41af694b4ec070a5c14d9d08b42de}{%
+           family={Singleton},
+           familyi={S\bibinitperiod},
+           given={Kenneth\bibnamedelima J.},
+           giveni={K\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{916b1383771c287f8d339b21ff716959}
+      \strng{fullhash}{2cfa7a117e7b8d042f7063ce21c8d3c6}
+      \strng{fullhashraw}{2cfa7a117e7b8d042f7063ce21c8d3c6}
+      \strng{bibnamehash}{2cfa7a117e7b8d042f7063ce21c8d3c6}
+      \strng{authorbibnamehash}{2cfa7a117e7b8d042f7063ce21c8d3c6}
+      \strng{authornamehash}{916b1383771c287f8d339b21ff716959}
+      \strng{authorfullhash}{2cfa7a117e7b8d042f7063ce21c8d3c6}
+      \strng{authorfullhashraw}{2cfa7a117e7b8d042f7063ce21c8d3c6}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{American Economic Journal: Macroeconomics}
+      \field{number}{2}
+      \field{title}{How Sovereign Is Sovereign Credit Risk?}
+      \field{volume}{3}
+      \field{year}{2011}
+      \field{pages}{75\bibrangedash 103}
+      \range{pages}{29}
+      \verb{doi}
+      \verb 10.1257/mac.3.2.75
+      \endverb
+    \endentry
+    \entry{mckinney:2010}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=27ca77940a5e8c07c5d89d0f3fb11d75}{%
+           family={McKinney},
+           familyi={M\bibinitperiod},
+           given={Wes},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{fullhash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{fullhashraw}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{bibnamehash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{authorbibnamehash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{authornamehash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{authorfullhash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{authorfullhashraw}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 9th Python in Science Conference}
+      \field{title}{Data Structures for Statistical Computing in Python}
+      \field{year}{2010}
+      \field{pages}{56\bibrangedash 61}
+      \range{pages}{6}
+    \endentry
+    \entry{moench:soofi:siavash:2022}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=6073212e4bde0743ef1e6058ae1b8bc6}{%
+           family={Moench},
+           familyi={M\bibinitperiod},
+           given={Emanuel},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6b893e2cc9a3327f2657cf28d1736475}{%
+           family={Soofi-Siavash},
+           familyi={S\bibinithyphendelim S\bibinitperiod},
+           given={Soroosh},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{84aba2385f29de2ea14426f3d14deb9a}
+      \strng{fullhash}{84aba2385f29de2ea14426f3d14deb9a}
+      \strng{fullhashraw}{84aba2385f29de2ea14426f3d14deb9a}
+      \strng{bibnamehash}{84aba2385f29de2ea14426f3d14deb9a}
+      \strng{authorbibnamehash}{84aba2385f29de2ea14426f3d14deb9a}
+      \strng{authornamehash}{84aba2385f29de2ea14426f3d14deb9a}
+      \strng{authorfullhash}{84aba2385f29de2ea14426f3d14deb9a}
+      \strng{authorfullhashraw}{84aba2385f29de2ea14426f3d14deb9a}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Financial Economics}
+      \field{number}{3}
+      \field{title}{What Moves Treasury Yields?}
+      \field{volume}{146}
+      \field{year}{2022}
+      \field{pages}{1016\bibrangedash 1043}
+      \range{pages}{28}
+      \verb{doi}
+      \verb 10.1016/j.jfineco.2022.04.001
+      \endverb
+    \endentry
+    \entry{nelson:siegel:1987}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9733acb14bd6e601bdaa41f7950ea01f}{%
+           family={Nelson},
+           familyi={N\bibinitperiod},
+           given={Charles\bibnamedelima R.},
+           giveni={C\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b37f99a9e0f4a830cec3bf99315aab7f}{%
+           family={Siegel},
+           familyi={S\bibinitperiod},
+           given={Andrew\bibnamedelima F.},
+           giveni={A\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4c1b98a859d9f34aaa2312f1fb4102dc}
+      \strng{fullhash}{4c1b98a859d9f34aaa2312f1fb4102dc}
+      \strng{fullhashraw}{4c1b98a859d9f34aaa2312f1fb4102dc}
+      \strng{bibnamehash}{4c1b98a859d9f34aaa2312f1fb4102dc}
+      \strng{authorbibnamehash}{4c1b98a859d9f34aaa2312f1fb4102dc}
+      \strng{authornamehash}{4c1b98a859d9f34aaa2312f1fb4102dc}
+      \strng{authorfullhash}{4c1b98a859d9f34aaa2312f1fb4102dc}
+      \strng{authorfullhashraw}{4c1b98a859d9f34aaa2312f1fb4102dc}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of Business}
+      \field{number}{4}
+      \field{title}{Parsimonious Modeling of Yield Curves}
+      \field{volume}{60}
+      \field{year}{1987}
+      \field{pages}{473\bibrangedash 489}
+      \range{pages}{17}
+      \verb{urlraw}
+      \verb https://www.jstor.org/stable/2352957
+      \endverb
+      \verb{url}
+      \verb https://www.jstor.org/stable/2352957
+      \endverb
+    \endentry
+    \entry{openai:chatgpt:2026}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0523b13262b12c215d8009938f5c14f1}{%
+           family={{OpenAI}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{fullhash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{fullhashraw}{0523b13262b12c215d8009938f5c14f1}
+      \strng{bibnamehash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{authorbibnamehash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{authornamehash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{authorfullhash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{authorfullhashraw}{0523b13262b12c215d8009938f5c14f1}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://chatgpt.com/}}
+      \field{note}{Large language model and AI assistant, accessed October 2026}
+      \field{title}{ChatGPT}
+      \field{year}{2026}
+    \endentry
+    \entry{pan:singleton:2008}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=2e5307efc6d7cb25cfbb8a92b5ac58a6}{%
+           family={Pan},
+           familyi={P\bibinitperiod},
+           given={Jun},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5bd41af694b4ec070a5c14d9d08b42de}{%
+           family={Singleton},
+           familyi={S\bibinitperiod},
+           given={Kenneth\bibnamedelima J.},
+           giveni={K\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{25c21782a2e516b74afa1c558023f406}
+      \strng{fullhash}{25c21782a2e516b74afa1c558023f406}
+      \strng{fullhashraw}{25c21782a2e516b74afa1c558023f406}
+      \strng{bibnamehash}{25c21782a2e516b74afa1c558023f406}
+      \strng{authorbibnamehash}{25c21782a2e516b74afa1c558023f406}
+      \strng{authornamehash}{25c21782a2e516b74afa1c558023f406}
+      \strng{authorfullhash}{25c21782a2e516b74afa1c558023f406}
+      \strng{authorfullhashraw}{25c21782a2e516b74afa1c558023f406}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Journal of Finance}
+      \field{number}{5}
+      \field{title}{Default and Recovery Implicit in the Term Structure of Sovereign CDS Spreads}
+      \field{volume}{63}
+      \field{year}{2008}
+      \field{pages}{2345\bibrangedash 2384}
+      \range{pages}{40}
+      \verb{doi}
+      \verb 10.1111/j.1540-6261.2008.01399.x
+      \endverb
+    \endentry
+    \entry{rebonato:2016}{inbook}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=97ac04c59cb2232ff66b5c201b536369}{%
+           family={Rebonato},
+           familyi={R\bibinitperiod},
+           given={Riccardo},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=fe1ab971d5c8e3b83f7b36b6511a6186}{%
+           family={Veronesi},
+           familyi={V\bibinitperiod},
+           given={Pietro},
+           giveni={P\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {John Wiley \& Sons}%
+      }
+      \strng{namehash}{97ac04c59cb2232ff66b5c201b536369}
+      \strng{fullhash}{97ac04c59cb2232ff66b5c201b536369}
+      \strng{fullhashraw}{97ac04c59cb2232ff66b5c201b536369}
+      \strng{bibnamehash}{97ac04c59cb2232ff66b5c201b536369}
+      \strng{authorbibnamehash}{97ac04c59cb2232ff66b5c201b536369}
+      \strng{authornamehash}{97ac04c59cb2232ff66b5c201b536369}
+      \strng{authorfullhash}{97ac04c59cb2232ff66b5c201b536369}
+      \strng{authorfullhashraw}{97ac04c59cb2232ff66b5c201b536369}
+      \strng{editorbibnamehash}{fe1ab971d5c8e3b83f7b36b6511a6186}
+      \strng{editornamehash}{fe1ab971d5c8e3b83f7b36b6511a6186}
+      \strng{editorfullhash}{fe1ab971d5c8e3b83f7b36b6511a6186}
+      \strng{editorfullhashraw}{fe1ab971d5c8e3b83f7b36b6511a6186}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Handbook of Fixed-Income Securities}
+      \field{title}{Structural Affine Models for Yield Curve Modeling}
+      \field{year}{2016}
+      \field{pages}{239\bibrangedash 264}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1002/9781118709207.ch12
+      \endverb
+    \endentry
+    \entry{sarno:thornton:valente:2007}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=3b297b635f73e7969c64fb25f0c739b4}{%
+           family={Sarno},
+           familyi={S\bibinitperiod},
+           given={Lucio},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=920fb8fa21b15f231db1af1fc0be631d}{%
+           family={Thornton},
+           familyi={T\bibinitperiod},
+           given={Daniel\bibnamedelima L.},
+           giveni={D\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c0d16ff43b8a1229d48a461b0fbfa67d}{%
+           family={Valente},
+           familyi={V\bibinitperiod},
+           given={Giorgio},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f0a5aa1ac7860aa2508dc97ebaf11e73}
+      \strng{fullhash}{9ea3662bf8e3c0163ff71cf5b7e28340}
+      \strng{fullhashraw}{9ea3662bf8e3c0163ff71cf5b7e28340}
+      \strng{bibnamehash}{9ea3662bf8e3c0163ff71cf5b7e28340}
+      \strng{authorbibnamehash}{9ea3662bf8e3c0163ff71cf5b7e28340}
+      \strng{authornamehash}{f0a5aa1ac7860aa2508dc97ebaf11e73}
+      \strng{authorfullhash}{9ea3662bf8e3c0163ff71cf5b7e28340}
+      \strng{authorfullhashraw}{9ea3662bf8e3c0163ff71cf5b7e28340}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Financial and Quantitative Analysis}
+      \field{number}{1}
+      \field{title}{The Empirical Failure of the Expectations Hypothesis of the Term Structure of Bond Yields}
+      \field{volume}{42}
+      \field{year}{2007}
+      \field{pages}{81\bibrangedash 100}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1017/S0022109000002192
+      \endverb
+    \endentry
+    \entry{seabold:perktold:2010}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=d1d252dd6b4a79206fc21966d6b35923}{%
+           family={Seabold},
+           familyi={S\bibinitperiod},
+           given={Skipper},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=85242652d69220e83cf71ceb8d90a8cb}{%
+           family={Perktold},
+           familyi={P\bibinitperiod},
+           given={Josef},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{19d153e6550396b93fff809b2f89d7e6}
+      \strng{fullhash}{19d153e6550396b93fff809b2f89d7e6}
+      \strng{fullhashraw}{19d153e6550396b93fff809b2f89d7e6}
+      \strng{bibnamehash}{19d153e6550396b93fff809b2f89d7e6}
+      \strng{authorbibnamehash}{19d153e6550396b93fff809b2f89d7e6}
+      \strng{authornamehash}{19d153e6550396b93fff809b2f89d7e6}
+      \strng{authorfullhash}{19d153e6550396b93fff809b2f89d7e6}
+      \strng{authorfullhashraw}{19d153e6550396b93fff809b2f89d7e6}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 9th Python in Science Conference}
+      \field{title}{statsmodels: Econometric and Statistical Modeling with Python}
+      \field{year}{2010}
+    \endentry
+    \entry{svensson:1994}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c7ed2f6dc52325974f771adfbb5d4e57}{%
+           family={Svensson},
+           familyi={S\bibinitperiod},
+           given={Lars\bibnamedelimb E.\bibnamedelimi O.},
+           giveni={L\bibinitperiod\bibinitdelim E\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {National Bureau of Economic Research}%
+      }
+      \strng{namehash}{c7ed2f6dc52325974f771adfbb5d4e57}
+      \strng{fullhash}{c7ed2f6dc52325974f771adfbb5d4e57}
+      \strng{fullhashraw}{c7ed2f6dc52325974f771adfbb5d4e57}
+      \strng{bibnamehash}{c7ed2f6dc52325974f771adfbb5d4e57}
+      \strng{authorbibnamehash}{c7ed2f6dc52325974f771adfbb5d4e57}
+      \strng{authornamehash}{c7ed2f6dc52325974f771adfbb5d4e57}
+      \strng{authorfullhash}{c7ed2f6dc52325974f771adfbb5d4e57}
+      \strng{authorfullhashraw}{c7ed2f6dc52325974f771adfbb5d4e57}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{9}
+      \field{number}{4871}
+      \field{title}{Estimating and Interpreting Forward Interest Rates: Sweden 1992--1994}
+      \field{type}{NBER Working Paper}
+      \field{year}{1994}
+      \verb{doi}
+      \verb 10.3386/w4871
+      \endverb
+    \endentry
+    \entry{vayanos:vila:2021}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f0329bb72c0fab7abfc4229fb15da61e}{%
+           family={Vayanos},
+           familyi={V\bibinitperiod},
+           given={Dimitri},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cfdca3887c8bb8a17d887137aff3cbea}{%
+           family={Vila},
+           familyi={V\bibinitperiod},
+           given={Jean-Luc},
+           giveni={J\bibinithyphendelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f3efa29963f6d5e8948df9ec557dd2ec}
+      \strng{fullhash}{f3efa29963f6d5e8948df9ec557dd2ec}
+      \strng{fullhashraw}{f3efa29963f6d5e8948df9ec557dd2ec}
+      \strng{bibnamehash}{f3efa29963f6d5e8948df9ec557dd2ec}
+      \strng{authorbibnamehash}{f3efa29963f6d5e8948df9ec557dd2ec}
+      \strng{authornamehash}{f3efa29963f6d5e8948df9ec557dd2ec}
+      \strng{authorfullhash}{f3efa29963f6d5e8948df9ec557dd2ec}
+      \strng{authorfullhashraw}{f3efa29963f6d5e8948df9ec557dd2ec}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Econometrica}
+      \field{number}{1}
+      \field{title}{A Preferred-Habitat Model of the Term Structure of Interest Rates}
+      \field{volume}{89}
+      \field{year}{2021}
+      \field{pages}{77\bibrangedash 112}
+      \range{pages}{36}
+      \verb{doi}
+      \verb 10.3982/ECTA17440
+      \endverb
+    \endentry
+    \entry{virtanen:etal:2020}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=18703a2bb6a62484483c193a212da2f8}{%
+           family={Virtanen},
+           familyi={V\bibinitperiod},
+           given={Pauli},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=646fbfe08374cc41c2f9bd971d8c4725}{%
+           family={Gommers},
+           familyi={G\bibinitperiod},
+           given={Ralf},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d500f4849030f34359cdb3e1513acf83}{%
+           family={Oliphant},
+           familyi={O\bibinitperiod},
+           given={Travis\bibnamedelima E.},
+           giveni={T\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f252038edd7f112d75da3bf0c1edecbc}
+      \strng{fullhash}{2614ea043823efadef6a201c96446be0}
+      \strng{fullhashraw}{2614ea043823efadef6a201c96446be0}
+      \strng{bibnamehash}{2614ea043823efadef6a201c96446be0}
+      \strng{authorbibnamehash}{2614ea043823efadef6a201c96446be0}
+      \strng{authornamehash}{f252038edd7f112d75da3bf0c1edecbc}
+      \strng{authorfullhash}{2614ea043823efadef6a201c96446be0}
+      \strng{authorfullhashraw}{2614ea043823efadef6a201c96446be0}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Methods}
+      \field{title}{{SciPy} 1.0: Fundamental Algorithms for Scientific Computing in Python}
+      \field{volume}{17}
+      \field{year}{2020}
+      \field{pages}{261\bibrangedash 272}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1038/s41592-019-0686-2
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
 
-\bibitem[\protect\citeauthoryear{Bekaert and Hodrick}{Bekaert and
-  Hodrick}{2001}]{bekaert:hodrick:2001}
-Bekaert, G. and R.~J. Hodrick (2001).
-\newblock Expectations hypotheses tests.
-\newblock {\em The Journal of Finance\/}~{\em 56\/}(4), 1357--1394.
-
-\bibitem[\protect\citeauthoryear{Bekaert, Hodrick, and Marshall}{Bekaert
-  et~al.}{1997}]{bekaert:hodrick:marshall:1997}
-Bekaert, G., R.~J. Hodrick, and D.~A. Marshall (1997).
-\newblock On biases in tests of the expectations hypothesis of the term
-  structure of interest rates.
-\newblock {\em Journal of Financial Economics\/}~{\em 44\/}(3), 309--348.
-
-\bibitem[\protect\citeauthoryear{{Bloomberg Finance L.P.}}{{Bloomberg Finance
-  L.P.}}{2026}]{bloomberg:data}
-{Bloomberg Finance L.P.} (2026).
-\newblock Bloomberg terminal.
-\newblock Bloomberg Professional Services.
-\newblock Financial market data retrieved from Bloomberg Terminal, accessed in
-  2026.
-
-\bibitem[\protect\citeauthoryear{Buraschi and Whelan}{Buraschi and
-  Whelan}{2016}]{buraschi:whelan:2016}
-Buraschi, A. and P.~Whelan (2016).
-\newblock Bond markets and unconventional monetary policy.
-\newblock In P.~Veronesi (Ed.), {\em Handbook of Fixed-Income Securities}. John
-  Wiley \& Sons.
-
-\bibitem[\protect\citeauthoryear{Campbell and Shiller}{Campbell and
-  Shiller}{1991}]{campbell:shiller:1991}
-Campbell, J.~Y. and R.~J. Shiller (1991).
-\newblock Yield spreads and interest rate movements: A bird's eye view.
-\newblock {\em The Review of Economic Studies\/}~{\em 58\/}(3), 495--514.
-
-\bibitem[\protect\citeauthoryear{Christensen, Diebold, and
-  Rudebusch}{Christensen et~al.}{2011}]{christensen:diebold:rudebusch:2011}
-Christensen, J. H.~E., F.~X. Diebold, and G.~D. Rudebusch (2011).
-\newblock The affine arbitrage-free class of nelson--siegel term structure
-  models.
-\newblock {\em Journal of Econometrics\/}~{\em 164\/}(1), 4--20.
-
-\bibitem[\protect\citeauthoryear{Christensen, Lopez, and Rudebusch}{Christensen
-  et~al.}{2016}]{christensen:lopez:rudebusch:2016}
-Christensen, J. H.~E., J.~A. Lopez, and G.~D. Rudebusch (2016).
-\newblock Pricing deflation risk with us treasury yields.
-\newblock {\em Review of Finance\/}~{\em 20\/}(3), 1107--1152.
-
-\bibitem[\protect\citeauthoryear{Cochrane}{Cochrane}{2005}]{cochrane:2005}
-Cochrane, J.~H. (2005).
-\newblock {\em Asset Pricing\/} (Revised Edition ed.).
-\newblock Princeton University Press.
-
-\bibitem[\protect\citeauthoryear{Costain, Nu{\~n}o, and Thomas}{Costain
-  et~al.}{2025}]{costain:nuno:thomas:2025}
-Costain, J., G.~Nu{\~n}o, and C.~Thomas (2025).
-\newblock The term structure of interest rates in a heterogeneous monetary
-  union.
-\newblock {\em The Journal of Finance\/}~{\em 80\/}(4), 2389--2434.
-
-\bibitem[\protect\citeauthoryear{Dai and Singleton}{Dai and
-  Singleton}{2000}]{dai:singleton:2000}
-Dai, Q. and K.~J. Singleton (2000).
-\newblock Specification analysis of affine term structure models.
-\newblock {\em The Journal of Finance\/}~{\em 55\/}(5), 1943--1978.
-
-\bibitem[\protect\citeauthoryear{Diebold and Li}{Diebold and
-  Li}{2006}]{diebold:li:2006}
-Diebold, F.~X. and C.~Li (2006).
-\newblock Forecasting the term structure of government bond yields.
-\newblock {\em Journal of Econometrics\/}~{\em 130\/}(2), 337--364.
-
-\bibitem[\protect\citeauthoryear{Diebold and Rudebusch}{Diebold and
-  Rudebusch}{2013}]{diebold:rudebusch:2013}
-Diebold, F.~X. and G.~D. Rudebusch (2013).
-\newblock {\em Yield Curve Modeling and Forecasting: The Dynamic Nelson-Siegel
-  Approach}.
-\newblock The Econometric and Tinbergen Institutes Lectures. Princeton
-  University Press.
-
-\bibitem[\protect\citeauthoryear{Diebold, Rudebusch, and Aruoba}{Diebold
-  et~al.}{2006}]{diebold:rudebusch:aruoba:2006}
-Diebold, F.~X., G.~D. Rudebusch, and S.~B. Aruoba (2006).
-\newblock The macroeconomy and the yield curve: A dynamic latent factor
-  approach.
-\newblock {\em Journal of Econometrics\/}~{\em 131\/}(1--2), 309--338.
-
-\bibitem[\protect\citeauthoryear{Duffee}{Duffee}{2002}]{duffee:2002}
-Duffee, G.~R. (2002).
-\newblock Term premia and interest rate forecasts in affine models.
-\newblock {\em The Journal of Finance\/}~{\em 57\/}(1), 405--443.
-
-\bibitem[\protect\citeauthoryear{Duffee}{Duffee}{2011}]{duffee:2011}
-Duffee, G.~R. (2011).
-\newblock Information in (and not in) the term structure.
-\newblock {\em The Review of Financial Studies\/}~{\em 24\/}(9), 2895--2934.
-
-\bibitem[\protect\citeauthoryear{Duffie and Kan}{Duffie and
-  Kan}{1996}]{duffie:kan:1996}
-Duffie, D. and R.~Kan (1996).
-\newblock A yield-factor model of interest rates.
-\newblock {\em Mathematical Finance\/}~{\em 6\/}(4), 379--406.
-
-\bibitem[\protect\citeauthoryear{Froot}{Froot}{1989}]{froot:1989}
-Froot, K.~A. (1989).
-\newblock New hope for the expectations hypothesis of the term structure of
-  interest rates.
-\newblock {\em The Journal of Finance\/}~{\em 44\/}(2), 283--305.
-
-\bibitem[\protect\citeauthoryear{Harris, Millman, van~der Walt, et~al.}{Harris
-  et~al.}{2020}]{harris:etal:2020}
-Harris, C.~R., K.~J. Millman, S.~J. van~der Walt, et~al. (2020).
-\newblock Array programming with {NumPy}.
-\newblock {\em Nature\/}~{\em 585}, 357--362.
-
-\bibitem[\protect\citeauthoryear{Hunter}{Hunter}{2007}]{hunter:2007}
-Hunter, J.~D. (2007).
-\newblock Matplotlib: A 2d graphics environment.
-\newblock {\em Computing in Science \& Engineering\/}~{\em 9\/}(3), 90--95.
-
-\bibitem[\protect\citeauthoryear{Jeanneret}{Jeanneret}{2015}]{jeanneret:2015}
-Jeanneret, A. (2015).
-\newblock The dynamics of sovereign credit risk.
-\newblock {\em Journal of Financial and Quantitative Analysis\/}~{\em 50\/}(5),
-  963--985.
-
-\bibitem[\protect\citeauthoryear{Krishnamurthy, Nagel, and
-  Vissing-Jorgensen}{Krishnamurthy
-  et~al.}{2018}]{krishnamurthy:nagel:vissingjorgensen:2018}
-Krishnamurthy, A., S.~Nagel, and A.~Vissing-Jorgensen (2018).
-\newblock Ecb policies involving government bond purchases: Impact and
-  channels.
-\newblock {\em Review of Finance\/}~{\em 22\/}(1), 1--44.
-
-\bibitem[\protect\citeauthoryear{Longstaff, Pan, Pedersen, and
-  Singleton}{Longstaff et~al.}{2011}]{longstaff:pan:pedersen:singleton:2011}
-Longstaff, F.~A., J.~Pan, L.~H. Pedersen, and K.~J. Singleton (2011).
-\newblock How sovereign is sovereign credit risk?
-\newblock {\em American Economic Journal: Macroeconomics\/}~{\em 3\/}(2),
-  75--103.
-
-\bibitem[\protect\citeauthoryear{McKinney}{McKinney}{2010}]{mckinney:2010}
-McKinney, W. (2010).
-\newblock Data structures for statistical computing in python.
-\newblock In {\em Proceedings of the 9th Python in Science Conference}, pp.\
-  56--61.
-
-\bibitem[\protect\citeauthoryear{Moench and Soofi-Siavash}{Moench and
-  Soofi-Siavash}{2022}]{moench:soofi:siavash:2022}
-Moench, E. and S.~Soofi-Siavash (2022).
-\newblock What moves treasury yields?
-\newblock {\em Journal of Financial Economics\/}~{\em 146\/}(3), 1016--1043.
-
-\bibitem[\protect\citeauthoryear{Nelson and Siegel}{Nelson and
-  Siegel}{1987}]{nelson:siegel:1987}
-Nelson, C.~R. and A.~F. Siegel (1987).
-\newblock Parsimonious modeling of yield curves.
-\newblock {\em The Journal of Business\/}~{\em 60\/}(4), 473--489.
-
-\bibitem[\protect\citeauthoryear{{OpenAI}}{{OpenAI}}{2026}]{openai:chatgpt:2026}
-{OpenAI} (2026).
-\newblock Chatgpt.
-\newblock \url{https://chatgpt.com/}.
-\newblock Large language model and AI assistant, accessed October 2026.
-
-\bibitem[\protect\citeauthoryear{Pan and Singleton}{Pan and
-  Singleton}{2008}]{pan:singleton:2008}
-Pan, J. and K.~J. Singleton (2008).
-\newblock Default and recovery implicit in the term structure of sovereign cds
-  spreads.
-\newblock {\em The Journal of Finance\/}~{\em 63\/}(5), 2345--2384.
-
-\bibitem[\protect\citeauthoryear{Rebonato}{Rebonato}{2016}]{rebonato:2016}
-Rebonato, R. (2016).
-\newblock Structural affine models for yield curve modeling.
-\newblock In P.~Veronesi (Ed.), {\em Handbook of Fixed-Income Securities}, pp.\
-   239--264. John Wiley \& Sons.
-
-\bibitem[\protect\citeauthoryear{Sarno, Thornton, and Valente}{Sarno
-  et~al.}{2007}]{sarno:thornton:valente:2007}
-Sarno, L., D.~L. Thornton, and G.~Valente (2007).
-\newblock The empirical failure of the expectations hypothesis of the term
-  structure of bond yields.
-\newblock {\em Journal of Financial and Quantitative Analysis\/}~{\em 42\/}(1),
-  81--100.
-
-\bibitem[\protect\citeauthoryear{Seabold and Perktold}{Seabold and
-  Perktold}{2010}]{seabold:perktold:2010}
-Seabold, S. and J.~Perktold (2010).
-\newblock statsmodels: Econometric and statistical modeling with python.
-\newblock In {\em Proceedings of the 9th Python in Science Conference}.
-
-\bibitem[\protect\citeauthoryear{Svensson}{Svensson}{1994}]{svensson:1994}
-Svensson, L. E.~O. (1994, September).
-\newblock Estimating and interpreting forward interest rates: Sweden
-  1992--1994.
-\newblock NBER Working Paper 4871, National Bureau of Economic Research.
-
-\bibitem[\protect\citeauthoryear{Vayanos and Vila}{Vayanos and
-  Vila}{2021}]{vayanos:vila:2021}
-Vayanos, D. and J.-L. Vila (2021).
-\newblock A preferred-habitat model of the term structure of interest rates.
-\newblock {\em Econometrica\/}~{\em 89\/}(1), 77--112.
-
-\bibitem[\protect\citeauthoryear{Virtanen, Gommers, Oliphant, et~al.}{Virtanen
-  et~al.}{2020}]{virtanen:etal:2020}
-Virtanen, P., R.~Gommers, T.~E. Oliphant, et~al. (2020).
-\newblock {SciPy} 1.0: Fundamental algorithms for scientific computing in
-  python.
-\newblock {\em Nature Methods\/}~{\em 17}, 261--272.
-
-\end{thebibliography}

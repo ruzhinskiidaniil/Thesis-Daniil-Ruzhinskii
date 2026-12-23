@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.4.18)  28 NOV 2026 13:19
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.4.18)  20 DEC 2026 11:52
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -140,44 +140,352 @@ File: color.cfg 2016/01/02 v1.6 sample color configuration
 Package color Info: Driver file: pdftex.def on input line 149.
 
 (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/biblatex.sty
+Package: biblatex 2024/03/21 v3.20 programmable bibliographies (PK/MW)
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/02/11 v2.5l e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count283
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+))
+(/usr/local/texlive/2025/texmf-dist/tex/latex/logreq/logreq.sty
+Package: logreq 2010/08/04 v1.0 xml request logger
+\lrq@indent=\count284
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/logreq/logreq.def
+File: logreq.def 2010/08/04 v1.0 logreq spec v1.0
+))
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+\c@tabx@nest=\count285
+\c@listtotal=\count286
+\c@listcount=\count287
+\c@liststart=\count288
+\c@liststop=\count289
+\c@citecount=\count290
+\c@citetotal=\count291
+\c@multicitecount=\count292
+\c@multicitetotal=\count293
+\c@instcount=\count294
+\c@maxnames=\count295
+\c@minnames=\count296
+\c@maxitems=\count297
+\c@minitems=\count298
+\c@citecounter=\count299
+\c@maxcitecounter=\count300
+\c@savedcitecounter=\count301
+\c@uniquelist=\count302
+\c@uniquename=\count303
+\c@refsection=\count304
+\c@refsegment=\count305
+\c@maxextratitle=\count306
+\c@maxextratitleyear=\count307
+\c@maxextraname=\count308
+\c@maxextradate=\count309
+\c@maxextraalpha=\count310
+\c@abbrvpenalty=\count311
+\c@highnamepenalty=\count312
+\c@lownamepenalty=\count313
+\c@maxparens=\count314
+\c@parenlevel=\count315
+\blx@tempcnta=\count316
+\blx@tempcntb=\count317
+\blx@tempcntc=\count318
+\c@blx@maxsection=\count319
+\blx@maxsegment@0=\count320
+\blx@notetype=\count321
+\blx@parenlevel@text=\count322
+\blx@parenlevel@foot=\count323
+\blx@sectionciteorder@0=\count324
+\blx@sectionciteorderinternal@0=\count325
+\blx@entrysetcounter=\count326
+\blx@biblioinstance=\count327
+\labelnumberwidth=\skip54
+\labelalphawidth=\skip55
+\biblabelsep=\skip56
+\bibitemsep=\skip57
+\bibnamesep=\skip58
+\bibinitsep=\skip59
+\bibparsep=\skip60
+\bibhang=\skip61
+\blx@bcfin=\read2
+\blx@bcfout=\write3
+\blx@langwohyphens=\language90
+\c@mincomprange=\count328
+\c@maxcomprange=\count329
+\c@mincompwidth=\count330
+Package biblatex Info: Trying to load biblatex default data model...
+Package biblatex Info: ... file 'blx-dm.def' found.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/blx-dm.def
+File: blx-dm.def 2024/03/21 v3.20 biblatex datamodel (PK/MW)
+)
+Package biblatex Info: Trying to load biblatex style data model...
+Package biblatex Info: ... file 'apa.dbx' found.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex-apa/apa.dbx
+File: apa.dbx 2023/03/20 v9.17 APA biblatex style data model
+)
+Package biblatex Info: Trying to load biblatex custom data model...
+Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
+\c@afterword=\count331
+\c@savedafterword=\count332
+\c@annotator=\count333
+\c@savedannotator=\count334
+\c@author=\count335
+\c@savedauthor=\count336
+\c@bookauthor=\count337
+\c@savedbookauthor=\count338
+\c@commentator=\count339
+\c@savedcommentator=\count340
+\c@editor=\count341
+\c@savededitor=\count342
+\c@editora=\count343
+\c@savededitora=\count344
+\c@editorb=\count345
+\c@savededitorb=\count346
+\c@editorc=\count347
+\c@savededitorc=\count348
+\c@foreword=\count349
+\c@savedforeword=\count350
+\c@holder=\count351
+\c@savedholder=\count352
+\c@introduction=\count353
+\c@savedintroduction=\count354
+\c@namea=\count355
+\c@savednamea=\count356
+\c@nameb=\count357
+\c@savednameb=\count358
+\c@namec=\count359
+\c@savednamec=\count360
+\c@translator=\count361
+\c@savedtranslator=\count362
+\c@shortauthor=\count363
+\c@savedshortauthor=\count364
+\c@shorteditor=\count365
+\c@savedshorteditor=\count366
+\c@narrator=\count367
+\c@savednarrator=\count368
+\c@execproducer=\count369
+\c@savedexecproducer=\count370
+\c@execdirector=\count371
+\c@savedexecdirector=\count372
+\c@with=\count373
+\c@savedwith=\count374
+\c@labelname=\count375
+\c@savedlabelname=\count376
+\c@institution=\count377
+\c@savedinstitution=\count378
+\c@lista=\count379
+\c@savedlista=\count380
+\c@listb=\count381
+\c@savedlistb=\count382
+\c@listc=\count383
+\c@savedlistc=\count384
+\c@listd=\count385
+\c@savedlistd=\count386
+\c@liste=\count387
+\c@savedliste=\count388
+\c@listf=\count389
+\c@savedlistf=\count390
+\c@location=\count391
+\c@savedlocation=\count392
+\c@organization=\count393
+\c@savedorganization=\count394
+\c@origlocation=\count395
+\c@savedoriglocation=\count396
+\c@origpublisher=\count397
+\c@savedorigpublisher=\count398
+\c@publisher=\count399
+\c@savedpublisher=\count400
+\c@language=\count401
+\c@savedlanguage=\count402
+\c@origlanguage=\count403
+\c@savedoriglanguage=\count404
+\c@citation=\count405
+\c@savedcitation=\count406
+\c@pageref=\count407
+\c@savedpageref=\count408
+\shorthandwidth=\skip62
+\shortjournalwidth=\skip63
+\shortserieswidth=\skip64
+\shorttitlewidth=\skip65
+\shortauthorwidth=\skip66
+\shorteditorwidth=\skip67
+\locallabelnumberwidth=\skip68
+\locallabelalphawidth=\skip69
+\localshorthandwidth=\skip70
+\localshortjournalwidth=\skip71
+\localshortserieswidth=\skip72
+\localshorttitlewidth=\skip73
+\localshortauthorwidth=\skip74
+\localshorteditorwidth=\skip75
+Package biblatex Info: Trying to load compatibility code...
+Package biblatex Info: ... file 'blx-compat.def' found.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/blx-compat.def
+File: blx-compat.def 2024/03/21 v3.20 biblatex compatibility (PK/MW)
+)
+Package biblatex Info: Trying to load generic definitions...
+Package biblatex Info: ... file 'biblatex.def' found.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/biblatex.def
+File: biblatex.def 2024/03/21 v3.20 biblatex compatibility (PK/MW)
+\c@textcitecount=\count409
+\c@textcitetotal=\count410
+\c@textcitemaxnames=\count411
+\c@biburlbigbreakpenalty=\count412
+\c@biburlbreakpenalty=\count413
+\c@biburlnumpenalty=\count414
+\c@biburlucpenalty=\count415
+\c@biburllcpenalty=\count416
+\biburlbigskip=\muskip19
+\biburlnumskip=\muskip20
+\biburlucskip=\muskip21
+\biburllcskip=\muskip22
+\c@smartand=\count417
+)
+Package biblatex Info: Trying to load natbib compatibility...
+Package biblatex Info: ... file 'blx-natbib.def' found.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/blx-natbib.def
+File: blx-natbib.def 2024/03/21 v3.20 biblatex compatibility (PK/MW)
+Package biblatex Info: Delimiter 'nameyeardelim' in context '' already defined,
+ overwriting.
+)
+Package biblatex Info: Trying to load bibliography style 'apa'...
+Package biblatex Info: ... file 'apa.bbx' found.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex-apa/apa.bbx
+File: apa.bbx 2023/03/20 v9.17 APA biblatex references style
+Package biblatex Info: Trying to load bibliography style 'standard'...
+Package biblatex Info: ... file 'standard.bbx' found.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/bbx/standard.bbx
+File: standard.bbx 2024/03/21 v3.20 biblatex bibliography style (PK/MW)
+\c@bbx:relatedcount=\count418
+\c@bbx:relatedtotal=\count419
+)
+Package biblatex Info: Delimiter 'nameyeardelim' in context 'bib' already defin
+ed, overwriting.
+Package biblatex Info: Delimiter 'nameyeardelim' in context 'biblist' already d
+efined, overwriting.
+Package biblatex Info: Delimiter 'nonameyeardelim' in context 'bib' already def
+ined, overwriting.
+Package biblatex Info: Delimiter 'nonameyeardelim' in context 'biblist' already
+ defined, overwriting.
+)
+Package biblatex Info: Trying to load citation style 'apa'...
+Package biblatex Info: ... file 'apa.cbx' found.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex-apa/apa.cbx
+File: apa.cbx 2023/03/20 v9.17 APA biblatex citation style
+Package biblatex Info: Delimiter 'nameyeardelim' in context '' already defined,
+ overwriting.
+Package biblatex Info: Delimiter 'andothersdelim' in context '' already defined
+, overwriting.
+Package biblatex Info: Redefining '\fullcite'.
+Package biblatex Info: Redefining '\citeauthor'.
+Package biblatex Info: Redefining '\citeyear'.
+Package biblatex Info: Redefining '\cite'.
+Package biblatex Info: Redefining '\cites'.
+Package biblatex Info: Redefining '\parencite'.
+Package biblatex Info: Redefining '\parencites'.
+Package biblatex Info: Redefining '\footcite'.
+Package biblatex Info: Redefining '\footcites'.
+Package biblatex Info: Redefining '\footcitetext'.
+Package biblatex Info: Redefining '\footcitetexts'.
+Package biblatex Info: Redefining '\smartcite'.
+Package biblatex Info: Redefining '\smartcites'.
+Package biblatex Info: Redefining '\textcite'.
+Package biblatex Info: Redefining '\textcites'.
+)
+Package biblatex Info: Trying to load configuration file...
+Package biblatex Info: ... file 'biblatex.cfg' found.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/biblatex.cfg
+File: biblatex.cfg 
+)
+Package biblatex Info: Input encoding 'utf8' detected.
+Package biblatex Info: Document encoding is UTF8 ....
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2025-01-18 L3 programming layer (loader) 
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count420
+\l__pdf_internal_box=\box54
+))
+Package biblatex Info: ... and expl3
+(biblatex)             2025-01-18 L3 programming layer (loader) 
+(biblatex)             is new enough (at least 2020/04/06),
+(biblatex)             setting 'casechanger=expl3'.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/blx-case-expl3.sty
+(/usr/local/texlive/2025/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+Package: xparse 2024-08-16 L3 Experimental document command parser
+)
+Package: blx-case-expl3 2024/03/21 v3.20 expl3 case changing code for biblatex
+))
+(/usr/local/texlive/2025/texmf-dist/tex/latex/comment/comment.sty
+\CommentStream=\write4
+
+Excluding comment 'comment')
 (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/array.sty
 Package: array 2024/10/17 v2.6g Tabular extension package (FMi)
 \col@sep=\dimen153
-\ar@mcellbox=\box54
+\ar@mcellbox=\box55
 \extrarowheight=\dimen154
 \NC@list=\toks23
-\extratabsurround=\skip54
-\backup@length=\skip55
-\ar@cellbox=\box55
+\extratabsurround=\skip76
+\backup@length=\skip77
+\ar@cellbox=\box56
 )
-(/usr/local/texlive/2025/texmf-dist/tex/latex/natbib/natbib.sty
-Package: natbib 2010/09/13 8.31b (PWD, AO)
-\bibhang=\skip56
-\bibsep=\skip57
-LaTeX Info: Redefining \cite on input line 694.
-\c@NAT@ctr=\count283
-)
-(/usr/local/texlive/2025/texmf-dist/tex/latex/comment/comment.sty
-\CommentStream=\write3
-
-Excluding comment 'comment')
 (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/longtable.sty
 Package: longtable 2024-10-27 v4.22 Multi-page Table package (DPC)
-\LTleft=\skip58
-\LTright=\skip59
-\LTpre=\skip60
-\LTpost=\skip61
-\LTchunksize=\count284
+\LTleft=\skip78
+\LTright=\skip79
+\LTpre=\skip80
+\LTpost=\skip81
+\LTchunksize=\count421
 \LTcapwidth=\dimen155
-\LT@head=\box56
-\LT@firsthead=\box57
-\LT@foot=\box58
-\LT@lastfoot=\box59
-\LT@gbox=\box60
-\LT@cols=\count285
-\LT@rows=\count286
-\c@LT@tables=\count287
-\c@LT@chunks=\count288
+\LT@head=\box57
+\LT@firsthead=\box58
+\LT@foot=\box59
+\LT@lastfoot=\box60
+\LT@gbox=\box61
+\LT@cols=\count422
+\LT@rows=\count423
+\c@LT@tables=\count424
+\c@LT@chunks=\count425
 \LT@p@ftn=\toks24
 )
 (/usr/local/texlive/2025/texmf-dist/tex/latex/booktabs/booktabs.sty
@@ -192,12 +500,12 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \cmidrulesep=\dimen163
 \cmidrulekern=\dimen164
 \defaultaddspace=\dimen165
-\@cmidla=\count289
-\@cmidlb=\count290
+\@cmidla=\count426
+\@cmidlb=\count427
 \@aboverulesep=\dimen166
 \@belowrulesep=\dimen167
-\@thisruleclass=\count291
-\@lastruleclass=\count292
+\@thisruleclass=\count428
+\@lastruleclass=\count429
 \@thisrulewidth=\dimen168
 )
 (/usr/local/texlive/2025/texmf-dist/tex/latex/pdflscape/pdflscape.sty
@@ -207,24 +515,17 @@ Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
 y
 Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PD
 F (HO)
- (/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty
-Package: iftex 2024/12/12 v1.0g TeX engine tests
-)
-(/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/lscape.sty
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/lscape.sty
 Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
 )
 Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
 ))
 (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/rotating.sty
 Package: rotating 2016/08/11 v2.16d rotated objects in LaTeX
-
-(/usr/local/texlive/2025/texmf-dist/tex/latex/base/ifthen.sty
-Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
-)
-\c@r@tfl@t=\count293
-\rotFPtop=\skip62
-\rotFPbot=\skip63
-\rot@float@box=\box61
+\c@r@tfl@t=\count430
+\rotFPtop=\skip82
+\rotFPbot=\skip83
+\rot@float@box=\box62
 \rot@mess@toks=\toks25
 )
 (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/tabularx.sty
@@ -234,14 +535,12 @@ Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
 \TX@old@col=\dimen171
 \TX@target=\dimen172
 \TX@delta=\dimen173
-\TX@cols=\count294
+\TX@cols=\count431
 \TX@ftn=\toks26
 )
-(/usr/local/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
-File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count295
-\l__pdf_internal_box=\box62
-)
+\@quotelevel=\count432
+\@quotereset=\count433
+
 (./Thesis_Ruzhinskii.aux
 
 LaTeX Warning: Label `eq:app_gaussian_quadratic_expansion' multiply defined.
@@ -252,32 +551,32 @@ LaTeX Warning: Label `app:observed_var_diagnostics' multiply defined.
 )
 \openout1 = `Thesis_Ruzhinskii.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 61.
+LaTeX Font Info:    ... okay on input line 61.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 61.
+LaTeX Font Info:    ... okay on input line 61.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 61.
+LaTeX Font Info:    ... okay on input line 61.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 61.
+LaTeX Font Info:    ... okay on input line 61.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 61.
+LaTeX Font Info:    ... okay on input line 61.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 61.
+LaTeX Font Info:    ... okay on input line 61.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 61.
+LaTeX Font Info:    ... okay on input line 61.
  (/usr/local/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count296
+\scratchcounter=\count434
 \scratchdimen=\dimen174
 \scratchbox=\box63
-\nofMPsegments=\count297
-\nofMParguments=\count298
+\nofMPsegments=\count435
+\nofMParguments=\count436
 \everyMPshowfont=\toks27
-\MPscratchCnt=\count299
+\MPscratchCnt=\count437
 \MPscratchDim=\dimen175
-\MPnumerator=\count300
-\makeMPintoPDFobject=\count301
+\MPnumerator=\count438
+\makeMPintoPDFobject=\count439
 \everyMPtoPDFconversion=\toks28
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
@@ -288,10 +587,48 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
+Package biblatex Info: Trying to load language 'english' -> 'english-apa'...
+Package biblatex Info: ... file 'english-apa.lbx' found.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex-apa/english-apa.lbx
+File: english-apa.lbx 2023/03/20 v9.17 APA biblatex localisation
+Package biblatex Info: Trying to load language 'english'...
+Package biblatex Info: ... file 'english.lbx' found.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/lbx/english.lbx
+File: english.lbx 2024/03/21 v3.20 biblatex localization (PK/MW)
+)
+Package biblatex Info: Trying to load language 'american' -> 'american-apa'...
+Package biblatex Info: ... file 'american-apa.lbx' found.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex-apa/american-apa.lbx
+File: american-apa.lbx 2023/03/20 v9.17 APA biblatex localisation
+Package biblatex Info: Trying to load language 'american'...
+Package biblatex Info: ... file 'american.lbx' found.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/lbx/american.lbx
+File: american.lbx 2024/03/21 v3.20 biblatex localization (PK/MW)
+Package biblatex Info: Trying to load language 'english'...
+Package biblatex Info: ... file 'english.lbx' found.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/lbx/english.lbx
+File: english.lbx 2024/03/21 v3.20 biblatex localization (PK/MW)
+))))
+Package biblatex Info: Input encoding 'utf8' detected.
+Package biblatex Info: Automatic encoding selection.
+(biblatex)             Assuming data encoding 'utf8'.
+\openout3 = `Thesis_Ruzhinskii.bcf'.
+
+Package biblatex Info: Trying to load bibliographic data...
+Package biblatex Info: ... file 'Thesis_Ruzhinskii.bbl' found.
+
+(./Thesis_Ruzhinskii.bbl)
+Package biblatex Info: Reference section=0 on input line 61.
+Package biblatex Info: Reference segment=0 on input line 61.
 <hanken_logo_rgb.jpg, id=1, 519.9425pt x 519.9425pt>
 File: hanken_logo_rgb.jpg Graphic file (type jpg)
 <use hanken_logo_rgb.jpg>
-Package pdftex.def Info: hanken_logo_rgb.jpg  used on input line 49.
+Package pdftex.def Info: hanken_logo_rgb.jpg  used on input line 66.
 (pdftex.def)             Requested size: 93.94955pt x 93.94263pt.
 
 
@@ -300,24 +637,24 @@ Package pdftex.def Info: hanken_logo_rgb.jpg  used on input line 49.
 
 {/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map} <./hanke
 n_logo_rgb.jpg>]
-LaTeX Font Info:    Trying to load font information for U+msa on input line 79.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 96.
 
 
 (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 79.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 96.
 
 
 (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-Underfull \hbox (badness 10000) in paragraph at lines 79--99
+Underfull \hbox (badness 10000) in paragraph at lines 96--116
 [][]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 107--126
+Underfull \hbox (badness 10000) in paragraph at lines 124--143
 [][]
  []
 
@@ -335,43 +672,33 @@ Underfull \vbox (badness 5175) has occurred while \output is active []
 
 [4] Excluding 'comment' comment.
 
-[1]
+[1] (./Thesis_Ruzhinskii.toc
 
 [2
 
-] (./Thesis_Ruzhinskii.toc
+]
 
-[3]
-
-[4])
-\tf@toc=\write4
-\openout4 = `Thesis_Ruzhinskii.toc'.
+[3])
+\tf@toc=\write5
+\openout5 = `Thesis_Ruzhinskii.toc'.
 
 
 
-[5]
-
-[6
-
-] (./Thesis_Ruzhinskii.lot)
-\tf@lot=\write5
-\openout5 = `Thesis_Ruzhinskii.lot'.
+[4] (./Thesis_Ruzhinskii.lot)
+\tf@lot=\write6
+\openout6 = `Thesis_Ruzhinskii.lot'.
 
 
 
-[7]
-
-[8
+[5
 
 ] (./Thesis_Ruzhinskii.lof)
-\tf@lof=\write6
-\openout6 = `Thesis_Ruzhinskii.lof'.
+\tf@lof=\write7
+\openout7 = `Thesis_Ruzhinskii.lof'.
 
 
 
-[9]
-
-[10
+[6
 
 ]
 Chapter 1.
@@ -380,7 +707,9 @@ Underfull \vbox (badness 5077) has occurred while \output is active []
 
 
 
-[1]
+[1
+
+]
 Underfull \vbox (badness 1281) has occurred while \output is active []
 
 
@@ -388,9 +717,12 @@ Underfull \vbox (badness 1281) has occurred while \output is active []
 [2]
 
 [3] Excluding 'comment' comment.
+Underfull \vbox (badness 3068) has occurred while \output is active []
+
+
 
 [4]
-Underfull \vbox (badness 4328) has occurred while \output is active []
+Underfull \vbox (badness 7433) has occurred while \output is active []
 
 
 
@@ -398,6 +730,9 @@ Underfull \vbox (badness 4328) has occurred while \output is active []
 
 [6]
 Chapter 2.
+
+Underfull \vbox (badness 1728) has occurred while \output is active []
+
 
 
 [7
@@ -409,21 +744,6 @@ Chapter 2.
 [9]
 
 [10]
-./Thesis_Ruzhinskii.tex:414: Misplaced alignment tab character &.
-l.414 ={}&
-          r_{t+1}^f +(N-2)\mathbb{E}_{t+1}^{\mathbb{P}}
-? 
-./Thesis_Ruzhinskii.tex:415: Undefined control sequence.
-l.415 \left[y_{t+2}^{(N-2)}\right]\+
-                                    \mathbb{E}_{t+1}^{\mathbb{P}}
-? 
-./Thesis_Ruzhinskii.tex:425: Missing } inserted.
-<inserted text> 
-                }
-l.425 \end{aligned}
-                   
-? 
-
 
 [11]
 
@@ -435,21 +755,24 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 [14]
-Underfull \vbox (badness 7433) has occurred while \output is active []
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
 [15] Excluding 'comment' comment. Excluding 'comment' comment.
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
 
 [16]
 
 [17]
-Underfull \vbox (badness 4328) has occurred while \output is active []
+Underfull \vbox (badness 3354) has occurred while \output is active []
 
 
 
 [18]
-Underfull \vbox (badness 4328) has occurred while \output is active []
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
@@ -464,27 +787,27 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[23] Excluding 'comment' comment.
+[23]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[24]
+[24] Excluding 'comment' comment.
 
 [25]
+Chapter 3.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
 
 [26
 
 ]
-Chapter 3.
-
 
 [27]
 
 [28]
-Underfull \vbox (badness 5460) has occurred while \output is active []
-
-
 
 [29]
 
@@ -501,37 +824,24 @@ Underfull \vbox (badness 5460) has occurred while \output is active []
 [35]
 
 [36]
-./Thesis_Ruzhinskii.tex:1143: Double superscript.
-<recently read> ^
-                 
-l.1143 {\bar B_n^o}'
-                    X_t^o
-? 
-./Thesis_Ruzhinskii.tex:1145: Double superscript.
-<recently read> ^
-                 
-l.1145 {\bar B_n^u}'
-                    X_t^u
-? 
-
 
 [37]
 
 [38]
 
-[39]
-
-[40
+[39
 
 
 ]
 
+[40] Excluding 'comment' comment.
+
 [41]
 
-[42] Excluding 'comment' comment.
-
-[43{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.en
+[42{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.en
 c}]
+
+[43]
 
 [44]
 
@@ -545,39 +855,39 @@ c}]
 
 [49]
 
-[50]
+[50] Excluding 'comment' comment.
 
-[51] Excluding 'comment' comment.
+[51]
 
-[52]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
+[52] Excluding 'comment' comment.
 
 [53] Excluding 'comment' comment.
 
 [54] Excluding 'comment' comment.
 
-[55] Excluding 'comment' comment.
-
-[56]
+[55]
 Underfull \vbox (badness 1281) has occurred while \output is active []
 
 
+
+[56]
 
 [57]
 
 [58]
 
 [59]
-
-[60]
 Chapter 4.
 
 
-[61
+[60
 
 ]
+Underfull \vbox (badness 7468) has occurred while \output is active []
+
+
+
+[61]
 
 [62]
 
@@ -587,106 +897,39 @@ Chapter 4.
 
 [65]
 
+LaTeX Warning: Float too large for page by 4.80649pt on input line 2739.
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
 [66]
-
-LaTeX Warning: Float too large for page by 3.05649pt on input line 2716.
-
-
 
 [67]
 
+LaTeX Warning: Float too large for page by 8.32741pt on input line 2930.
+
+
+LaTeX Warning: Reference `fig:observed_fitted_yields_only' on page 68 undefined
+ on input line 2944.
+
+
+LaTeX Warning: Reference `fig:observed_fitted_extended' on page 68 undefined on
+ input line 2944.
+
+
+
 [68]
-./Thesis_Ruzhinskii.tex:2750: Extra alignment tab has been changed to \cr.
-<recently read> \endtemplate 
-                             
-l.2750 & & &
-             \\
-? 
-
-LaTeX Warning: Float too large for page by 10.0774pt on input line 2911.
-
-
-LaTeX Warning: Reference `fig:observed_fitted_yields_only' on page 69 undefined
- on input line 2924.
-
-
-LaTeX Warning: Reference `fig:observed_fitted_extended' on page 69 undefined on
- input line 2924.
-
-
 
 [69]
 
+LaTeX Warning: Reference `fig:observed_fitted_extended' on page 70 undefined on
+ input line 2946.
+
+
+
 [70]
-
-LaTeX Warning: Reference `fig:observed_fitted_extended' on page 71 undefined on
- input line 2926.
-
-./Thesis_Ruzhinskii.tex:3052: Extra }, or forgotten \endgroup.
-\@endfloatbox ...pagefalse \outer@nobreak \egroup 
-                                                  \color@endbox 
-l.3052 \end{table}
-                  
-? 
-./Thesis_Ruzhinskii.tex:3052: Too many }'s.
-\color@endbox ->\color@endgroup \egroup 
-                                        
-l.3052 \end{table}
-                  
-? 
-
-./Thesis_Ruzhinskii.tex:3052: LaTeX Error: \begin{document} ended by \end{table
-}.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.3052 \end{table}
-                  
-? 
-./Thesis_Ruzhinskii.tex:3052: Extra \endgroup.
-\end  ...end#1\endcsname \@checkend {#1}\endgroup 
-                                                  \UseHook {env/#1/after}\if...
-l.3052 \end{table}
-                  
-? 
-./Thesis_Ruzhinskii.tex:3181: Too many }'s.
-\@endfloatbox ...pagefalse \outer@nobreak \egroup 
-                                                  \color@endbox 
-l.3181 \end{table}
-                  
-? 
-./Thesis_Ruzhinskii.tex:3181: Extra \endgroup.
-\color@endgroup ->\endgraf \@endpefalse \endgroup 
-                                                  
-l.3181 \end{table}
-                  
-? 
-./Thesis_Ruzhinskii.tex:3181: Too many }'s.
-\color@endbox ->\color@endgroup \egroup 
-                                        
-l.3181 \end{table}
-                  
-? 
-
-./Thesis_Ruzhinskii.tex:3181: LaTeX Error: \begin{document} ended by \end{table
-}.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.3181 \end{table}
-                  
-? 
-./Thesis_Ruzhinskii.tex:3181: Extra \endgroup.
-\end  ...end#1\endcsname \@checkend {#1}\endgroup 
-                                                  \UseHook {env/#1/after}\if...
-l.3181 \end{table}
-                  
-? 
-
 
 [71]
 
@@ -695,59 +938,60 @@ l.3181 \end{table}
 [73]
 
 [74]
-
-[75]
-
-[76
-
-]
 Chapter 5.
 
 Underfull \vbox (badness 5077) has occurred while \output is active []
 
 
 
-[77]
+[75
+
+]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-[78]
+[76]
 Underfull \vbox (badness 4328) has occurred while \output is active []
 
 
 
-[79]
+[77]
 
-[80]
+[78]
 Chapter 6.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
+[79
+
+]
+
+[80]
+Overfull \hbox (9.7181pt too wide) in paragraph at lines 3371--3371
+[][]\OT1/cmr/m/n/10.95 Bloomberg Fi-nance L.P. (2026). Bloomberg ter-mi-nal [Fi
+-nan-cial mar-ket data re-trieved from Bloomberg
+ []
+
+
+
 [81
 
-] (./Thesis_Ruzhinskii.bbl
+]
 
 [82]
 
-[83
+[83]
+
+[84
 
 ]
-
-[84]
-./Thesis_Ruzhinskii.bbl:177: Undefined control sequence.
-l.177 \newblock \url
-                    {https://chatgpt.com/}.
-? 
-)
 
 [85]
 
-[86
-
-]
+[86]
 
 [87]
 
@@ -756,37 +1000,6 @@ l.177 \newblock \url
 [89]
 
 [90]
-
-./Thesis_Ruzhinskii.tex:3824: Package amsmath Error: Erroneous nesting of equat
-ion structures;
-(amsmath)                trying to recover with `aligned'.
-
-See the amsmath package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.3824 \end{align}
-                  
-? 
-./Thesis_Ruzhinskii.tex:3824: Extra }, or forgotten \right.
-<template> }
-            $\endtemplate 
-l.3824 \end{align}
-                  
-? 
-./Thesis_Ruzhinskii.tex:3824: Missing \right. inserted.
-<inserted text> 
-                \right .
-l.3824 \end{align}
-                  
-? 
-./Thesis_Ruzhinskii.tex:3824: Missing } inserted.
-<inserted text> 
-                }
-l.3824 \end{align}
-                  
-? 
-
 
 [91]
 
@@ -801,13 +1014,7 @@ l.3824 \end{align}
 [96]
 
 [97]
-
-[98]
-
-[99]
-
-[100]
-Overfull \hbox (29.41843pt too wide) detected at line 4856
+Overfull \hbox (29.41843pt too wide) detected at line 4874
 \OML/cmm/m/it/10.95 `[]\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 ^^R\OT1/cmr/m/n/
 10.95 ) = \OMS/cmsy/m/n/10.95 ^^@ [] j [] \OML/cmm/m/it/10.95 J\OMS/cmsy/m/n/10
 .95 j ^^@ [] []\OT1/cmr/m/n/10.95 (2\OML/cmm/m/it/10.95 ^^Y\OT1/cmr/m/n/10.95 )
@@ -822,8 +1029,8 @@ m/n/10.95 ^^@ [] [] []\OML/cmm/m/it/10.95 :
 
 
 
-[101]
-Overfull \hbox (21.64893pt too wide) detected at line 4939
+[98]
+Overfull \hbox (21.64893pt too wide) detected at line 4957
 [] \OMS/cmsy/m/n/10.95 L\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 ^^R\OT1/cmr/m/n
 /10.95 ) = \OMS/cmsy/m/n/10.95 ^^@\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 T \OM
 S/cmsy/m/n/10.95 ^^@ \OT1/cmr/m/n/10.95 1) [] \OMS/cmsy/m/n/10.95 j [] \OML/cmm
@@ -832,6 +1039,12 @@ MS/cmsy/m/n/10.95 ^^@ [] [] [][] \OT1/cmr/m/n/10.95 (^^F^^F[])[] []
  []
 
 
+
+[99]
+
+[100]
+
+[101]
 
 [102]
 
@@ -845,11 +1058,17 @@ MS/cmsy/m/n/10.95 ^^@ [] [] [][] \OT1/cmr/m/n/10.95 (^^F^^F[])[] []
 
 [107]
 
-[108]
+./Thesis_Ruzhinskii.tex:5486: LaTeX Error: \begin{equation*} on input line 1822
+ ended by \end{document}.
 
-[109]
-
-[110] (./Thesis_Ruzhinskii.aux)
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5486 \end{document}
+                     
+? 
+(./Thesis_Ruzhinskii.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
@@ -861,50 +1080,57 @@ LaTeX Warning: There were undefined references.
 
 LaTeX Warning: There were multiply-defined labels.
 
- ) 
+Package logreq Info: Writing requests to 'Thesis_Ruzhinskii.run.xml'.
+\openout1 = `Thesis_Ruzhinskii.run.xml'.
+
+ )
+(\end occurred inside a group at level 1)
+
+### semi simple group (level 1) entered at line 1822 (\begingroup)
+### bottom level 
 Here is how much of TeX's memory you used:
- 4011 strings out of 473190
- 63447 string characters out of 5715800
- 475890 words of memory out of 5000000
- 27188 multiletter control sequences out of 15000+600000
+ 12777 strings out of 473190
+ 243045 string characters out of 5715800
+ 1178675 words of memory out of 5000000
+ 35865 multiletter control sequences out of 15000+600000
  573113 words of font info for 90 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 66i,13n,67p,3045b,405s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb
-></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb>
-</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx8.pfb></
-usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></u
-sr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex8.pfb>
-</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.p
-fb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pf
-b></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb>
-</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></
-usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></us
-r/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/
-local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/lo
-cal/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/loca
-l/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/local/
-texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/local/tex
-live/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texliv
-e/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/local/texlive/2
-025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2025
-/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2025/
-texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive/2025/te
-xmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2025/texm
-f-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/texlive/2025/texmf-
-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/local/texlive/2025/texmf-di
-st/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/local/texlive/2025/texmf-dis
-t/fonts/type1/public/amsfonts/cm/cmti8.pfb></usr/local/texlive/2025/texmf-dist/
-fonts/type1/public/amsfonts/cm/cmti9.pfb></usr/local/texlive/2025/texmf-dist/fo
-nts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive/2025/texmf-dist/fon
-ts/type1/public/amsfonts/cm/cmtt9.pfb></usr/local/texlive/2025/texmf-dist/fonts
-/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive/2025/texmf-dist/f
-onts/type1/public/cm-super/sfrm0900.pfb></usr/local/texlive/2025/texmf-dist/fon
-ts/type1/public/cm-super/sfrm1095.pfb>
-Output written on Thesis_Ruzhinskii.pdf (124 pages, 684332 bytes).
+ 66i,13n,81p,3087b,5052s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts
+/cm/cmbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmbx12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/c
+m/cmbx8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/
+cmex10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cmex
+tra/cmex8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/c
+mextra/cmex9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfont
+s/cm/cmmi10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts
+/cm/cmmi6.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/c
+m/cmmi7.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/
+cmmi8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cm
+mi9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr1
+0.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.
+pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pf
+b></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><
+/usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></us
+r/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/l
+ocal/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/loca
+l/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local
+/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/t
+exlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/tex
+live/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/texli
+ve/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/local/texlive
+/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/local/texlive/
+2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmti8.pfb></usr/local/texlive/20
+25/texmf-dist/fonts/type1/public/amsfonts/cm/cmti9.pfb></usr/local/texlive/2025
+/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive/2025/
+texmf-dist/fonts/type1/public/amsfonts/cm/cmtt9.pfb></usr/local/texlive/2025/te
+xmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive/202
+5/texmf-dist/fonts/type1/public/cm-super/sfrm0900.pfb></usr/local/texlive/2025/
+texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb>
+Output written on Thesis_Ruzhinskii.pdf (117 pages, 684583 bytes).
 PDF statistics:
- 562 PDF objects out of 1000 (max. 8388607)
- 369 compressed objects within 4 object streams
+ 540 PDF objects out of 1000 (max. 8388607)
+ 354 compressed objects within 4 object streams
  0 named destinations out of 1000 (max. 500000)
  6 words of extra memory for PDF output out of 10000 (max. 10000000)
 

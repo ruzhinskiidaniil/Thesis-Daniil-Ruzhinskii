@@ -7,7 +7,7 @@
 \contentsline {chapter}{\numberline {1}Introduction}{1}{}%
 \contentsline {section}{\numberline {1.1}Purpose}{4}{}%
 \contentsline {section}{\numberline {1.2}Contribution}{4}{}%
-\contentsline {section}{\numberline {1.3}Limitations}{4}{}%
+\contentsline {section}{\numberline {1.3}Limitations}{5}{}%
 \contentsline {paragraph}{Structure.}{6}{}%
 \contentsline {chapter}{\numberline {2}Theory and prior research}{7}{}%
 \contentsline {section}{\numberline {2.1}Bond Prices and Interest Rates}{7}{}%
@@ -16,69 +16,69 @@
 \contentsline {section}{\numberline {2.4}No-arbitrage and Affine Term structure models}{16}{}%
 \contentsline {section}{\numberline {2.5}Macro term structure models}{21}{}%
 \contentsline {section}{\numberline {2.6}Credit and market uncertainty}{22}{}%
-\contentsline {chapter}{\numberline {3}Methodology}{27}{}%
-\contentsline {section}{\numberline {3.1}Empirical Model}{27}{}%
+\contentsline {chapter}{\numberline {3}Methodology}{26}{}%
+\contentsline {section}{\numberline {3.1}Empirical Model}{26}{}%
 \contentsline {subsection}{\numberline {3.1.1}State vector and factor dynamics}{27}{}%
 \contentsline {subsubsection}{State vector formulation}{27}{}%
-\contentsline {subsubsection}{Observed factors}{28}{}%
-\contentsline {subsubsection}{Unobserved factors}{29}{}%
-\contentsline {subsubsection}{Joint dynamics of observed and unobserved vectors}{29}{}%
-\contentsline {subsection}{\numberline {3.1.2}Short rate dynamics}{32}{}%
-\contentsline {subsection}{\numberline {3.1.3}Market price of risk dynamics}{32}{}%
-\contentsline {paragraph}{Parametrization of market price of risk.}{33}{}%
-\contentsline {subsection}{\numberline {3.1.4}Affine bond and yield}{35}{}%
-\contentsline {section}{\numberline {3.2}Maximum Likelihood estimation sequence}{37}{}%
-\contentsline {subsection}{\numberline {3.2.1}Problem statement}{37}{}%
-\contentsline {subsection}{\numberline {3.2.2}Observed items}{40}{}%
-\contentsline {subsection}{\numberline {3.2.3}Unobserved items}{41}{}%
-\contentsline {subsection}{\numberline {3.2.4}Maximum Likelihood objective}{43}{}%
-\contentsline {subsubsection}{State transition}{44}{}%
-\contentsline {subsubsection}{Measurement error}{45}{}%
-\contentsline {subsubsection}{Jacobian}{46}{}%
-\contentsline {section}{\numberline {3.3}Yield curve fitting}{47}{}%
-\contentsline {section}{\numberline {3.4}Forecasting mechanics}{48}{}%
-\contentsline {section}{\numberline {3.5}Hypothesis testing}{50}{}%
-\contentsline {section}{\numberline {3.6}Data}{52}{}%
-\contentsline {subsection}{\numberline {3.6.1}Yield Curve Data}{52}{}%
-\contentsline {subsection}{\numberline {3.6.2}Credit Risk and Market Volatility variables}{53}{}%
-\contentsline {subsubsection}{Short Rate Proxy}{54}{}%
-\contentsline {subsection}{\numberline {3.6.3}Data manipulations and time series alignment}{55}{}%
-\contentsline {paragraph}{Short rate.}{55}{}%
-\contentsline {paragraph}{Model unit consistency.}{56}{}%
-\contentsline {subsection}{\numberline {3.6.4}Descriptives and Correlations}{56}{}%
-\contentsline {chapter}{\numberline {4}Results}{61}{}%
-\contentsline {section}{\numberline {4.1}Observed VAR}{61}{}%
-\contentsline {paragraph}{Serial dependence of observed factors.}{61}{}%
-\contentsline {paragraph}{Unit root test results.}{61}{}%
-\contentsline {paragraph}{Order of observed VAR.}{62}{}%
-\contentsline {paragraph}{Estimated VAR(6).}{63}{}%
-\contentsline {section}{\numberline {4.2}Short Rate}{64}{}%
-\contentsline {section}{\numberline {4.3}Maximum Likelihood}{64}{}%
-\contentsline {paragraph}{Yields-only model.}{67}{}%
-\contentsline {paragraph}{Financial factor extended model.}{67}{}%
-\contentsline {section}{\numberline {4.4}Fitted Yields}{69}{}%
-\contentsline {section}{\numberline {4.5}Yield Forecast}{71}{}%
-\contentsline {chapter}{\numberline {5}Discussion}{77}{}%
-\contentsline {chapter}{\numberline {6}Conclusions}{81}{}%
-\contentsline {chapter}{Bibliography}{82}{}%
-\contentsline {chapter}{Appendix}{85}{}%
-\contentsline {section}{\numberline {6.1}Market price of risk}{87}{}%
-\contentsline {section}{\numberline {6.2}Affine bond price and yield recursion}{89}{}%
-\contentsline {section}{\numberline {6.3}Maximum Likelihood objective function}{93}{}%
-\contentsline {subsubsection}{State transition}{94}{}%
-\contentsline {paragraph}{Observed.}{94}{}%
-\contentsline {paragraph}{Unobserved.}{95}{}%
-\contentsline {subsubsection}{Measurement error}{97}{}%
-\contentsline {subsubsection}{Jacobian}{98}{}%
-\contentsline {subsubsection}{Complete likelihood}{101}{}%
-\contentsline {section}{\numberline {6.4}Numerical conditioning during maximum likelihood estimation}{103}{}%
-\contentsline {section}{\numberline {6.5}Observed VAR Diagnostics}{104}{}%
-\contentsline {subsection}{\numberline {6.5.1}Serial Dependence of Observable Financial Factors}{104}{}%
-\contentsline {subsection}{\numberline {6.5.2}Unit-Root and Stationarity Tests}{104}{}%
-\contentsline {section}{\numberline {6.6}Observed VAR lag order Selection}{104}{}%
-\contentsline {subsection}{\numberline {6.6.1}Information-Criterion Lag Selection}{105}{}%
-\contentsline {subsection}{\numberline {6.6.2}Sequential Likelihood-Ratio Lag Selection}{105}{}%
-\contentsline {section}{\numberline {6.7}Observed VAR Residual Diagnostics}{109}{}%
-\contentsline {subsection}{\numberline {6.7.1}VAR Stability}{109}{}%
-\contentsline {subsection}{\numberline {6.7.2}Equation-Specific Residual Autocorrelation}{109}{}%
-\contentsline {subsection}{\numberline {6.7.3}Joint Residual Whiteness}{109}{}%
+\contentsline {subsubsection}{Observed factors}{27}{}%
+\contentsline {subsubsection}{Unobserved factors}{28}{}%
+\contentsline {subsubsection}{Joint dynamics of observed and unobserved vectors}{28}{}%
+\contentsline {subsection}{\numberline {3.1.2}Short rate dynamics}{31}{}%
+\contentsline {subsection}{\numberline {3.1.3}Market price of risk dynamics}{31}{}%
+\contentsline {paragraph}{Parametrization of market price of risk.}{32}{}%
+\contentsline {subsection}{\numberline {3.1.4}Affine bond and yield}{34}{}%
+\contentsline {section}{\numberline {3.2}Maximum Likelihood estimation sequence}{36}{}%
+\contentsline {subsection}{\numberline {3.2.1}Problem statement}{36}{}%
+\contentsline {subsection}{\numberline {3.2.2}Observed items}{39}{}%
+\contentsline {subsection}{\numberline {3.2.3}Unobserved items}{40}{}%
+\contentsline {subsection}{\numberline {3.2.4}Maximum Likelihood objective}{42}{}%
+\contentsline {subsubsection}{State transition}{43}{}%
+\contentsline {subsubsection}{Measurement error}{44}{}%
+\contentsline {subsubsection}{Jacobian}{45}{}%
+\contentsline {section}{\numberline {3.3}Yield curve fitting}{46}{}%
+\contentsline {section}{\numberline {3.4}Forecasting mechanics}{47}{}%
+\contentsline {section}{\numberline {3.5}Hypothesis testing}{49}{}%
+\contentsline {section}{\numberline {3.6}Data}{51}{}%
+\contentsline {subsection}{\numberline {3.6.1}Yield Curve Data}{51}{}%
+\contentsline {subsection}{\numberline {3.6.2}Credit Risk and Market Volatility variables}{52}{}%
+\contentsline {subsubsection}{Short Rate Proxy}{53}{}%
+\contentsline {subsection}{\numberline {3.6.3}Data manipulations and time series alignment}{54}{}%
+\contentsline {paragraph}{Short rate.}{54}{}%
+\contentsline {paragraph}{Model unit consistency.}{55}{}%
+\contentsline {subsection}{\numberline {3.6.4}Descriptives and Correlations}{55}{}%
+\contentsline {chapter}{\numberline {4}Results}{60}{}%
+\contentsline {section}{\numberline {4.1}Observed VAR}{60}{}%
+\contentsline {paragraph}{Serial dependence of observed factors.}{60}{}%
+\contentsline {paragraph}{Unit root test results.}{60}{}%
+\contentsline {paragraph}{Order of observed VAR.}{61}{}%
+\contentsline {paragraph}{Estimated VAR(6).}{62}{}%
+\contentsline {section}{\numberline {4.2}Short Rate}{63}{}%
+\contentsline {section}{\numberline {4.3}Maximum Likelihood}{63}{}%
+\contentsline {paragraph}{Yields-only model.}{66}{}%
+\contentsline {paragraph}{Financial factor extended model.}{68}{}%
+\contentsline {section}{\numberline {4.4}Fitted Yields}{68}{}%
+\contentsline {section}{\numberline {4.5}Yield Forecast}{70}{}%
+\contentsline {chapter}{\numberline {5}Discussion}{75}{}%
+\contentsline {chapter}{\numberline {6}Conclusions}{79}{}%
+\contentsline {chapter}{References}{81}{}%
+\contentsline {chapter}{Appendix}{83}{}%
+\contentsline {section}{\numberline {6.1}Market price of risk}{84}{}%
+\contentsline {section}{\numberline {6.2}Affine bond price and yield recursion}{86}{}%
+\contentsline {section}{\numberline {6.3}Maximum Likelihood objective function}{90}{}%
+\contentsline {subsubsection}{State transition}{91}{}%
+\contentsline {paragraph}{Observed.}{91}{}%
+\contentsline {paragraph}{Unobserved.}{92}{}%
+\contentsline {subsubsection}{Measurement error}{94}{}%
+\contentsline {subsubsection}{Jacobian}{95}{}%
+\contentsline {subsubsection}{Complete likelihood}{98}{}%
+\contentsline {section}{\numberline {6.4}Numerical conditioning during maximum likelihood estimation}{100}{}%
+\contentsline {section}{\numberline {6.5}Observed VAR Diagnostics}{101}{}%
+\contentsline {subsection}{\numberline {6.5.1}Serial Dependence of Observable Financial Factors}{101}{}%
+\contentsline {subsection}{\numberline {6.5.2}Unit-Root and Stationarity Tests}{101}{}%
+\contentsline {section}{\numberline {6.6}Observed VAR lag order Selection}{101}{}%
+\contentsline {subsection}{\numberline {6.6.1}Information-Criterion Lag Selection}{102}{}%
+\contentsline {subsection}{\numberline {6.6.2}Sequential Likelihood-Ratio Lag Selection}{102}{}%
+\contentsline {section}{\numberline {6.7}Observed VAR Residual Diagnostics}{106}{}%
+\contentsline {subsection}{\numberline {6.7.1}VAR Stability}{106}{}%
+\contentsline {subsection}{\numberline {6.7.2}Equation-Specific Residual Autocorrelation}{106}{}%
+\contentsline {subsection}{\numberline {6.7.3}Joint Residual Whiteness}{106}{}%

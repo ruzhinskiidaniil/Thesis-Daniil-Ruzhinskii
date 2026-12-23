@@ -1,44 +1,99 @@
 % created by Agnieszka Jach, Helsinki, 2020
+% modified by Daniil Ruzhinskii, Helsinki 2026
 
-\documentclass[11pt,leqno]{book}
+% Previous configuration:
+% \documentclass[11pt,leqno]{book}
+%
+% The default 'openright' behaviour of the book class forces
+% each new chapter to begin on an odd-numbered page.
+% This results in automatically inserted blank pages whenever
+% the preceding chapter ends on an odd-numbered page.
+%
 
+% Updated configuration:
+% 'openany' allows chapters to begin on either odd- or
+% even-numbered pages, eliminating unnecessary blank pages
+% while preserving the original double-sided page layout.
+%
+
+% 11pt  : Base document font size.
+% leqno : Equation numbers positioned on the left.
+% openany : Chapters may begin on any page.
+\documentclass[11pt,leqno,openany]{book}
+
+
+% =========================================================
+% WIDOW AND ORPHAN CONTROL
+% =========================================================
+
+% Previous configuration:
+% Default LaTeX page-breaking penalties were used, allowing
+% isolated paragraph lines to appear across page boundaries.
+
+%
+
+% Updated configuration:
+% A penalty of 10000 prohibits the corresponding page break
+% during normal page-breaking operations.
+
+% Prevent the last line of a paragraph from appearing alone
+% at the top of the following page (widow).
+\widowpenalty=10000
+
+% Prevent the first line of a paragraph from appearing alone
+% at the bottom of a page (orphan).
+\clubpenalty=10000
+
+% Prevent an isolated final paragraph line at the top of
+% a page immediately before a displayed mathematical equation.
+\displaywidowpenalty=10000
+
+
+% Mathematics
 \usepackage{amsmath,amssymb,amsfonts} % Typical maths resource packages
-\usepackage{graphicx}                 % Packages to allow inclusion of graphics
-\usepackage{color}                    % For creating coloured text and background
-\usepackage{array}%for flexible tables
-\usepackage{natbib}%referencing styles
-\usepackage{comment} %commenting and note keeping
+
+
+% Graphics and colours
+\usepackage{graphicx} % Packages to allow inclusion of graphics
+\usepackage{color} % For creating coloured text and background
+
+% Bibliography -- APA 7th edition
+\usepackage[
+    backend=biber,
+    style=apa,
+    natbib=true
+]{biblatex}
+\addbibresource{References_Ruzhinskii.bib}
+
+% Commenting and note keeping
+\usepackage{comment} 
+
+% Tables
+\usepackage{array} %for flexible tables
 \usepackage{longtable}
 \usepackage{booktabs}
 \usepackage{pdflscape}
-
 \usepackage{rotating}
 \usepackage{tabularx}
 
-
+% Compilation warning settings
 %\hbadness=10000
 %\vbadness=10000
 %\hfuzz=1pt
 
-\graphicspath{
-    {../../Results/Plots/}
-    {../../Results/Plots/Yield distributions/}
-    {figures/main/}
-    {figures/appendix/yield_curves/}
-    {figures/appendix/yield-timeseries/}
-    {figures/appendix/acf/}
-    {figures/appendix/cds/}
-    {figures/appendix/volatility/}
-    {figures/appendix/diagnostics/}
-}
 
+% Page formatting
 \pagestyle{plain}%to suppress page headings
-
-\setlength{\textwidth}{6.5in} \setlength{\textheight}{9in}
-\setlength{\evensidemargin}{12pt} \setlength{\oddsidemargin}{0in}
+\setlength{\textwidth}{6.5in} 
+\setlength{\textheight}{9in}
+\setlength{\evensidemargin}{12pt} 
+\setlength{\oddsidemargin}{0in}
 \setlength{\topmargin}{0in}
+
 \renewcommand{\baselinestretch}{1.5}%spacing
-\setlength{\headheight}{0in} \setlength{\headsep}{0in}
+
+\setlength{\headheight}{0in} 
+\setlength{\headsep}{0in}
 
 
 \begin{document}
@@ -411,18 +466,28 @@ r_t^f
 The same relationship can be applied at time \(t+1\) to a bond with \(N-1\) periods remaining until maturity:
 \begin{equation}
 (N-1)y_{t+1}^{(N-1)}
-={}&r_{t+1}^f +(N-2)\mathbb{E}_{t+1}^{\mathbb{P}}
-\left[y_{t+2}^{(N-2)}\right]\+\mathbb{E}_{t+1}^{\mathbb{P}}
+=
+r_{t+1}^f
++
+(N-2)\mathbb{E}_{t+1}^{\mathbb{P}}
+\left[y_{t+2}^{(N-2)}\right]+
+\mathbb{E}_{t+1}^{\mathbb{P}}
 \left[rx_{t+2}^{(N-1)}\right].
 \label{e:yield_recursive_next}
 \end{equation}
 Taking the conditional expectation at time \(t\) and applying the law of iterated expectations yields
 \begin{equation}
-\begin{aligned}
 (N-1)\mathbb{E}_t^{\mathbb{P}}
 \left[y_{t+1}^{(N-1)}\right]
-={ \mathbb{E}_t^{\mathbb{P}}\left[r_{t+1}^f\right] +(N-2)\mathbb{E}_t^{\mathbb{P}} \left[y_{t+2}^{(N-2)}\right] +\mathbb{E}_t^{\mathbb{P}} \left[rx_{t+2}^{(N-1)}\right].
-\end{aligned}
+=
+\mathbb{E}_t^{\mathbb{P}}
+\left[r_{t+1}^f\right] 
++
+(N-2)\mathbb{E}_t^{\mathbb{P}}
+\left[y_{t+2}^{(N-2)}\right]
++
+\mathbb{E}_t^{\mathbb{P}}
+\left[rx_{t+2}^{(N-1)}\right].
 \label{e:yield_recursive_expectation}
 \end{equation}
 Substituting this expression into Equation~(\ref{e:yield_recursive}) gives
@@ -627,9 +692,7 @@ Additional evidence on why the credit risk is a motivated guess variable for the
 \end{comment}
 
 \chapter{Methodology}\label{ch:method}
-
 \section{Empirical Model}
-
 The current research focuses on discrete-time Gaussian affine term structure framework proposed by \citet{ang:piazzesi:2003}: diagonal restricted dynamics of the latent variables, Gaussian dynamics of the short rate and the affine feature of the resulting bond pricing. The reference methodology extended the common affine framework with the observed macro variables. The model provides flexibility with parameter interactions within the covariance matrices of the transition and measurement equations of the state vector as well as adjustment of innovation interaction, which allows to adjust the model to the current market conditions. Moreover, the benefit of the affine framework is that it allows the alternative selections of the short rate process, as long as the selected proxy asserts affine convention. The current research adapts the framework by replacing the observed macro-factors with the selected financial factors: sovereign CDS and VSTOXX.
 
 In the reference framework, \citet{ang:piazzesi:2003} leverage monthly frequency, meaning one month is determined as one model period. In contrast the current research focuses on daily frequency of data which imposes the one model period as one business day with approximately 260 observations per calendar year. 
@@ -788,7 +851,7 @@ $$
 =
 \begin{pmatrix}
 c_o\\
-0_{8\times1}\\
+0_{10\times1}\\
 c_u
 \end{pmatrix}.
 $$
@@ -837,7 +900,7 @@ N(0,I_5).
 =
 \begin{pmatrix}
 \Omega & 0_{2\times3}\\
-0_{8\times2} & 0_{8\times3}\\
+0_{10\times2} & 0_{10\times3}\\
 0_{3\times2} & I_3
 \end{pmatrix}
 \in\mathbb{R}^{13\times5}.
@@ -1129,7 +1192,6 @@ The bond-pricing coefficients therefore recursively accumulate the effects of th
 
 Finally, our main target of the fitting and forecasting is the yield curve, not the bond price. To express the recursively obtained bond prices in terms of yields, the continuously compounded yield of an $n$-period zero-coupon bond is defined as
 \begin{equation}
-\begin{aligned}
 y_t^n =
 -\frac{1}{n}\log p_t^n =
 -\frac{1}{n}
@@ -1140,11 +1202,10 @@ y_t^n =
 \left(
 \bar A_n
 +
-{\bar B_n^o}'X_t^o
+(\bar B_n^o)'X_t^o
 +
-{\bar B_n^u}'X_t^u
+(\bar B_n^u)'X_t^u
 \right)
-\end{aligned}
 \label{eq:affine_yield_from_bond_price}
 \end{equation} where $\bar B_n^o$ contains the bond-price loadings associated with the observable state vector $X_t^o$, while $\bar B_n^u$ contains the loadings associated with the latent state vector $X_t^u$. Defining the corresponding yield coefficients as
 \begin{equation}
@@ -2011,7 +2072,7 @@ Whether both series have gaps, exceptional observations or revised fixings
 \subsection{Data manipulations and time series alignment}\label{sec_data_manipulations}
 The core goal of data manipulations is to ensure the full representation of time series for yield fitting and forecasting, while aligning the information set available at the observed model period. For that purpose, the zero-coupon yield curve date index is used as a reference to further align the date observations of corresponding sovereign CDS, VSTOXX and short rate. As the sovereign CDS coverage for all countries begins at 2008-09-05, the sample period is cut-off starting from that point up to 2026-10-30 onwards. Having said this, VSTOXX is available over the full sovereign yield curve sample but differences between the trading calendars produce approximately 115 unmatched yield curve dates. To mitigate that, the latest available time series observation is forward filled to the next missing one. Neither for sovereign CDS nor for short rate time series missing values are observed, hence no further forward-filling is required.
 
-\paragraph{Short rate.} To begin with, the short rate time series is first converted to continuosly compounded rate accumulated over the one model period. Under the proposed convention of 260 business-day periods per year, the transformation is
+\paragraph{Short rate.} To begin with, the short rate time series is first converted to continuously compounded rate accumulated over the one model period. Under the proposed convention of 260 business-day periods per year, the transformation is
 $$
 r_t^{model}
 =
@@ -2746,7 +2807,7 @@ Referring to $\lambda_1$ matrix, all diagonal elements of both the observable an
 
 & $0.999023^{***}$ & 0.000000 & 0.000000
 & & & \\
-& $(1.74\times10^{-7})$ & & &
+& $(1.74\times10^{-7})$ & & 
 & & & \\
 
 & $0.017261^{***}$ & $0.963771^{***}$ & 0.000000
@@ -2902,13 +2963,10 @@ $(0.002112)$
 \footnotesize
 \textit{Notes:}
 The table reports 27 freely estimated maximum likelihood parameters, with standard errors reported in parentheses where available. Entries reported as zero therefore represent imposed parameter restrictions rather than estimated coefficients.
-For parameters with finite variance estimates, statistical inference is constructed from the numerical Hessian of the negative log-likelihood evaluated at the maximum likelihood estimate. First, the Hessian matrix is approximated using \texttt{statsmodels.tools.numdiff.approx\_hess} \citep{seabold:perktold:2010}. Second, the covariance matrix of the estimated parameters is obtained by taking the inverse of the approximated Hessian. The standard error of each parameter estimate is then calculated as the square root of the corresponding diagonal element of the covariance matrix. Wald \(z\)-statistics are obtained by dividing each parameter estimate by its standard error. Finally, two-sided \(p\)-values are calculated as \(2\times\texttt{norm.sf}(|z_j|)\). Statistical significance is denoted by \(^{***}p<0.01\), \(^{**}p<0.05\), and \(^{*}p<0.10\). Hessian based standard errors are not reported, because the corresponding variance estimates obtained from the inverse Hessian are non-finite.
-
-
-
+For parameters with finite variance estimates, statistical inference is constructed from the numerical Hessian of the negative log-likelihood evaluated at the maximum likelihood estimate. First, the Hessian matrix is approximated using \texttt{statsmodels.tools.numdiff.approx\_hess} \citep{seabold:perktold:2010}. Second, the covariance matrix of the estimated parameters is obtained by taking the inverse of the approximated Hessian. The standard error of each parameter estimate is then calculated as the square root of the corresponding diagonal element of the covariance matrix. Wald \(z\)-statistics are obtained by dividing each parameter estimate by its standard error. Finally, two-sided \(p\)-values are calculated as \(2\times\texttt{norm.sf}(|z_j|)\). Statistical significance is denoted by \(^{***}p<0.01\), \(^{**}p<0.05\), and \(^{*}p<0.10\). Hessian based standard errors are not reported for the latent short-rate parameters $\delta_{12}$ because the corresponding  variance estimates obtained from the inverse Hessian are non-finite.
 \end{minipage}
-
 \end{table}
+
 %%\end{landscape}
 
 
@@ -3049,7 +3107,6 @@ $u_t^{m}=Y_t^{\mathrm{obs}}-\widehat{Y}_t$, calculated using the $T-1$ denominat
 
 \end{table}
 
-\end{table}
 
 
 %\begin{figure}[htbp]
@@ -3177,7 +3234,6 @@ The table reports in-sample yield-fitting errors for the Financial Factor Model.
 $u_t^{m}=Y_t^{\mathrm{obs}}-\widehat{Y}_t$, calculated using the $T-1$ denominator. The 3M, 2Y, and 10Y maturities are used for exact inversion of the three latent factors and therefore exhibit fitting errors equal to zero up to numerical precision. All remaining maturities enter the model with measurement error.
 \end{minipage}
 
-\end{table}
 \end{table}
 
 \section{Yield Forecast}
@@ -3347,9 +3403,10 @@ Inclusion of financial factors may deliver the incremental benefit for risk prem
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%bibliography
-\bibliographystyle{chicago}
-\addcontentsline{toc}{chapter}{Bibliography}
-\bibliography{References_Ruzhinskii}%see myreferences.bib
+\printbibliography[
+    heading=bibintoc,
+    title={References}
+]
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \addcontentsline{toc}{chapter}{Appendix}
@@ -3798,7 +3855,6 @@ E_t^P
 \end{align}
 Conditional on the information available at time $t$, the terms $r_t$, $\lambda_t$, $\bar A_n$, $\mu$, $\Phi$, $X_t$, and $\bar B_n$ are known. Therefore, only the innovation $\varepsilon_{t+1}^{P}$ remains random inside the conditional expectation. The bond price can consequently be written as
 \begin{equation}
-\begin{align}
 p_t^{n+1}
 =
 \exp
@@ -3809,7 +3865,7 @@ p_t^{n+1}
 +\bar B_n'\mu
 +\bar B_n'\Phi X_t
 \right)
-\nonumber \times
+\times
 E_t^P
 \left[
 \exp
@@ -3820,8 +3876,8 @@ E_t^P
 \bar B_n'\Sigma
 \right]
 \varepsilon_{t+1}^{P}
-\right).
-\end{align}
+\right)
+\right].
 \label{eq:app_bond_price_separated_expectation}
 \end{equation}
 In the right-hand side of preceding equaton, the only remaining random component is the next-period primitive innovation $\varepsilon_{t+1}^{P}$. Under the assumptions of the present model, both the observable and latent innovations are Gaussian with zero mean and identity covariance, as specified in Equations~\eqref{eq:financial_var} and~\eqref{eq:latent_ar1}. Consequently, the joint primitive innovation satisfies

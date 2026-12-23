@@ -1,25 +1,25 @@
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {3.1}{\ignorespaces Estimation and forecasting sequence}}{39}{}%
-\contentsline {table}{\numberline {3.2}{\ignorespaces Descriptive Statistics of the Estimation Sample}}{58}{}%
-\contentsline {table}{\numberline {3.3}{\ignorespaces Correlations Between Sovereign Zero-Coupon Yields and Observable Financial Factors}}{60}{}%
+\contentsline {table}{\numberline {3.1}{\ignorespaces Estimation and forecasting sequence}}{38}{}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces Descriptive Statistics of the Estimation Sample}}{57}{}%
+\contentsline {table}{\numberline {3.3}{\ignorespaces Correlations Between Sovereign Zero-Coupon Yields and Observable Financial Factors}}{59}{}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {4.1}{\ignorespaces Summary of Observed VAR lag order Selection}}{63}{}%
-\contentsline {table}{\numberline {4.2}{\ignorespaces Estimated VAR(6) Coefficients for the Observed State Vector}}{65}{}%
-\contentsline {table}{\numberline {4.3}{\ignorespaces Residual Covariance and Cholesky Shock-Loading Matrices}}{66}{}%
-\contentsline {table}{\numberline {4.4}{\ignorespaces Short-Rate Regression Estimates}}{66}{}%
-\contentsline {table}{\numberline {4.5}{\ignorespaces Yields-Only Model -- Maximum Likelihood Parameter Estimates}}{68}{}%
-\contentsline {table}{\numberline {4.6}{\ignorespaces Financial Factor Model -- Maximum Likelihood Parameter Estimates}}{70}{}%
-\contentsline {table}{\numberline {4.7}{\ignorespaces In-Sample Yield Fitting Errors -- Yields-Only Model}}{72}{}%
-\contentsline {table}{\numberline {4.8}{\ignorespaces In-Sample Yield-Fitting Errors -- Extended Financial Factor Model}}{73}{}%
-\contentsline {table}{\numberline {4.9}{\ignorespaces One-Step-Ahead Forecast Comparison}}{75}{}%
+\contentsline {table}{\numberline {4.1}{\ignorespaces Summary of Observed VAR lag order Selection}}{62}{}%
+\contentsline {table}{\numberline {4.2}{\ignorespaces Estimated VAR(6) Coefficients for the Observed State Vector}}{64}{}%
+\contentsline {table}{\numberline {4.3}{\ignorespaces Residual Covariance and Cholesky Shock-Loading Matrices}}{65}{}%
+\contentsline {table}{\numberline {4.4}{\ignorespaces Short-Rate Regression Estimates}}{65}{}%
+\contentsline {table}{\numberline {4.5}{\ignorespaces Yields-Only Model -- Maximum Likelihood Parameter Estimates}}{67}{}%
+\contentsline {table}{\numberline {4.6}{\ignorespaces Financial Factor Model -- Maximum Likelihood Parameter Estimates}}{69}{}%
+\contentsline {table}{\numberline {4.7}{\ignorespaces In-Sample Yield Fitting Errors -- Yields-Only Model}}{71}{}%
+\contentsline {table}{\numberline {4.8}{\ignorespaces In-Sample Yield-Fitting Errors -- Extended Financial Factor Model}}{72}{}%
+\contentsline {table}{\numberline {4.9}{\ignorespaces One-Step-Ahead Forecast Comparison}}{74}{}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {6.1}{\ignorespaces Serial Dependence Tests for Observable Financial Factors}}{105}{}%
-\contentsline {table}{\numberline {6.2}{\ignorespaces Stationarity Tests for Observable Financial Factors}}{106}{}%
-\contentsline {table}{\numberline {6.3}{\ignorespaces Information-Criterion Results for Observed VAR Lag Selection}}{107}{}%
-\contentsline {table}{\numberline {6.4}{\ignorespaces Sequential Likelihood-Ratio Tests for Observed VAR Lag Selection}}{108}{}%
-\contentsline {table}{\numberline {6.5}{\ignorespaces Stability Diagnostic for the Observed VAR(6)}}{109}{}%
-\contentsline {table}{\numberline {6.6}{\ignorespaces Ljung-Box Tests for Individual VAR(6) Equation Residuals}}{109}{}%
-\contentsline {table}{\numberline {6.7}{\ignorespaces Portmanteau Test for Joint Residual Whiteness of the Observed VAR(6)}}{110}{}%
+\contentsline {table}{\numberline {6.1}{\ignorespaces Serial Dependence Tests for Observable Financial Factors}}{102}{}%
+\contentsline {table}{\numberline {6.2}{\ignorespaces Stationarity Tests for Observable Financial Factors}}{103}{}%
+\contentsline {table}{\numberline {6.3}{\ignorespaces Information-Criterion Results for Observed VAR Lag Selection}}{104}{}%
+\contentsline {table}{\numberline {6.4}{\ignorespaces Sequential Likelihood-Ratio Tests for Observed VAR Lag Selection}}{105}{}%
+\contentsline {table}{\numberline {6.5}{\ignorespaces Stability Diagnostic for the Observed VAR(6)}}{106}{}%
+\contentsline {table}{\numberline {6.6}{\ignorespaces Ljung-Box Tests for Individual VAR(6) Equation Residuals}}{106}{}%
+\contentsline {table}{\numberline {6.7}{\ignorespaces Portmanteau Test for Joint Residual Whiteness of the Observed VAR(6)}}{107}{}%
